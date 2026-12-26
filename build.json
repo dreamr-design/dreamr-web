@@ -3,9 +3,9 @@
   "name": "Dreamr",
   "environment": "production",
   "version": "0.2.2",
-  "timestamp": "2026-12-25T07:47:49.279Z",
-  "buildTime": "2026-12-25T07:47:49.279Z",
-  "cacheBreaker": 1798184869279,
+  "timestamp": "2026-12-26T19:14:52.469Z",
+  "buildTime": "2026-12-26T19:14:52.469Z",
+  "cacheBreaker": 1798312492469,
   "theme": "classy",
   "packages": {
     "@omega.js/web": "0.57.0",
@@ -17,10 +17,10 @@
     "user": "dreamr-design",
     "name": "dreamr-omega"
   },
-  "commit": "38b5302",
+  "commit": "3e5ee89",
   "assets": {
-    "js": "/assets/js/main-SOE4K2SV.js",
-    "css": "/assets/css/main-8d48a700.css"
+    "js": "/assets/js/main-3TOZ6ZGZ.js",
+    "css": "/assets/css/main-4d14e724.css"
   },
   "firebase": {
     "projectId": "dreamr-design",

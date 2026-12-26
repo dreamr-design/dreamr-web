@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <rect width="800" height="500" fill="#0e0f11"/>
+  <path d="M40 190h720" stroke="#33373e" stroke-width="2"/>
+  <path d="M40 190C55 80 85 80 100 190h120C235 80 265 80 280 190h120C415 80 445 80 460 190h120C595 80 625 80 640 190h120" fill="none" stroke="#ff8a1f" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="220" cy="190" r="9" fill="#ff3b30" stroke="#f6f5f1" stroke-width="3"/>
+  <circle cx="400" cy="190" r="9" fill="#ff3b30" stroke="#f6f5f1" stroke-width="3"/>
+  <circle cx="580" cy="190" r="9" fill="#ff3b30" stroke="#f6f5f1" stroke-width="3"/>
+  <path d="M100 452h620" stroke="#33373e" stroke-width="4" stroke-linecap="round"/>
+  <rect x="120" y="436" width="110" height="12" rx="3" fill="#a3a9b2"/>
+  <rect x="690" y="410" width="12" height="40" rx="3" fill="#a3a9b2"/>
+  <rect x="170" y="398" width="532" height="14" rx="4" fill="#a3a9b2"/>
+  <circle cx="170" cy="370" r="62" fill="#17191c" stroke="#f6f5f1" stroke-width="6"/>
+  <path d="M170 322v96M128 346l84 48M128 394l84-48" stroke="#33373e" stroke-width="4"/>
+  <circle cx="170" cy="370" r="14" fill="#ff3b30"/>
+  <path d="M226 346h92" stroke="#f6f5f1" stroke-width="3" stroke-dasharray="6 5"/>
+  <rect x="318" y="334" width="12" height="26" rx="3" fill="#ff3b30"/>
+  <polygon points="262,330 282,330 300,396 280,396" fill="#a3a9b2"/>
+  <rect x="470" y="376" width="74" height="20" rx="6" fill="#f6f5f1"/>
+  <path d="M452 426l-12 8 12 8M392 426l-12 8 12 8M332 426l-12 8 12 8" fill="none" stroke="#39d6b0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M748 24h20M758 14v20" stroke="#ff3b30" stroke-width="3"/>
+  <rect x="0" y="488" width="160" height="12" fill="#7cc4ff"/>
+  <rect x="160" y="488" width="160" height="12" fill="#39d6b0"/>
+  <rect x="320" y="488" width="160" height="12" fill="#ffc233"/>
+  <rect x="480" y="488" width="160" height="12" fill="#ff8a1f"/>
+  <rect x="640" y="488" width="160" height="12" fill="#ff3b30"/>
+</svg>

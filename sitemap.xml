@@ -7,415 +7,439 @@
   >
   <url>
     <loc>https://dreamrdesign.com</loc>
-    <lastmod>2026-12-25T07:47:50.066Z</lastmod>
+    <lastmod>2026-12-26T19:15:08.595Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://dreamrdesign.com/about</loc>
-    <lastmod>2026-12-25T07:47:50.066Z</lastmod>
+    <lastmod>2026-12-26T19:15:08.595Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://dreamrdesign.com/agents</loc>
-    <lastmod>2026-12-25T07:47:50.066Z</lastmod>
+    <lastmod>2026-12-26T19:15:08.595Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://dreamrdesign.com/agents/antigravity</loc>
-    <lastmod>2026-12-25T07:47:50.066Z</lastmod>
+    <lastmod>2026-12-26T19:15:08.595Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://dreamrdesign.com/agents/bolt</loc>
-    <lastmod>2026-12-25T07:47:50.066Z</lastmod>
+    <lastmod>2026-12-26T19:15:08.595Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://dreamrdesign.com/agents/claude-code</loc>
-    <lastmod>2026-12-25T07:47:50.066Z</lastmod>
+    <lastmod>2026-12-26T19:15:08.595Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://dreamrdesign.com/agents/claude-design</loc>
-    <lastmod>2026-12-25T07:47:50.066Z</lastmod>
+    <lastmod>2026-12-26T19:15:08.595Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://dreamrdesign.com/agents/codex</loc>
-    <lastmod>2026-12-25T07:47:50.066Z</lastmod>
+    <lastmod>2026-12-26T19:15:08.595Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://dreamrdesign.com/agents/cursor</loc>
-    <lastmod>2026-12-25T07:47:50.066Z</lastmod>
+    <lastmod>2026-12-26T19:15:08.595Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://dreamrdesign.com/agents/github-copilot</loc>
-    <lastmod>2026-12-25T07:47:50.066Z</lastmod>
+    <lastmod>2026-12-26T19:15:08.595Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://dreamrdesign.com/agents/lovable</loc>
-    <lastmod>2026-12-25T07:47:50.066Z</lastmod>
+    <lastmod>2026-12-26T19:15:08.595Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://dreamrdesign.com/agents/replit</loc>
-    <lastmod>2026-12-25T07:47:50.066Z</lastmod>
+    <lastmod>2026-12-26T19:15:08.595Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://dreamrdesign.com/agents/v0</loc>
-    <lastmod>2026-12-25T07:47:50.066Z</lastmod>
+    <lastmod>2026-12-26T19:15:08.595Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://dreamrdesign.com/agents/windsurf</loc>
-    <lastmod>2026-12-25T07:47:50.066Z</lastmod>
+    <lastmod>2026-12-26T19:15:08.595Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://dreamrdesign.com/alternatives</loc>
-    <lastmod>2026-12-25T07:47:50.066Z</lastmod>
+    <lastmod>2026-12-26T19:15:08.595Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://dreamrdesign.com/app</loc>
-    <lastmod>2026-12-25T07:47:50.066Z</lastmod>
+    <lastmod>2026-12-26T19:15:08.595Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://dreamrdesign.com/blog</loc>
-    <lastmod>2026-12-25T07:47:50.066Z</lastmod>
+    <lastmod>2026-12-26T19:15:08.595Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://dreamrdesign.com/categories</loc>
-    <lastmod>2026-12-25T07:47:50.066Z</lastmod>
+    <loc>https://dreamrdesign.com/blog/build-a-website-with-claude-code</loc>
+    <lastmod>2026-12-26T19:15:08.595Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://dreamrdesign.com/categories/agency</loc>
-    <lastmod>2026-12-25T07:47:50.066Z</lastmod>
+    <loc>https://dreamrdesign.com/blog/make-an-ai-website-not-look-ai</loc>
+    <lastmod>2026-12-26T19:15:08.595Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://dreamrdesign.com/categories/business</loc>
-    <lastmod>2026-12-25T07:47:50.066Z</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://dreamrdesign.com/categories/ecommerce</loc>
-    <lastmod>2026-12-25T07:47:50.066Z</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://dreamrdesign.com/categories/food-drink</loc>
-    <lastmod>2026-12-25T07:47:50.066Z</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://dreamrdesign.com/categories/health</loc>
-    <lastmod>2026-12-25T07:47:50.066Z</lastmod>
+    <loc>https://dreamrdesign.com/blog/static-site-generators-compared</loc>
+    <lastmod>2026-12-26T19:15:08.595Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://dreamrdesign.com/contact</loc>
-    <lastmod>2026-12-25T07:47:50.066Z</lastmod>
+    <lastmod>2026-12-26T19:15:08.595Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://dreamrdesign.com/cookies</loc>
-    <lastmod>2026-12-25T07:47:50.066Z</lastmod>
+    <lastmod>2026-12-26T19:15:08.595Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://dreamrdesign.com/download</loc>
-    <lastmod>2026-12-25T07:47:50.066Z</lastmod>
+    <lastmod>2026-12-26T19:15:08.595Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://dreamrdesign.com/extension</loc>
-    <lastmod>2026-12-25T07:47:50.066Z</lastmod>
+    <lastmod>2026-12-26T19:15:08.595Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://dreamrdesign.com/feedback</loc>
-    <lastmod>2026-12-25T07:47:50.066Z</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://dreamrdesign.com/formats</loc>
-    <lastmod>2026-12-25T07:47:50.066Z</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://dreamrdesign.com/formats/astro</loc>
-    <lastmod>2026-12-25T07:47:50.066Z</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://dreamrdesign.com/formats/eleventy</loc>
-    <lastmod>2026-12-25T07:47:50.066Z</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://dreamrdesign.com/formats/gatsby</loc>
-    <lastmod>2026-12-25T07:47:50.066Z</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://dreamrdesign.com/formats/ghost</loc>
-    <lastmod>2026-12-25T07:47:50.066Z</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://dreamrdesign.com/formats/html</loc>
-    <lastmod>2026-12-25T07:47:50.066Z</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://dreamrdesign.com/formats/hugo</loc>
-    <lastmod>2026-12-25T07:47:50.066Z</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://dreamrdesign.com/formats/jekyll</loc>
-    <lastmod>2026-12-25T07:47:50.066Z</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://dreamrdesign.com/formats/nextjs</loc>
-    <lastmod>2026-12-25T07:47:50.066Z</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://dreamrdesign.com/formats/nuxt</loc>
-    <lastmod>2026-12-25T07:47:50.066Z</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://dreamrdesign.com/formats/shopify</loc>
-    <lastmod>2026-12-25T07:47:50.066Z</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://dreamrdesign.com/formats/solidstart</loc>
-    <lastmod>2026-12-25T07:47:50.066Z</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://dreamrdesign.com/formats/sveltekit</loc>
-    <lastmod>2026-12-25T07:47:50.066Z</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://dreamrdesign.com/formats/wordpress</loc>
-    <lastmod>2026-12-25T07:47:50.066Z</lastmod>
+    <lastmod>2026-12-26T19:15:08.595Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://dreamrdesign.com/license</loc>
-    <lastmod>2026-12-25T07:47:50.066Z</lastmod>
+    <lastmod>2026-12-26T19:15:08.595Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://dreamrdesign.com/payment/confirmation</loc>
-    <lastmod>2026-12-25T07:47:50.066Z</lastmod>
+    <lastmod>2026-12-26T19:15:08.595Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://dreamrdesign.com/pricing</loc>
-    <lastmod>2026-12-25T07:47:50.066Z</lastmod>
+    <lastmod>2026-12-26T19:15:08.595Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://dreamrdesign.com/privacy</loc>
-    <lastmod>2026-12-25T07:47:50.066Z</lastmod>
+    <lastmod>2026-12-26T19:15:08.595Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://dreamrdesign.com/solutions</loc>
-    <lastmod>2026-12-25T07:47:50.066Z</lastmod>
+    <lastmod>2026-12-26T19:15:08.595Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://dreamrdesign.com/solutions/design-mcp-server</loc>
-    <lastmod>2026-12-25T07:47:50.066Z</lastmod>
+    <lastmod>2026-12-26T19:15:08.595Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://dreamrdesign.com/solutions/design-md-templates</loc>
-    <lastmod>2026-12-25T07:47:50.066Z</lastmod>
+    <lastmod>2026-12-26T19:15:08.595Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://dreamrdesign.com/solutions/github-pages-themes</loc>
-    <lastmod>2026-12-25T07:47:50.066Z</lastmod>
+    <lastmod>2026-12-26T19:15:08.595Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://dreamrdesign.com/solutions/github-website-templates</loc>
-    <lastmod>2026-12-25T07:47:50.066Z</lastmod>
+    <lastmod>2026-12-26T19:15:08.595Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://dreamrdesign.com/solutions/netlify-templates</loc>
-    <lastmod>2026-12-25T07:47:50.066Z</lastmod>
+    <lastmod>2026-12-26T19:15:08.595Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://dreamrdesign.com/solutions/small-business-website-templates</loc>
-    <lastmod>2026-12-25T07:47:50.066Z</lastmod>
+    <lastmod>2026-12-26T19:15:08.595Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://dreamrdesign.com/solutions/static-website-templates</loc>
-    <lastmod>2026-12-25T07:47:50.066Z</lastmod>
+    <lastmod>2026-12-26T19:15:08.595Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://dreamrdesign.com/solutions/vibe-coding-website-templates</loc>
-    <lastmod>2026-12-25T07:47:50.066Z</lastmod>
+    <lastmod>2026-12-26T19:15:08.595Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://dreamrdesign.com/solutions/website-templates-for-ai-agents</loc>
-    <lastmod>2026-12-25T07:47:50.066Z</lastmod>
+    <lastmod>2026-12-26T19:15:08.595Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://dreamrdesign.com/status</loc>
-    <lastmod>2026-12-25T07:47:50.066Z</lastmod>
+    <lastmod>2026-12-26T19:15:08.595Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://dreamrdesign.com/team</loc>
-    <lastmod>2026-12-25T07:47:50.066Z</lastmod>
+    <loc>https://dreamrdesign.com/team/ian-wiedenman</loc>
+    <lastmod>2026-12-26T19:15:08.595Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://dreamrdesign.com/terms</loc>
-    <lastmod>2026-12-25T07:47:50.066Z</lastmod>
+    <lastmod>2026-12-26T19:15:08.595Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://dreamrdesign.com/updates</loc>
-    <lastmod>2026-12-25T07:47:50.066Z</lastmod>
+    <lastmod>2026-12-26T19:15:08.595Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://dreamrdesign.com/websites</loc>
-    <lastmod>2026-12-25T07:47:50.066Z</lastmod>
+    <lastmod>2026-12-26T19:15:08.595Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://dreamrdesign.com/websites/anther</loc>
-    <lastmod>2026-12-25T07:47:50.066Z</lastmod>
+    <lastmod>2026-12-26T19:15:08.595Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://dreamrdesign.com/websites/bramblecut</loc>
-    <lastmod>2026-12-25T07:47:50.066Z</lastmod>
+    <lastmod>2026-12-26T19:15:08.595Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://dreamrdesign.com/websites/brasswick</loc>
-    <lastmod>2026-12-25T07:47:50.066Z</lastmod>
+    <lastmod>2026-12-26T19:15:08.595Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://dreamrdesign.com/websites/categories</loc>
+    <lastmod>2026-12-26T19:15:08.595Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://dreamrdesign.com/websites/categories/agency</loc>
+    <lastmod>2026-12-26T19:15:08.595Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://dreamrdesign.com/websites/categories/business</loc>
+    <lastmod>2026-12-26T19:15:08.595Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://dreamrdesign.com/websites/categories/ecommerce</loc>
+    <lastmod>2026-12-26T19:15:08.595Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://dreamrdesign.com/websites/categories/food-drink</loc>
+    <lastmod>2026-12-26T19:15:08.595Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://dreamrdesign.com/websites/categories/health</loc>
+    <lastmod>2026-12-26T19:15:08.595Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://dreamrdesign.com/websites/formats</loc>
+    <lastmod>2026-12-26T19:15:08.595Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://dreamrdesign.com/websites/formats/astro</loc>
+    <lastmod>2026-12-26T19:15:08.595Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://dreamrdesign.com/websites/formats/eleventy</loc>
+    <lastmod>2026-12-26T19:15:08.595Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://dreamrdesign.com/websites/formats/gatsby</loc>
+    <lastmod>2026-12-26T19:15:08.595Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://dreamrdesign.com/websites/formats/ghost</loc>
+    <lastmod>2026-12-26T19:15:08.595Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://dreamrdesign.com/websites/formats/html</loc>
+    <lastmod>2026-12-26T19:15:08.595Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://dreamrdesign.com/websites/formats/hugo</loc>
+    <lastmod>2026-12-26T19:15:08.595Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://dreamrdesign.com/websites/formats/jekyll</loc>
+    <lastmod>2026-12-26T19:15:08.595Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://dreamrdesign.com/websites/formats/nextjs</loc>
+    <lastmod>2026-12-26T19:15:08.595Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://dreamrdesign.com/websites/formats/nuxt</loc>
+    <lastmod>2026-12-26T19:15:08.595Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://dreamrdesign.com/websites/formats/shopify</loc>
+    <lastmod>2026-12-26T19:15:08.595Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://dreamrdesign.com/websites/formats/solidstart</loc>
+    <lastmod>2026-12-26T19:15:08.595Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://dreamrdesign.com/websites/formats/sveltekit</loc>
+    <lastmod>2026-12-26T19:15:08.595Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://dreamrdesign.com/websites/formats/wordpress</loc>
+    <lastmod>2026-12-26T19:15:08.595Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://dreamrdesign.com/websites/loudspoke</loc>
-    <lastmod>2026-12-25T07:47:50.066Z</lastmod>
+    <lastmod>2026-12-26T19:15:08.595Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://dreamrdesign.com/websites/merrow</loc>
-    <lastmod>2026-12-25T07:47:50.066Z</lastmod>
+    <lastmod>2026-12-26T19:15:08.595Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://dreamrdesign.com/websites/oddmass</loc>
-    <lastmod>2026-12-25T07:47:50.066Z</lastmod>
+    <lastmod>2026-12-26T19:15:08.595Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://dreamrdesign.com/websites/otterlight</loc>
-    <lastmod>2026-12-25T07:47:50.066Z</lastmod>
+    <lastmod>2026-12-26T19:15:08.595Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://dreamrdesign.com/websites/sublevel</loc>
-    <lastmod>2026-12-25T07:47:50.066Z</lastmod>
+    <lastmod>2026-12-26T19:15:08.595Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://dreamrdesign.com/websites/surgehall</loc>
+    <lastmod>2026-12-26T19:15:08.595Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>

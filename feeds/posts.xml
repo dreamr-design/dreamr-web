@@ -15,7 +15,1849 @@
     <description><![CDATA[ Dreamlike website themes, free and premium, released for many frameworks and CMSs, with forms and chat already wired in. ]]></description>
     <link>https://dreamrdesign.com/blog</link>
     <generator>OMEGA (@omega.js/web)</generator>
-    <lastBuildDate>Fri, 25 Dec 2026 07:47:50 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 19:15:08 GMT</lastBuildDate>
     <language><![CDATA[ en ]]></language>
+    <item>
+      <title><![CDATA[ How to Use Claude Code to Build a Website in Six Prompts ]]></title>
+      <link>https://dreamrdesign.com/blog/build-a-website-with-claude-code</link>
+      <guid isPermaLink="true">https://dreamrdesign.com/blog/build-a-website-with-claude-code</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[ One real run from a flower theme to a garden studio: what you need, two files to copy, all six prompts in full, and how to put your site online. ]]></description>
+      <content:encoded><![CDATA[ <p>Put a finished theme in a folder, add two short text files about your business, and give Claude Code six prompts. A few short ones follow for the form, the photos and a clean copy, and that copy goes onto a free host. That’s how to use Claude Code to build a website, and you don’t write a line of code.</p>
+<p>You need a paid Claude plan, the desktop app, a few free accounts and the plain facts of your business: what you sell, what it costs, how people reach you.</p>
+<p>Below is one real run, from a flower theme to a garden studio. You get the pictures from before and after, all six prompts, both files to copy, and the fault that filled the whole screen on the way.</p>
+<h2>Key takeaways</h2>
+<ul>
+<li><strong>Start from a finished theme, not an empty folder.</strong> Your prompts then go into your business, not into its looks.</li>
+<li><strong>Write your facts down first.</strong> Claude may make up whatever is missing.</li>
+<li><strong>Tell Claude to look.</strong> Ask for pictures at 390 and 1440 pixels wide, and ask again after each fix.</li>
+<li><strong>Plan on $20 for the first month</strong>, and $11.81 a year if you want your own .com.</li>
+<li><strong>Press Make public on Netlify.</strong> On a new account your site starts private, and nobody else can open it.</li>
+</ul>
+<h2>Contents</h2>
+<ul>
+<li><a href="#what-six-prompts-made-of-a-flower-theme">What six prompts made of a flower theme</a></li>
+<li><a href="#what-you-need-a-paid-plan-one-app-and-a-theme">What you need: a paid plan, one app and a theme</a></li>
+<li><a href="#set-up-one-folder-the-theme-your-facts-your-rules">Set up one folder: the theme, your facts, your rules</a></li>
+<li><a href="#three-prompts-that-make-the-site-yours">Three prompts that make the site yours</a></li>
+<li><a href="#three-prompts-that-catch-what-is-broken">Three prompts that catch what is broken</a></li>
+<li><a href="#put-it-online-without-a-terminal">Put it online without a terminal</a></li>
+<li><a href="#when-it-goes-wrong-say-what-you-see">When it goes wrong, say what you see</a></li>
+<li><a href="#change-it-next-month-in-four-moves">Change it next month in four moves</a></li>
+<li><a href="#questions-and-answers">Questions and answers</a></li>
+</ul>
+<h2 id="what-six-prompts-made-of-a-flower-theme">What six prompts made of a flower theme</h2>
+<p>Yes, Claude Code can build a good small business site. It helps to hand it two things: a finished design and your own facts. Here’s one it made that way.</p>
+<p>On December 24, 2026, we gave Claude (Opus 5.6, inside Claude Code) a copy of Anther, a theme for a flower studio. This one is ours. The job was to turn it into the site of Tansy Row, a garden design studio in Portland, Maine. The studio is made up. The website isn’t.</p>
+<p>This is the home page before the first prompt:</p>
+<p><picture>
+<source data-lazy="@srcset /assets/images/blog/post-1798185778/before-home-320px.webp" media="(max-width: 320px)" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185778/before-home-640px.webp" media="(max-width: 640px)" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185778/before-home-1024px.webp" media="(max-width: 1024px)" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185778/before-home.webp" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185778/before-home-320px.jpg" media="(max-width: 320px)">
+<source data-lazy="@srcset /assets/images/blog/post-1798185778/before-home-640px.jpg" media="(max-width: 640px)">
+<source data-lazy="@srcset /assets/images/blog/post-1798185778/before-home-1024px.jpg" media="(max-width: 1024px)">
+<source data-lazy="@srcset /assets/images/blog/post-1798185778/before-home.jpg" media="(min-width: 1025px)">
+<img
+src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
+data-lazy="@src /assets/images/blog/post-1798185778/before-home.jpg"
+alt="Home page of the Anther flower theme: the name Anther in huge letters over a photo of red and orange flowers"
+>
+</picture></p>
+<p>And this is the same page after the sixth:</p>
+<p><picture>
+<source data-lazy="@srcset /assets/images/blog/post-1798185778/after-home-320px.webp" media="(max-width: 320px)" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185778/after-home-640px.webp" media="(max-width: 640px)" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185778/after-home-1024px.webp" media="(max-width: 1024px)" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185778/after-home.webp" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185778/after-home-320px.jpg" media="(max-width: 320px)">
+<source data-lazy="@srcset /assets/images/blog/post-1798185778/after-home-640px.jpg" media="(max-width: 640px)">
+<source data-lazy="@srcset /assets/images/blog/post-1798185778/after-home-1024px.jpg" media="(max-width: 1024px)">
+<source data-lazy="@srcset /assets/images/blog/post-1798185778/after-home.jpg" media="(min-width: 1025px)">
+<img
+src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
+data-lazy="@src /assets/images/blog/post-1798185778/after-home.jpg"
+alt="The same page as Tansy Row, a garden design studio: the new name in huge letters over the same photo, and the headline Small city gardens, drawn and planted"
+>
+</picture></p>
+<p>Same look, another business. Each prompt had one job:</p>
+<table>
+<thead>
+<tr>
+<th>Prompt</th>
+<th>What it was for</th>
+<th>What came of it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1. Read and report</td>
+<td>Compare the theme with the facts, change nothing</td>
+<td>What fits, what doesn’t, which photos are wrong, eight open questions</td>
+</tr>
+<tr>
+<td>2. The home page</td>
+<td>New words, empty sections out</td>
+<td>Eight sections became five</td>
+</tr>
+<tr>
+<td>3. The other pages</td>
+<td>About, pricing and contact, no blog</td>
+<td>13 pages became four</td>
+</tr>
+<tr>
+<td>4. Look</td>
+<td>Open each page at two widths</td>
+<td>A name that filled the screen, holes in the layout, a word spilling out on the phone, all fixed</td>
+</tr>
+<tr>
+<td>5. Tidy up</td>
+<td>Titles, sitemap, leftovers</td>
+<td>The old business still named in one file, 11 pictures no page used</td>
+</tr>
+<tr>
+<td>6. Read as a stranger</td>
+<td>Find what is unclear</td>
+<td>Three unclear spots fixed, four left for the owner</td>
+</tr>
+</tbody>
+</table>
+<p><strong>All six took about 43 minutes on a busy Mac</strong>, and much of that was waiting for browser pictures. Please don’t read it as a promise. It was no beginner’s session either: the agent had read all six prompts beforehand and worked under our own house rules. But the prompts are plain English, and anyone can paste them.</p>
+<p>So is this for you? If your site explains what you do and asks people to get in touch, follow along. This page covers a site with a contact form, not an online shop or a booking calendar. If people have to log in, read the web app answer at the end first.</p>
+<h2 id="what-you-need-a-paid-plan-one-app-and-a-theme">What you need: a paid plan, one app and a theme</h2>
+<p>No, Claude Code isn’t free. The free Claude plan <a href="https://code.claude.com/docs/en/setup">leaves it out</a>, and every paid plan has it. This is everything the job takes:</p>
+<table>
+<thead>
+<tr>
+<th>What</th>
+<th>What it costs</th>
+<th>Good to know</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Claude Pro</td>
+<td><a href="https://claude.com/pricing">$20 a month</a>, or $17 a month when you pay $200 for a year</td>
+<td>Before tax. Claude Code is in it</td>
+</tr>
+<tr>
+<td>The Claude desktop app</td>
+<td>Comes with the plan</td>
+<td>Claude Code is built in. It needs <a href="https://support.claude.com/en/articles/10065433-installing-claude-desktop">macOS 13 or Windows 10</a>, or newer</td>
+</tr>
+<tr>
+<td>A finished theme</td>
+<td>Free or premium</td>
+<td>Plain HTML is the easiest to start with</td>
+</tr>
+<tr>
+<td>Four accounts</td>
+<td>Free</td>
+<td>Dreamr for the theme, Slapform for the form, Netlify to go online, Google to be found</td>
+</tr>
+<tr>
+<td>A domain name</td>
+<td><a href="https://porkbun.com/tld/com">$11.81 a year</a> for a .com at Porkbun</td>
+<td>Optional. One seller’s price on December 24, 2026</td>
+</tr>
+</tbody>
+</table>
+<p>One thing may surprise you. Pro has <a href="https://support.claude.com/en/articles/11145838-using-claude-code-with-your-pro-or-max-plan">two limits</a>, one for a five-hour session and one for the week. How fast you get there depends on the model, so this may take more than one sitting. Your folder keeps everything until you’re back. Max costs $100 a month, and it only makes sense when the limits keep stopping you.</p>
+<p><strong>Try this:</strong> take Pro by the month. Your site stays online without it, so you can stop paying and come back when something has to change.</p>
+<h2 id="set-up-one-folder-the-theme-your-facts-your-rules">Set up one folder: the theme, your facts, your rules</h2>
+<p>A good CLAUDE.md says four things: what the site is made of, where your facts are, what Claude may change, and what it must never make up. Ours is below, all ten rules of it. You don’t have to make that file yourself. Claude does, once it has a folder to put it in.</p>
+<h3>The theme and its DESIGN.md</h3>
+<p>Don’t start from an empty folder. Claude’s own makers <a href="https://claude.com/blog/improving-frontend-design-through-skills">wrote in November 2025</a> that a model asked for a landing page with no direction almost always reaches for the Inter font and purple gradients on white. That was about the models of the time.</p>
+<p>People still find AI more useful for code than for design, though. In <a href="https://survey.stackoverflow.co/2026/ai">Stack Overflow’s 2026 survey</a>, mostly of developers, 49% found it useful for design, against 70% or more for building and fixing code.</p>
+<p>So bring the design, and let Claude do the building. <strong>That’s what a Dreamr theme is for: a finished site with its design file beside it.</strong> Claude starts from choices that are already made, and your prompts go into your business.</p>
+<p>Pick the theme closest to how you sell, not only to what you sell. A flower studio has prices, a team and a contact form, and so does a garden studio. In our run, Claude’s first answer was that about half the theme could stay in shape. So <a href="https://dreamrdesign.com/websites">browse the themes</a>, open a live demo, and click through it the way your customer would.</p>
+<p>Found yours? Then get its files. We’ll do it with <a href="https://dreamrdesign.com/websites/anther">Anther</a>:</p>
+<ol>
+<li><strong>Scroll down to Formats on the theme’s page, and press Zip under Plain HTML.</strong> The page asks you to sign in first. An account is free.</li>
+<li><strong>Unzip the file.</strong> On a Mac, double-click it. On Windows, <a href="https://support.microsoft.com/en-us/windows/experience/storage-filemanagement/zip-and-unzip-files">right-click it and choose Extract All</a>. If there’s a folder inside the folder, use the inner one, with index.html in it. Name it after your business, such as “tansy-row”.</li>
+<li><strong>Double-click index.html in that folder</strong>, or “index” if that’s all the name you see. A whole website opens in your browser, and it’s on your own computer.</li>
+</ol>
+<p>This is the list, below the demo on the theme’s page:</p>
+<p><picture>
+<source data-lazy="@srcset /assets/images/blog/post-1798185778/theme-page-320px.webp" media="(max-width: 320px)" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185778/theme-page-640px.webp" media="(max-width: 640px)" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185778/theme-page-1024px.webp" media="(max-width: 1024px)" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185778/theme-page.webp" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185778/theme-page-320px.jpg" media="(max-width: 320px)">
+<source data-lazy="@srcset /assets/images/blog/post-1798185778/theme-page-640px.jpg" media="(max-width: 640px)">
+<source data-lazy="@srcset /assets/images/blog/post-1798185778/theme-page-1024px.jpg" media="(max-width: 1024px)">
+<source data-lazy="@srcset /assets/images/blog/post-1798185778/theme-page.jpg" media="(min-width: 1025px)">
+<img
+src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
+data-lazy="@src /assets/images/blog/post-1798185778/theme-page.jpg"
+alt="The Formats list on Anther's page: Plain HTML, Jekyll, Eleventy and Hugo, each with a Source and a Zip link, and the Zip of Plain HTML framed in orange"
+>
+</picture></p>
+<p>Why <a href="https://dreamrdesign.com/websites/formats/html">plain HTML</a>? It has no build step, so the files in the folder are the site. The other formats are for people who already use a site generator.</p>
+<p>In the same folder sits a file called DESIGN.md. It holds the theme’s colors, its fonts and the reasons for them. Three lines from Anther’s:</p>
+<pre><code class="language-md">Read it before adding a page or a section, then match the voice below instead of inventing a new one.
+
+Voice: real copy, specific numbers, no filler. Never lorem ipsum.
+
+New sections reuse the existing tokens and class patterns before adding any.
+</code></pre>
+<p>Those lines are written to Claude as much as to you. They’re there so that your fifth page looks like your first. Writing one for your own design? Start with your colors, your fonts and your reasons.</p>
+<h3>The app, opened on that folder</h3>
+<ol>
+<li><strong>Install <a href="https://claude.com/download">the Claude desktop app</a> and sign in.</strong> Click the Code tab at the top of the sidebar. That tab is Claude Code.</li>
+<li><strong>Give it your folder.</strong> Under the prompt box, <a href="https://code.claude.com/docs/en/desktop-quickstart">pick Local, then Open folder</a>, and choose the folder you just named. Does the prompt box stand in the middle of the window? Then the folder menu comes first, and Local is under “Runs on”.</li>
+<li><strong>Set the mode to Accept edits.</strong> That’s <a href="https://code.claude.com/docs/en/desktop">the mode selector</a>, in the row under the prompt box or in its + menu. Claude may now save files in your folder without asking each time. At the right end of that row is the model picker. Our run used Opus 5.6, so pick that if it’s listed.</li>
+</ol>
+<p>Do you prefer a terminal? Claude Code runs there too, and <a href="https://code.claude.com/docs/en/quickstart">its quickstart</a> shows how. This page stays with the app.</p>
+<h3>facts.md, the only place your facts live</h3>
+<p>Write down what’s true before Claude writes anything. A tester at <a href="https://www.seedprod.com/claude-code-wordpress/">SeedProd</a>, a company that sells a site builder, left out the address, the opening hours and the prices. Claude Code made them up. The site took under five minutes to build, and fixing it took longer. That was one build, on WordPress, but a gap in your facts is a gap anywhere.</p>
+<p>Copy Tansy Row’s block below into Notes or Notepad, and swap in your own facts. Do it there, because Enter sends the prompt in the app. Then paste it all into the prompt box, and Claude makes the file:</p>
+<pre><code class="language-text">Save this as facts.md in this folder, word for word:
+
+# Tansy Row
+
+- What: a garden design studio for small city gardens and roof terraces
+- Where: 14 Quay Lane, Portland, Maine. We work within 25 miles.
+- Who: Ines Marlow (design) and Theo Brandt (planting)
+- Since: 2019
+- How it works: 1. A visit, 90 minutes, on site. 2. A drawn plan with a plant list, ready in three weeks. 3. Planting, by us or by you.
+- Prices: the visit is $180, taken off the plan. A plan for a garden up to 1,000 square feet is $1,400. Planting days are $650 a day plus plants.
+- We plant natives first, and nothing that needs spraying.
+- Open: Monday to Friday, 8 to 4. Closed in January.
+- Email: hello@tansyrow.example. Phone: (207) 555-0142.
+- We have no blog and no reviews yet.
+- Photos: [which ones are ours, and what each one shows]
+- Bigger jobs: [what a garden over 1,000 square feet costs]
+- Booking: [form, email or phone]. We answer within [time].
+- Visitors: [may drop in, or only by appointment]
+</code></pre>
+<p>The last four lines are new. Our run had no answer to them, so its site has none either.</p>
+<p><strong>When you don’t have something, write that down too.</strong> The line about reviews did its job. Claude’s answer: “you have no reviews yet. I will not write any.”</p>
+<h3>CLAUDE.md, the rules for every session</h3>
+<p>The second file holds your rules, and it goes in the same way:</p>
+<pre><code class="language-text">Save this as CLAUDE.md in this folder, word for word:
+
+# My website
+
+- This is a plain HTML site: no build step. Each page is one .html file, the styles are in assets/css, the behavior in assets/js.
+- Read DESIGN.md before you add or change a section. Use its colors, fonts and spacing. Never add a new color or font.
+- Every fact about my business is in facts.md. If it is not there, ask me. Never make up a review, a number or a name.
+- Keep the footer credit: the theme's free license asks for it.
+- After a change, open the page at 390 and 1440 pixels wide and look at it.
+- Write short sentences. No buzzwords.
+- You may change a size or a number of columns when my name or my number of items does not fit.
+- When my business changes, update DESIGN.md too.
+- Never present a theme photo as our work.
+- Tell me what must be done before the site goes live.
+</code></pre>
+<p>The first six rules are the ones our run had. The last four came out of it. Nothing told Claude it could make room, the design file went on describing the old business, the photos weren’t ours to claim, and we never asked what was left to do.</p>
+<p>Claude <a href="https://code.claude.com/docs/en/memory">reads this file at the start of every session</a>, so start a new session on the same folder now: click + New in the sidebar, or press Cmd+N on a Mac and Ctrl+N on Windows. Keep the file under 200 lines, the same page advises, because a longer one is followed less well.</p>
+<p>How far can you trust it? It’s guidance, not a lock, and the docs say so themselves. We saw it happen. The rule about looking at the page was there from the start, and a broken page still stood until a prompt asked for a look. That’s why the prompts ask again.</p>
+<p><strong>Try this:</strong> ask Claude to read facts.md back to you. Correct what’s wrong, and take a line out before you guess it.</p>
+<h2 id="three-prompts-that-make-the-site-yours">Three prompts that make the site yours</h2>
+<p>No, you don’t need to know how to code. You need to know your business.</p>
+<p>Anthropic, the company behind Claude, <a href="https://www.anthropic.com/research/claude-code-expertise">studied Claude Code sessions</a> from October 2025 to April 2026, and had a model judge each one. In sessions that wrote code, people in software jobs got at least part of what they wanted 89% of the time, and people in other jobs 88%. Across all sessions, people new to their task still did 77% of the time. On the study’s strict count, which wants hard proof in the session, the three shares were 34%, 29% and 15%.</p>
+<p><strong>What helps most is knowing your subject</strong>, more than knowing code, the study says. You know your prices, your customers and your town. That’s the half you bring.</p>
+<p>The prompts below are word for word the ones we used. Where we added something, it stands in a paragraph of its own at the end, and we tell you why. Swap “flower studio” for your theme’s business and “garden design studio” for yours. Use your theme’s page names, too. Claude lists them in its first answer.</p>
+<h3>Prompt 1: let it read before it writes</h3>
+<p>Set the mode selector to Plan first, so Claude answers before it edits. That’s our addition. Edits are then <a href="https://code.claude.com/docs/en/permission-modes">usually blocked</a> until you say yes, though a command that Claude runs while it plans can still change a file.</p>
+<pre><code class="language-text">Read CLAUDE.md, DESIGN.md and facts.md. This is a finished theme for a flower studio. I want it to become the website of my garden design studio. Do not change anything yet. Tell me which pages and sections fit my facts, which do not, and what you still need from me.
+
+Also tell me which photos are wrong for my business, and what the contact form needs before it can reach me.
+</code></pre>
+<p><strong>If Claude asks whether to go ahead, pick the answer that keeps planning.</strong> A yes would start the work at once, before you’ve read what it found. If it just answers, read on.</p>
+<p>Our answer was blunt, in a good way. On the photos: “None of the eleven shows a garden or a roof terrace.” On the theme’s dates and issue numbers: “It looks nice, but it says you publish a weekly.”</p>
+<p>The second paragraph is new. None of our prompts named the photos or the form, and those were the two biggest gaps. Claude brought up both by itself, but you’d better ask.</p>
+<p>Then argue with it. In <a href="https://claude.com/resources/articles/auto-mode-default-in-claude-code">Anthropic’s own data</a>, people turn down 39% of the plans Claude shows them. A no is normal, and it costs you nothing yet.</p>
+<h3>Prompt 2: the home page, with only what is true</h3>
+<p><strong>Make a backup first.</strong> Copy the whole folder, and put the date in the copy’s name, such as “tansy-row backup 2026-12-24”. Do that before every session from here on, and never work in a backup.</p>
+<p>Then set the mode selector back to Accept edits, and leave it there. Claude now changes files without asking, but it may still ask before it runs a command. Read what the command is for. If it looks at your pages or works on files in your site’s folder, say yes. Starting a small server on your computer, to show the site in the app, is a yes too. If Claude wants to install something first, say no, and tell it to open the .html files directly. Anything else is a no, until it has told you why.</p>
+<pre><code class="language-text">Rewrite the home page for my studio. Use only what is in facts.md. Keep the layout, the classes and the styles. When a section has nothing true to say, take it out.
+
+Then open the page at 390 and 1440 pixels wide. If my name or my number of items does not fit, change the size or the number of columns until it does.
+</code></pre>
+<p>Out went the market report, the workshops, and the customer letters with the big numbers, since we had nothing true to put there. Two sections got a new job: three bouquet sizes became the three steps to a garden, and the priced weddings and events became what a garden costs. The cover, the letter and the closing band stayed, with new words. The picture shows the same, section by section:</p>
+<p><picture>
+<source data-lazy="@srcset /assets/images/blog/post-1798185778/section-map-320px.webp" media="(max-width: 320px)" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185778/section-map-640px.webp" media="(max-width: 640px)" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185778/section-map-1024px.webp" media="(max-width: 1024px)" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185778/section-map.webp" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185778/section-map-320px.jpg" media="(max-width: 320px)">
+<source data-lazy="@srcset /assets/images/blog/post-1798185778/section-map-640px.jpg" media="(max-width: 640px)">
+<source data-lazy="@srcset /assets/images/blog/post-1798185778/section-map-1024px.jpg" media="(max-width: 1024px)">
+<source data-lazy="@srcset /assets/images/blog/post-1798185778/section-map.jpg" media="(min-width: 1025px)">
+<img
+src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
+data-lazy="@src /assets/images/blog/post-1798185778/section-map.jpg"
+alt="The eight home page sections before and after: the cover, the editor’s letter and the closing band were kept, the bouquet sizes became three steps, the event prices became what it costs, and the market report, the workshops and the customer letters went out"
+>
+</picture></p>
+<p>The second paragraph is new here too, for a reason you can see under prompt 4.</p>
+<h3>Prompt 3: the other pages</h3>
+<pre><code class="language-text">Do the same for the about, pricing and contact pages. Remove the blog and every link to it.
+</code></pre>
+<p>Nine blog pages went. Four price cards became three, and five people became two. The timeline on the about page disappeared, because we had one date for it. Do you have a blog? Then leave out the second sentence.</p>
+<p><strong>Try this:</strong> send the three prompts one at a time, and open the page in your browser after each one. Read the prices first. They’re the part you know by heart.</p>
+<h2 id="three-prompts-that-catch-what-is-broken">Three prompts that catch what is broken</h2>
+<p>Claude can see your site the way you do. In the app’s Browser pane it opens a page, takes screenshots, clicks and fills in forms. Just don’t wait for it to think of that. Put it in the prompt.</p>
+<h3>Prompt 4: open every page and look</h3>
+<pre><code class="language-text">Open every page at 390 and 1440 pixels wide, take a picture of each, look at them, and fix what is broken.
+
+After each fix, take the picture again and look for something new that broke.
+</code></pre>
+<p>This is what it found on our home page:</p>
+<p><picture>
+<source data-lazy="@srcset /assets/images/blog/post-1798185778/fault-320px.webp" media="(max-width: 320px)" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185778/fault-640px.webp" media="(max-width: 640px)" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185778/fault-1024px.webp" media="(max-width: 1024px)" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185778/fault.webp" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185778/fault-320px.jpg" media="(max-width: 320px)">
+<source data-lazy="@srcset /assets/images/blog/post-1798185778/fault-640px.jpg" media="(max-width: 640px)">
+<source data-lazy="@srcset /assets/images/blog/post-1798185778/fault-1024px.jpg" media="(max-width: 1024px)">
+<source data-lazy="@srcset /assets/images/blog/post-1798185778/fault.jpg" media="(min-width: 1025px)">
+<img
+src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
+data-lazy="@src /assets/images/blog/post-1798185778/fault.jpg"
+alt="The name Tansy Row broken over two lines, so large that it fills the whole first screen and pushes the photo and the headline down"
+>
+</picture></p>
+<p>“Tansy Row” is longer than “Anther”. The name broke over two lines and filled the whole first screen, with the headline pushed down to the bottom edge. One size in the stylesheet fixed it. Then the fix broke something else: the footer cut the tail off the “y”, and our studio was called “Tansv Row”. That took two tries. So the second paragraph of the prompt is new, and it’s there for one letter.</p>
+<p>The other width matters just as much. 390 pixels is about a phone, 1440 about a laptop, and in November 2026 phones had <a href="https://gs.statcounter.com/platform-market-share/desktop-mobile-tablet">60.9% of the web’s use worldwide</a>, on Statcounter’s count. On our site, the word “Portland” spilled out of a little postage stamp. To see that width yourself, ask Claude to show you its 390 picture. Here’s the home page on a phone after the fixes:</p>
+<p><picture>
+<source data-lazy="@srcset /assets/images/blog/post-1798185778/after-home-phone-320px.webp" media="(max-width: 320px)" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185778/after-home-phone-640px.webp" media="(max-width: 640px)" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185778/after-home-phone-1024px.webp" media="(max-width: 1024px)" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185778/after-home-phone.webp" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185778/after-home-phone-320px.jpg" media="(max-width: 320px)">
+<source data-lazy="@srcset /assets/images/blog/post-1798185778/after-home-phone-640px.jpg" media="(max-width: 640px)">
+<source data-lazy="@srcset /assets/images/blog/post-1798185778/after-home-phone-1024px.jpg" media="(max-width: 1024px)">
+<source data-lazy="@srcset /assets/images/blog/post-1798185778/after-home-phone.jpg" media="(min-width: 1025px)">
+<img
+src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
+data-lazy="@src /assets/images/blog/post-1798185778/after-home-phone.jpg"
+alt="The Tansy Row home page on a phone: the name fits on one line over the flower photo, with the headline under it"
+>
+</picture></p>
+<h3>Prompt 5: titles, a sitemap and the last of the old business</h3>
+<p>Every page needs a title of its own. Google <a href="https://developers.google.com/search/docs/fundamentals/seo-starter-guide">asks for one</a> that is clear, short, and says what’s on that page and no other.</p>
+<pre><code class="language-text">Give every page its own title and description, add a sitemap.xml for https://tansyrow.example, and search all files for anything left from the old flower studio.
+
+Rewrite DESIGN.md so it describes my business, and delete the pictures no page uses.
+</code></pre>
+<p>Do you own a domain already? Put it in there. If not, keep a stand-in that ends in .example, as we did. You swap it once the site is live.</p>
+<p>A sitemap is a small file that lists your pages for search engines. Google says <a href="https://developers.google.com/search/docs/crawling-indexing/sitemaps/overview">a site of about 500 pages or fewer</a> might not need one. It also says a new site with few links to it might. Yours is new, so take it.</p>
+<p>In our run the visible pages were clean. The leftovers were behind them: the design file still named the flower studio, and with the old sections and the blog gone, 11 pictures were on no page. The new paragraph sweeps up both.</p>
+<p>Then check the titles and descriptions yourself. Google <a href="https://developers.google.com/search/docs/fundamentals/using-gen-ai-content">wants the facts in AI-made text checked by hand</a> before you publish, titles and image descriptions included. They hardly show on the page, so have Claude list them:</p>
+<pre><code class="language-text">List every page's title, description and image descriptions, so I can check them.
+</code></pre>
+<h3>Prompt 6: read it like a stranger</h3>
+<pre><code class="language-text">Read my site as a first-time visitor who wants a garden. List what is unclear, then fix the three worst.
+
+Then list what only I can fix, and what I must do before the site goes live.
+</code></pre>
+<p>Swap “a garden” for what your customer is after. On our site, Claude tripped over three things. “Book a visit” led to a page that never mentioned a visit. The $180 was “taken off the plan”, but not what that left to pay, so the site now says $1,220. And “natives first” never said that natives are plants. The contact page afterwards:</p>
+<p><picture>
+<source data-lazy="@srcset /assets/images/blog/post-1798185778/after-contact-320px.webp" media="(max-width: 320px)" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185778/after-contact-640px.webp" media="(max-width: 640px)" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185778/after-contact-1024px.webp" media="(max-width: 1024px)" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185778/after-contact.webp" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185778/after-contact-320px.jpg" media="(max-width: 320px)">
+<source data-lazy="@srcset /assets/images/blog/post-1798185778/after-contact-640px.jpg" media="(max-width: 640px)">
+<source data-lazy="@srcset /assets/images/blog/post-1798185778/after-contact-1024px.jpg" media="(max-width: 1024px)">
+<source data-lazy="@srcset /assets/images/blog/post-1798185778/after-contact.jpg" media="(min-width: 1025px)">
+<img
+src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
+data-lazy="@src /assets/images/blog/post-1798185778/after-contact.jpg"
+alt="The contact page under the headline Book a visit, with the price of the visit beside it"
+>
+</picture></p>
+<p>Some gaps are yours alone. Ours were the four lines we later added to facts.md. The new paragraph gets you that list in writing.</p>
+<p><strong>Try this:</strong> send all three, then have Claude show you facts.md, and read every page out loud beside it. You’ll hear the sentence you would never say to a customer.</p>
+<h2 id="put-it-online-without-a-terminal">Put it online without a terminal</h2>
+<p>Drag a clean copy of your folder onto Netlify Drop, make the site public, and it’s live. You need no terminal and no GitHub account. Publishing wasn’t part of our run, so these steps come from the hosts’ own help pages.</p>
+<h3>First the form and the photos</h3>
+<p>The theme’s form is ready. Paste in one id, and messages reach your inbox. The id comes from <a href="https://slapform.com">Slapform</a>, our sister service, which the theme is already set up for: make a free account, choose New Form, and copy the id from your dashboard. Then send Claude this:</p>
+<pre><code class="language-text">My Slapform form id is [id]. Put it into contact.html, turn on the form script at the bottom of that page, and write a new thank-you line: [your sentence].
+</code></pre>
+<p>Now the photos. Put yours into the folder assets/img, where the theme keeps its own. Then send the prompt below with the names of your own files.</p>
+<p>iPhones can save photos <a href="https://support.apple.com/en-us/116944">as HEIF</a> instead of JPG, in files that end in .heic. On a Mac, open one in Preview, choose File, then Export, and save it as a JPEG. For new photos, pick Most Compatible on the iPhone, in Settings under Camera, Formats. Or leave it to the prompt: on Windows, Claude may ask to install a tool for it, and for this one job that’s a yes.</p>
+<pre><code class="language-text">I put my photos in assets/img: front-garden.jpg, roof-terrace.jpg and the-two-of-us.jpg. Make front-garden.jpg the big photo on the home page. Tell me where the other two fit best, and wait for my yes.
+
+If a photo is not a real JPG, convert it first. Shrink them so the pages load fast, and write a short description for each.
+</code></pre>
+<p>A plain phone picture of your own work beats the prettiest flower that isn’t yours.</p>
+<h3>Five steps to a live address</h3>
+<ol>
+<li><strong>Have Claude make the upload copy.</strong> Everything in the folder you drop goes online, so your notes stay out. Send the prompt under this list with your folder’s name in it, and say yes if Claude asks to write beside the folder.</li>
+<li><strong>Drop it.</strong> Make a free account at Netlify, open <a href="https://app.netlify.com/drop">Netlify Drop</a>, and <a href="https://docs.netlify.com/deploy/create-deploys/">drag the upload copy onto the page</a>.</li>
+<li><strong>Press Make public.</strong> Without this step you have a site nobody else can open. <a href="https://docs.netlify.com/manage/security/secure-access-to-sites/project-visibility/">New sites start private</a> on Netlify teams created since July 28, 2026, so expect it on a new account. No button in sight? Open your project and go to Project configuration, General, Visitor access, Project visibility. Choose public for production deploys, and save.</li>
+<li><strong>Pick your address.</strong> Make public also lets you change the project name, and your netlify.app address changes with it.</li>
+<li><strong>Test it on your phone.</strong> Open the address there, and send yourself a message through the form.</li>
+</ol>
+<pre><code class="language-text">Make a copy of this folder right beside it, and name the copy &quot;tansy-row upload&quot;. Leave out every file that ends in .md and the folder .claude. If there is an older upload copy, replace it. Change nothing in this folder.
+</code></pre>
+<p>This is the page from step two:</p>
+<p><picture>
+<source data-lazy="@srcset /assets/images/blog/post-1798185778/netlify-drop-320px.webp" media="(max-width: 320px)" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185778/netlify-drop-640px.webp" media="(max-width: 640px)" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185778/netlify-drop-1024px.webp" media="(max-width: 1024px)" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185778/netlify-drop.webp" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185778/netlify-drop-320px.jpg" media="(max-width: 320px)">
+<source data-lazy="@srcset /assets/images/blog/post-1798185778/netlify-drop-640px.jpg" media="(max-width: 640px)">
+<source data-lazy="@srcset /assets/images/blog/post-1798185778/netlify-drop-1024px.jpg" media="(max-width: 1024px)">
+<source data-lazy="@srcset /assets/images/blog/post-1798185778/netlify-drop.jpg" media="(min-width: 1025px)">
+<img
+src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
+data-lazy="@src /assets/images/blog/post-1798185778/netlify-drop.jpg"
+alt="Netlify Drop: a large dashed frame that says Drag &amp; drop to publish instantly, with an Upload your project button"
+>
+</picture></p>
+<p>One catch: on the free plan, a public site wears a <a href="https://www.netlify.com/pricing/">“Powered by Netlify” badge</a>. The address works as it is, though. If you’re happy with it, go straight to the part about Google.</p>
+<h3>Your own name takes two records</h3>
+<p>A record is one line in your domain’s settings that says where its visitors should go. You need two, and Netlify writes them out for you:</p>
+<ol>
+<li>Buy the domain, at Porkbun for example.</li>
+<li>On Netlify, open your project’s Domain management. <a href="https://docs.netlify.com/manage/domains/manage-domains/assign-a-domain-to-your-site-app/">Choose Add a domain</a>, then Add a domain you already own, and type it in. When Netlify asks who handles the DNS, choose the external provider.</li>
+<li>Select Pending DNS verification next to the domain. It shows your exact records. They look much like the table below. Where the two differ, Netlify’s screen wins.</li>
+<li>At the seller, open the records. <a href="https://kb.porkbun.com/article/231-how-to-add-dns-records-on-porkbun">At Porkbun</a>, press DNS under the domain’s name. Remove old A, ALIAS and CNAME records, but only those for your address without www, or for www itself. Leave the rest alone, above all MX, which brings your email.</li>
+<li>Press Add Record for each new one. “Name” is called Host there, and stays empty for the first row. “Points to” is Answer, or IPv4 Address for the first row. Press Add after each.</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th>Type</th>
+<th>Name</th>
+<th>Points to</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A</td>
+<td><code>@</code></td>
+<td><code>75.2.60.5</code></td>
+</tr>
+<tr>
+<td>CNAME</td>
+<td><code>www</code></td>
+<td>your own netlify.app address</td>
+</tr>
+</tbody>
+</table>
+<p>Netlify <a href="https://docs.netlify.com/manage/domains/secure-domains-with-https/https-ssl/">turns on the padlock</a> by itself. Still nothing <a href="https://docs.netlify.com/manage/domains/configure-domains/configure-external-dns/">after 24 hours</a>? Then look for a typo in the records.</p>
+<h3>Tell Google the site exists</h3>
+<p>Search Console is <a href="https://support.google.com/webmasters/answer/9128668">Google’s free service</a> for site owners. Prove the site is yours, and it takes your sitemap:</p>
+<ol>
+<li>Open <a href="https://search.google.com/search-console">Search Console</a> and sign in with your Google account. In the property menu, <a href="https://support.google.com/webmasters/answer/34592">choose Add property</a>, then Website property if it asks, then URL prefix, and paste your site’s address.</li>
+<li>As proof, <a href="https://support.google.com/webmasters/answer/9008080">pick the HTML tag</a> and copy it.</li>
+<li>Send Claude the prompt below.</li>
+<li>Publish again: send Claude the upload copy prompt from “Five steps to a live address” once more, and drag the new copy onto the field at the bottom of your site’s Deploys page. Then press Verify in Search Console.</li>
+<li>Open <a href="https://support.google.com/webmasters/answer/7451001">the Sitemaps report</a>, paste your sitemap’s address, and press Submit. It looks like <code>https://tansyrow.example/sitemap.xml</code>.</li>
+</ol>
+<pre><code class="language-text">My site is live at [address]. Put that address into sitemap.xml, and everywhere else the old one still stands.
+
+Then put this Google tag into the head of index.html: [tag]
+</code></pre>
+<p>A change can take a few hours or several months to show up in search, Google says, so don’t put it off.</p>
+<p>The five steps, your domain and Google, in one picture to save:</p>
+<p><picture>
+<source data-lazy="@srcset /assets/images/blog/post-1798185778/go-live-320px.webp" media="(max-width: 320px)" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185778/go-live-640px.webp" media="(max-width: 640px)" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185778/go-live-1024px.webp" media="(max-width: 1024px)" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185778/go-live.webp" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185778/go-live-320px.jpg" media="(max-width: 320px)">
+<source data-lazy="@srcset /assets/images/blog/post-1798185778/go-live-640px.jpg" media="(max-width: 640px)">
+<source data-lazy="@srcset /assets/images/blog/post-1798185778/go-live-1024px.jpg" media="(max-width: 1024px)">
+<source data-lazy="@srcset /assets/images/blog/post-1798185778/go-live.jpg" media="(min-width: 1025px)">
+<img
+src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
+data-lazy="@src /assets/images/blog/post-1798185778/go-live.jpg"
+alt="Seven steps in order: have Claude make the upload copy without the .md files and the .claude folder, drag the copy onto Netlify Drop, press Make public because new sites start private, pick your address, open it on your phone and test the form with its form id in contact.html, add your domain with two records, prove the site is yours, then give Google your sitemap"
+>
+</picture></p>
+<h3>Why Netlify, and not another free host</h3>
+<p>Netlify takes your folder straight from the browser, and its free plan works with a domain of your own. For a business, we’d skip two others. GitHub Pages <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits">bars online businesses and online shops</a>, and a business site comes close to that line. Vercel’s free plan is <a href="https://vercel.com/legal/terms">for personal or non-commercial use</a>. For a club or a hobby, GitHub Pages is fine, and we have <a href="https://dreamrdesign.com/solutions/github-pages-themes">themes for it</a>.</p>
+<p><strong>Try this:</strong> publish on the netlify.app address today, even with two photos missing. Send it to one person who has never seen your business, and ask what they would click.</p>
+<h2 id="when-it-goes-wrong-say-what-you-see">When it goes wrong, say what you see</h2>
+<p>Find what you see on the left, and do what stands on the right.</p>
+<table>
+<thead>
+<tr>
+<th>What you see</th>
+<th>What it is</th>
+<th>What to do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A word is cut off, or a headline fills the screen</td>
+<td>Your text is longer than the theme’s</td>
+<td>Send Claude a picture: “On the phone the headline runs over the edge. Make it fit”</td>
+</tr>
+<tr>
+<td>Visitors get a page that says they have no access</td>
+<td>The site is still private</td>
+<td>Press Make public on Netlify</td>
+</tr>
+<tr>
+<td>“Page not found”</td>
+<td>One cause: <a href="https://answers.netlify.com/t/support-guide-i-ve-deployed-my-site-but-i-still-see-page-not-found/125">the pages lie one folder too deep</a></td>
+<td>Drop the folder that holds index.html itself</td>
+</tr>
+<tr>
+<td>“Site not available”</td>
+<td>The month’s free credits <a href="https://docs.netlify.com/manage/accounts-and-billing/billing/billing-for-credit-based-plans/how-credits-work/">are used up</a></td>
+<td>Wait for the next month, or pay</td>
+</tr>
+<tr>
+<td>A test message doesn’t arrive</td>
+<td>The form id isn’t in, or has a typo</td>
+<td>Send Claude the form prompt again, then publish again</td>
+</tr>
+<tr>
+<td>A price or a review you never wrote</td>
+<td>The fact wasn’t in facts.md</td>
+<td>Add it there, and have Claude compare every page with the file</td>
+</tr>
+</tbody>
+</table>
+<p>Two fixes that didn’t work? Don’t ask for a third. <a href="https://code.claude.com/docs/en/best-practices">Claude’s docs say</a> to clear the chat and write one better prompt. In the app, that’s a new session.</p>
+<p>Did a fix make things worse? Copy your last backup, name the copy “tansy-row new”, and work in that from a new session. The backup itself stays as it is.</p>
+<p><strong>And show Claude what you see, since a picture beats a description.</strong> Take a screenshot, drop it into the prompt box, and add this:</p>
+<pre><code class="language-text">Something is wrong on [page], on [the phone or the computer]. I see [what you see]. I expected [what should be there].
+
+Find the cause, tell me what it is, fix it, and look at the page again at 390 and 1440 pixels wide.
+</code></pre>
+<h2 id="change-it-next-month-in-four-moves">Change it next month in four moves</h2>
+<p>Change the site on your computer, look at it, and drag it to Netlify again:</p>
+<ol>
+<li>Make a backup with the date in its name.</li>
+<li>Send Claude the prompt below.</li>
+<li>Send Claude the upload copy prompt from “Five steps to a live address” again.</li>
+<li>Drag it onto the field at the bottom of the site’s Deploys page.</li>
+</ol>
+<pre><code class="language-text">In facts.md, change [the old fact] to [the new one]. Then find every page that shows the old one, list them, update them, and look at each one at 390 and 1440 pixels wide.
+</code></pre>
+<p>Netlify’s free plan gives you 300 credits a month, and each publish takes 15. <strong>That’s 20 publishes, before anyone visits.</strong> Each GB of traffic takes another 20 credits. So save your small changes up, and publish them together.</p>
+<h2 id="questions-and-answers">Questions and answers</h2>
+<h3>Can Claude Code deploy the site for me?</h3>
+<p>Yes. With Netlify’s own tool installed, it’s one command, <code>netlify deploy --prod</code>, and Claude can run it. You still make the account and sign in yourself. For a first site, dragging is simpler.</p>
+<h3>Is the code really mine?</h3>
+<p>Anthropic <a href="https://www.anthropic.com/legal/consumer-terms">hands you its rights</a> in what Claude writes for you, as far as there are any. This is not legal advice. A theme keeps its own license: a free one from us may go on any business site, as long as the credit in the footer stays. The full text is on <a href="https://dreamrdesign.com/license">our license page</a>.</p>
+<h3>Can Claude Code build a web app?</h3>
+<p>Yes, with logins and data too, but <a href="https://www.reliablesoft.net/claude-code-websites-tutorial/">one tester says</a> apps take longer and need more testing. The risk is a password that ends up where others can read it. Get the plain site live first.</p>
+<p>Your folder is the only thing missing now. Pick <a href="https://dreamrdesign.com/agents/claude-code">a theme for Claude Code</a> that sells the way you do, put your facts beside it, and send the first prompt tonight.</p>
+ ]]></content:encoded>
+      <dc:creator><![CDATA[ Dreamr ]]></dc:creator>
+      <category><![CDATA[ Web Design ]]></category>
+    </item>
+    <item>
+      <title><![CDATA[ How to Make an AI Website Not Look Like AI ]]></title>
+      <link>https://dreamrdesign.com/blog/make-an-ai-website-not-look-ai</link>
+      <guid isPermaLink="true">https://dreamrdesign.com/blog/make-an-ai-website-not-look-ai</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[ Fifteen signs of an AI-made website, how common each one is, how to fix it, and a design file to fill in, so your AI tool knows your choices. ]]></description>
+      <content:encoded><![CDATA[ <p>Make four choices before AI makes them for you: your words, one main color, one heading font, and what sits at the top of the page. Then write them in a file your AI tool reads every time. That’s how to make an AI website not look like AI.</p>
+<p>Is your site live already? Change the words first. Then take out the small label above your headline, the glows and the color fades. You need no design skills and no code, only an honest look at your own page.</p>
+<p>Below you get fifteen signs, each with a fix and a pass mark. Then comes a design file to fill in, the prompts that hand it to Claude Code, Codex or Cursor, and the settings for Lovable, v0 and Bolt.</p>
+<h2>Key takeaways</h2>
+<ul>
+<li><strong>Look for more than purple.</strong> In one count of launch pages, 35% were dark with gray text, and 26% had color fades.</li>
+<li><strong>Put a wish beside every ban.</strong> Ban one look, and AI can reach for the next one.</li>
+<li><strong>Write your choices down, with the reasons.</strong> They go in a file called DESIGN.md, and one line tells your AI tool to read it.</li>
+<li><strong>Aim for one sign left, or none.</strong> Start with the words, then the look, then the rows.</li>
+<li><strong>Measure your contrast.</strong> Normal text needs 4.5 to 1 or more.</li>
+</ul>
+<h2>Contents</h2>
+<ul>
+<li><a href="#the-fifteen-signs-how-common-each-is-and-the-fix">The fifteen signs, how common each is, and the fix</a></li>
+<li><a href="#banning-purple-is-only-half-the-fix">Banning purple is only half the fix</a></li>
+<li><a href="#write-your-choices-down-in-one-design-file">Write your choices down in one design file</a></li>
+<li><a href="#put-one-line-in-claudemd-or-agentsmd">Put one line in CLAUDE.md or AGENTS.md</a></li>
+<li><a href="#fix-the-page-you-have-in-six-moves">Fix the page you have in six moves</a></li>
+<li><a href="#plain-black-on-white-beats-stylish-gray-on-black">Plain black on white beats stylish gray on black</a></li>
+<li><a href="#no-eye-for-design-start-from-a-finished-one">No eye for design? Start from a finished one</a></li>
+<li><a href="#nobody-has-proved-it-costs-you-customers-but-looks-count">Nobody has proved it costs you customers, but looks count</a></li>
+<li><a href="#questions-and-answers">Questions and answers</a></li>
+</ul>
+<h2 id="the-fifteen-signs-how-common-each-is-and-the-fix">The fifteen signs, how common each is, and the fix</h2>
+<p>Look for a dark page with gray text, colors that fade into each other, and a row of equal cards with an icon on top. Those three lead the count below.</p>
+<p>Here are twelve of the fifteen signs on one page. The flower shop is made up. The table under it holds all fifteen, in words.</p>
+<p><picture>
+<source data-lazy="@srcset /assets/images/blog/post-1798185783/signs-map-320px.webp" media="(max-width: 320px)" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185783/signs-map-640px.webp" media="(max-width: 640px)" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185783/signs-map-1024px.webp" media="(max-width: 1024px)" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185783/signs-map.webp" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185783/signs-map-320px.jpg" media="(max-width: 320px)">
+<source data-lazy="@srcset /assets/images/blog/post-1798185783/signs-map-640px.jpg" media="(max-width: 640px)">
+<source data-lazy="@srcset /assets/images/blog/post-1798185783/signs-map-1024px.jpg" media="(max-width: 1024px)">
+<source data-lazy="@srcset /assets/images/blog/post-1798185783/signs-map.jpg" media="(min-width: 1025px)">
+<img
+src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
+data-lazy="@src /assets/images/blog/post-1798185783/signs-map.jpg"
+alt="A made-up flower shop page, dark with a purple and pink fade, with twelve numbered pins on it. A list beside it names each sign and its fix, from the see-through menu bar at the top to the fold-out questions at the bottom"
+>
+</picture></p>
+<p>The shares come from Adrian Krebs. He had a script check <a href="https://htmlpreview.github.io/?https://github.com/AdrianKrebs/design-slop-cop/blob/main/results/index.html">1,390 pages</a> from the part of Hacker News, a forum for tech people, where makers show their projects. His results are from May 2026. The fixes and the pass marks are our advice.</p>
+<table>
+<thead>
+<tr>
+<th>The sign</th>
+<th>Share of pages</th>
+<th>Do this instead</th>
+<th>It passes when</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Dark page with gray text</td>
+<td>35%</td>
+<td>Go dark only when your work calls for it, as a bar or a cinema does. Make the text almost white</td>
+<td>You can say in one sentence why it is dark, and the text reaches <a href="https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html">4.5 to 1</a></td>
+</tr>
+<tr>
+<td>Color fades in backgrounds or in the headline</td>
+<td>26%</td>
+<td>One flat color, or a photo of your own work</td>
+<td>No color melts into another anywhere on the page</td>
+</tr>
+<tr>
+<td>Equal cards, each with an icon on top</td>
+<td>22%</td>
+<td>Give your main offer twice the room, with a photo or a price in it</td>
+<td>Your eye knows where to go first</td>
+</tr>
+<tr>
+<td>Centered headline in Inter or a font like it</td>
+<td>21%</td>
+<td>Move it left, beside a picture. Pick a heading font that suits your trade</td>
+<td>It has left the middle, and you picked the font</td>
+</tr>
+<tr>
+<td>Small badge, a little label above the headline</td>
+<td>17%</td>
+<td>Delete it. Real news goes in the headline</td>
+<td>The headline is the first thing under the menu</td>
+</tr>
+<tr>
+<td>A row of steps: 1, 2, 3</td>
+<td>16%</td>
+<td>Number things only when the order matters</td>
+<td>Swap two steps, and it stops making sense</td>
+</tr>
+<tr>
+<td>Fold-out list of questions</td>
+<td>14%</td>
+<td>Answer each one where it comes up, such as delivery beside the price</td>
+<td>Every question left is one a customer asked</td>
+</tr>
+<tr>
+<td>See-through, blurred panels</td>
+<td>14%</td>
+<td>A solid panel in one of your colors</td>
+<td>Nothing shows through behind text</td>
+</tr>
+<tr>
+<td>A font AI often picks, such as Space Grotesk, Instrument Serif or Geist</td>
+<td>10%</td>
+<td>Look at the shop signs, labels and menus of your trade, and pick from there</td>
+<td>Two fonts at most, and you can say where you saw each one</td>
+</tr>
+<tr>
+<td>Headings and labels in capitals</td>
+<td>9%</td>
+<td>Write them like normal sentences</td>
+<td>One kind of small label in capitals at most, and never a heading</td>
+</tr>
+<tr>
+<td>Colored stripe on one edge of a card</td>
+<td>6%</td>
+<td>Delete it. Show what matters by its size</td>
+<td>No card has one edge in another color</td>
+</tr>
+<tr>
+<td>Purple buttons and links</td>
+<td>5%</td>
+<td>Take a color from something you own: your van, your label, or the notebook your app replaces</td>
+<td>You can point at the thing it came from</td>
+</tr>
+<tr>
+<td>Colored glow around buttons or cards</td>
+<td>5%</td>
+<td>No glow. A thin line does the job</td>
+<td>No shadow has a color</td>
+</tr>
+<tr>
+<td>A row of big numbers</td>
+<td>5%</td>
+<td>Keep the one number you can prove, in the sentence it belongs to</td>
+<td>The page says where the number comes from</td>
+</tr>
+<tr>
+<td>Emoji as menu icons</td>
+<td>1%</td>
+<td>Plain words</td>
+<td>The menu reads well out loud</td>
+</tr>
+</tbody>
+</table>
+<p>The 4.5 to 1 in the first row is contrast: how clearly the text stands out from its background.</p>
+<p><strong>One sign never proves that AI made a page.</strong> <a href="https://adriankrebs.ch/blog/design-slop/">Krebs says so himself</a>. By his own check, maybe 5 to 10% of the script’s hits are wrong. And his pages are product launches, so your neighborhood bakery isn’t in there.</p>
+<p><strong>Try this:</strong> open your home page on a computer, since a phone folds many of these signs away. Go down the table and tick every one you find. For the two rows about fonts, ask your AI tool which fonts the page uses. Write the total on a sticky note. You’ll enjoy watching it drop.</p>
+<h2 id="banning-purple-is-only-half-the-fix">Banning purple is only half the fix</h2>
+<p>AI websites look the same because nobody told the AI what to want. Say nothing about the look, and it hands you the safest one it knows.</p>
+<p>Anthropic, the company behind Claude, <a href="https://claude.com/resources/articles/improving-frontend-design-through-skills">explained it in November 2025</a>. Safe design choices fill the web pages a model learns from, so with no direction it picks from that safe middle. Ask for a landing page, and you almost always get the Inter font, a purple gradient on white and little movement.</p>
+<p>The odd part: Inter isn’t common on the web at all. The <a href="https://almanac.httparchive.org/en/2025/fonts">Web Almanac</a> found it on only about 1.4 to 1.5% of pages in 2025. So AI isn’t just copying the average website. It has a favorite.</p>
+<p>So you ban purple, and you’re done? Half done. A ban does help: tell Claude to avoid Inter, the same article says, and results improve at once. But the model can then settle on another common choice. <strong>So put a wish beside every ban.</strong></p>
+<p>And don’t stop at purple. Purple buttons and links stood on only 5% of Krebs’ pages, far behind these eight signs:</p>
+<p><picture>
+<source data-lazy="@srcset /assets/images/blog/post-1798185783/shares-320px.webp" media="(max-width: 320px)" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185783/shares-640px.webp" media="(max-width: 640px)" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185783/shares-1024px.webp" media="(max-width: 1024px)" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185783/shares.webp" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185783/shares-320px.jpg" media="(max-width: 320px)">
+<source data-lazy="@srcset /assets/images/blog/post-1798185783/shares-640px.jpg" media="(max-width: 640px)">
+<source data-lazy="@srcset /assets/images/blog/post-1798185783/shares-1024px.jpg" media="(max-width: 1024px)">
+<source data-lazy="@srcset /assets/images/blog/post-1798185783/shares.jpg" media="(min-width: 1025px)">
+<img
+src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
+data-lazy="@src /assets/images/blog/post-1798185783/shares.jpg"
+alt="Bar chart of the eight most common signs and purple buttons, on product launch pages: dark pages with gray text lead with 35%, then color fades with 26% and cards with icons on top with 22%. Purple buttons and links are at 5%"
+>
+</picture></p>
+<p>One warning about that last bar. <a href="https://github.com/AdrianKrebs/design-slop-cop">His rule for purple</a> looks at buttons and links alone. A purple fade counts among the 26% with color fades, and he doesn’t say how many of those were purple.</p>
+<p>The default look has moved as well. <a href="https://raw.githubusercontent.com/anthropics/skills/main/skills/frontend-design/SKILL.md">Anthropic’s guide of today</a>, as we read it on December 24, 2026, doesn’t name purple at all. First on its list is a cream page with a big serif font, the kind with little feet, and a clay-colored accent. Second is a near-black page with one bright color. Here is the old look beside those two:</p>
+<p><picture>
+<source data-lazy="@srcset /assets/images/blog/post-1798185783/default-moves-320px.webp" media="(max-width: 320px)" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185783/default-moves-640px.webp" media="(max-width: 640px)" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185783/default-moves-1024px.webp" media="(max-width: 1024px)" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185783/default-moves.webp" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185783/default-moves-320px.jpg" media="(max-width: 320px)">
+<source data-lazy="@srcset /assets/images/blog/post-1798185783/default-moves-640px.jpg" media="(max-width: 640px)">
+<source data-lazy="@srcset /assets/images/blog/post-1798185783/default-moves-1024px.jpg" media="(max-width: 1024px)">
+<source data-lazy="@srcset /assets/images/blog/post-1798185783/default-moves.jpg" media="(min-width: 1025px)">
+<img
+src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
+data-lazy="@src /assets/images/blog/post-1798185783/default-moves.jpg"
+alt="Three small pages. On the left a purple fade on white with a plain headline. One arrow leads to two pages that stand together: a cream page with a big serif headline and a clay button, and a near-black page with one acid green button"
+>
+</picture></p>
+<p>None of these looks is a mistake in itself. Each is right for some projects, Anthropic’s guide says. A look gives you away when it shows up whatever the project is.</p>
+<p><strong>Try this:</strong> ask for what you want, and show it. The weak way:</p>
+<pre><code class="language-text">Make it modern, and no purple.
+</code></pre>
+<p>The better way starts with two photos of things you own. Attach them, put your own things in the brackets, then paste this:</p>
+<pre><code class="language-text">Here are two photos: [our van] and [our shop sign].
+Give me a color code close to [the blue on the van].
+Name two free fonts close to [the lettering on the sign],
+then wait for my pick.
+After that, use the color for the buttons, a plain white
+page, and the font I picked for the headline.
+</code></pre>
+<h2 id="write-your-choices-down-in-one-design-file">Write your choices down in one design file</h2>
+<p>A better prompt fixes the page you’re on, and the next page starts from zero again. So put your choices in one plain text file called DESIGN.md. You don’t have to make it by hand, since your AI tool can write it and save it for you.</p>
+<p>It names your colors, your fonts and your rules. <strong>It also says why you picked each one</strong>, and that’s for the page you never talked about.</p>
+<h3>What a finished one says</h3>
+<p>This one is ours: <a href="https://dreamrdesign.com/websites/anther">Anther</a> is a theme built around a made-up flower studio in Philadelphia. Here is part of its design file, word for word:</p>
+<table>
+<thead>
+<tr>
+<th>Part</th>
+<th>What Anther’s file says</th>
+<th>What it settles</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The idea</td>
+<td>“The site is dressed as the studio’s weekly magazine”</td>
+<td>Why the headline is huge</td>
+</tr>
+<tr>
+<td>Main color</td>
+<td><code>#2433c9</code>, “one saturated blue taken from delphinium and hydrangea”</td>
+<td>One color for buttons, and where it came from</td>
+</tr>
+<tr>
+<td>Page color</td>
+<td><code>#f2f1ed</code>, “cool gallery white”</td>
+<td>What everything sits on</td>
+</tr>
+<tr>
+<td>Top of the home page, called the hero</td>
+<td>“The home hero is a magazine cover.”</td>
+<td>What people remember</td>
+</tr>
+</tbody>
+</table>
+<p>A pale page and a big serif stand on Anthropic’s list too, and here each one has a reason. The white is a gallery’s cool white, not cream. The blue comes from a flower, and there is no clay in sight. The big serif prints the studio’s giant name like the title of a magazine, and the photo slides under it, as on a cover. Even the strip of small capitals above it, which our own table would tick, has its reason: a magazine cover carries its number and its date. <strong>That’s the difference between a default and a choice:</strong></p>
+<p><picture>
+<source data-lazy="@srcset /assets/images/blog/post-1798185783/anther-cover-320px.webp" media="(max-width: 320px)" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185783/anther-cover-640px.webp" media="(max-width: 640px)" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185783/anther-cover-1024px.webp" media="(max-width: 1024px)" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185783/anther-cover.webp" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185783/anther-cover-320px.jpg" media="(max-width: 320px)">
+<source data-lazy="@srcset /assets/images/blog/post-1798185783/anther-cover-640px.jpg" media="(max-width: 640px)">
+<source data-lazy="@srcset /assets/images/blog/post-1798185783/anther-cover-1024px.jpg" media="(max-width: 1024px)">
+<source data-lazy="@srcset /assets/images/blog/post-1798185783/anther-cover.jpg" media="(min-width: 1025px)">
+<img
+src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
+data-lazy="@src /assets/images/blog/post-1798185783/anther-cover.jpg"
+alt="The top of the Anther demo site: the name Anther in giant black serif letters, with a dark photo of red and orange flowers sliding under it. The letters turn pale where they cross the photo"
+>
+</picture></p>
+<p>Here are the main parts of the same file, from top to bottom:</p>
+<p><picture>
+<source data-lazy="@srcset /assets/images/blog/post-1798185783/design-file-320px.webp" media="(max-width: 320px)" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185783/design-file-640px.webp" media="(max-width: 640px)" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185783/design-file-1024px.webp" media="(max-width: 1024px)" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185783/design-file.webp" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185783/design-file-320px.jpg" media="(max-width: 320px)">
+<source data-lazy="@srcset /assets/images/blog/post-1798185783/design-file-640px.jpg" media="(max-width: 640px)">
+<source data-lazy="@srcset /assets/images/blog/post-1798185783/design-file-1024px.jpg" media="(max-width: 1024px)">
+<source data-lazy="@srcset /assets/images/blog/post-1798185783/design-file.jpg" media="(min-width: 1025px)">
+<img
+src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
+data-lazy="@src /assets/images/blog/post-1798185783/design-file.jpg"
+alt="Anther's design file in five parts from top to bottom, each with what it settles: who it is settles the words, four named colors settle where each color came from, two fonts settle the look of every word, four ideas found only on this site settle what people remember, and three rules settle the next page"
+>
+</picture></p>
+<h3>A blank one to fill in</h3>
+<p>Let your AI tool ask the questions. Attach photos of things you own, such as your van, your sign or your packaging. No shop? Take a photo of the tool your product replaces, such as a notebook. A screenshot of your product works only if you picked its colors yourself. Keep the table of signs open, then paste this, with the blank file right under it:</p>
+<pre><code class="language-text">Here is a blank design file for my website.
+Interview me to fill it in, one question at a time.
+Ask what we sell, who buys it, and which things in my
+photos have a color or lettering worth using.
+Take the color codes from the photos, and name two free
+fonts that come close to the lettering.
+Ask which signs of an AI look I ticked, and what I want
+instead of each.
+Do not suggest colors or fonts until I have answered.
+Give me a reason for each choice.
+</code></pre>
+<p>This is the blank file:</p>
+<pre><code class="language-md"># DESIGN.md: [business name]
+
+## Who we are
+[Business] is a [size, kind of business] in [town].
+We sell [three real things, with their prices].
+The site should feel like [a real object we own].
+
+## Colors
+Page: #______, because [reason]
+Text: #______
+Main: #______, taken from [what].
+  For buttons and links only.
+Second: #______, for [one job] only.
+Text on every color: 4.5 to 1 or more.
+
+## Fonts
+Headings: [font], taken from [what].
+Text: [font], because [it is easy to read].
+Biggest heading: 3 times the text size, or more.
+
+## Only on our site
+1. [One thing at the top of the home page]
+2. [One thing every section repeats]
+
+## Never, and what to do instead
+- No [sign you ticked]. Instead: [its fix in the table].
+- No claim without proof. Instead: a number, a name
+  or a date.
+
+## When this file has no answer
+Stop and ask me. Do not guess.
+</code></pre>
+<p>Each <code>#______</code> is a color code, six letters and digits that name one exact color. Stay at 4 to 6 base colors, as Anthropic’s guide asks of its own AI, and make only one of them the main color. The 3 times comes from a sample prompt in its 2025 article. And don’t skip the fonts: say nothing about them, and you can get Inter again.</p>
+<p>Then read the file yourself, and change every line that could stand in somebody else’s.</p>
+<h3>What the file does, and what to check</h3>
+<p>How closely does AI follow it? We found no test of this on websites yet. The researchers who <a href="https://arxiv.org/html/2611.17713">collected 36,906 such files from GitHub</a> list it as a question for later. What the file does is put your colors, your fonts and your reasons in front of the AI every time. You explain them once, and you can hold any new page against them.</p>
+<p>The same researchers found that 53.3% of the files were exact copies of another one. Among the different ones, 35.2% named Inter. So check two things before you copy a file: does it name Inter, and does it say why? Our page of <a href="https://dreamrdesign.com/solutions/design-md-templates">DESIGN.md templates</a> has a blank one and a real one, and the real one gives its reasons.</p>
+<p>Correcting the results may help too. In <a href="https://arxiv.org/html/2609.21285">one small test</a>, twelve people with design experience corrected app screens, not websites. The tool stored their corrections in several places, its design file among them. In a blind comparison, they then picked its screens 61.5% of the time, over the same tool with only examples and an AI-written file. So when a page comes out wrong, correct it, and have your AI tool write the correction into DESIGN.md.</p>
+<p><strong>Try this:</strong> do the interview today, with three photos. Colors and fonts are enough for a start.</p>
+<h2 id="put-one-line-in-claudemd-or-agentsmd">Put one line in CLAUDE.md or AGENTS.md</h2>
+<p>Put the order where the AI looks before it starts. Each of these tools has a place for standing rules, and one line there sends it to your design file.</p>
+<p>Tools such as Claude Code change the files of your site for you, so people call them agents. Claude Code <a href="https://code.claude.com/docs/en/memory">reads CLAUDE.md</a> at the start of every session. Codex <a href="https://learn.chatgpt.com/docs/agent-configuration/agents-md">reads AGENTS.md</a> before it does any work. So do <a href="https://agents.md/">many other tools</a>, Cursor, Copilot and Windsurf among them. Both are plain text files in the main folder of your site.</p>
+<p><picture>
+<source data-lazy="@srcset /assets/images/blog/post-1798185783/file-places-320px.webp" media="(max-width: 320px)" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185783/file-places-640px.webp" media="(max-width: 640px)" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185783/file-places-1024px.webp" media="(max-width: 1024px)" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185783/file-places.webp" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185783/file-places-320px.jpg" media="(max-width: 320px)">
+<source data-lazy="@srcset /assets/images/blog/post-1798185783/file-places-640px.jpg" media="(max-width: 640px)">
+<source data-lazy="@srcset /assets/images/blog/post-1798185783/file-places-1024px.jpg" media="(max-width: 1024px)">
+<source data-lazy="@srcset /assets/images/blog/post-1798185783/file-places.jpg" media="(min-width: 1025px)">
+<img
+src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
+data-lazy="@src /assets/images/blog/post-1798185783/file-places.jpg"
+alt="A folder called my-website with DESIGN.md, CLAUDE.md, AGENTS.md and index.html in it. An arrow runs to DESIGN.md from two cards: CLAUDE.md, read by Claude Code, and AGENTS.md, read by Codex, Cursor and others"
+>
+</picture></p>
+<p>One prompt saves the design file and adds the line. In Claude Code, paste this in the chat where you did the interview:</p>
+<pre><code class="language-text">Save our design file as DESIGN.md in the main folder of
+my site. Then add the lines below to CLAUDE.md in the
+same folder. If there is no CLAUDE.md, make one.
+
+## Design
+@DESIGN.md
+Before you change anything a visitor can see,
+follow DESIGN.md. Use only the colors and fonts in it.
+If it has no answer, stop and ask me.
+</code></pre>
+<p>The <code>@</code> is not a typo. That one line loads the whole design file along with CLAUDE.md. The rest says how closely to follow it.</p>
+<p>In Codex, Cursor, Copilot or Windsurf, paste this one:</p>
+<pre><code class="language-text">Save our design file as DESIGN.md in the main folder of
+my site. Then add the lines below to AGENTS.md in the
+same folder. If there is no AGENTS.md, make one.
+
+## Design
+Before you change anything a visitor can see,
+read DESIGN.md. Use only the colors and fonts in it.
+If it has no answer, stop and ask me.
+</code></pre>
+<p>Do you use both kinds? Take the second prompt, and have the line <code>@AGENTS.md</code> added to CLAUDE.md. Claude Code reads AGENTS.md by itself only when there is no CLAUDE.md.</p>
+<h3>In Lovable, v0 or Bolt</h3>
+<p>These three run in your browser, and each has a box for standing rules. In v0 and Bolt, first ask the tool to save your design file in the project as DESIGN.md.</p>
+<table>
+<thead>
+<tr>
+<th>Tool</th>
+<th>Where the rules go</th>
+<th>What to put there</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Lovable</td>
+<td>Project settings, then <a href="https://docs.lovable.dev/features/knowledge">Instructions</a></td>
+<td>The whole design file. It goes along with every message</td>
+</tr>
+<tr>
+<td>v0</td>
+<td>The + button in the prompt bar, then <a href="https://v0.app/docs/instructions">New Instruction</a></td>
+<td>“Read DESIGN.md before you change a page, and follow it.” Tick it, and untick it when you work on another site</td>
+</tr>
+<tr>
+<td>Bolt</td>
+<td>Project settings, then <a href="https://support.bolt.new/settings/project-settings">Knowledge</a></td>
+<td>“Read DESIGN.md before you change a page, and follow it.” It goes along with every prompt</td>
+</tr>
+</tbody>
+</table>
+<p><strong>You set this up once, and it’s there for the next page too.</strong> It’s still guidance, not a lock, and Claude’s own docs say so. When a page breaks a rule, name the rule, and ask for that one page again.</p>
+<p>We walk through the whole setup with a finished theme in <a href="https://dreamrdesign.com/agents/claude-code">Claude Code</a> too.</p>
+<p><strong>Try this:</strong> open a new chat and paste this.</p>
+<pre><code class="language-text">Do not open any page. Which colors and fonts may you use
+on this site, and why those?
+</code></pre>
+<p>You should get your own colors back, with your own reasons. If it says Inter and you never picked Inter, it hasn’t read the file. Check that the file is called DESIGN.md, that it sits in the main folder, and that the rule is in its place. In Lovable, check that the whole file is in Instructions. Then ask again in a fresh chat.</p>
+<h2 id="fix-the-page-you-have-in-six-moves">Fix the page you have in six moves</h2>
+<p>On the page itself, start with the words. When a stranger can’t tell from your headline what you sell, no color will fix that.</p>
+<p>The whole order: first the interview and the line that points to DESIGN.md, then moves 1 to 4 on your home page, then 5 and 6. In a hurry? Go straight to move 1, and do the interview before move 5, the only one that needs the design file.</p>
+<p><strong>Your goal is one sign left, or none.</strong> Krebs’ blog post has an earlier count, of 1,590 launch pages. There, 46% had none or one of the 16 signs he looked for then, and 22% had four or more. So a clean page is nothing rare.</p>
+<p>Before you start, make sure you can go back. In Claude Code, Codex or Cursor, ask for a copy of the site in another folder. In Lovable, v0 or Bolt, find the list of older versions first. Here are the six moves, and each one stands in words below:</p>
+<p><picture>
+<source data-lazy="@srcset /assets/images/blog/post-1798185783/fix-order-320px.webp" media="(max-width: 320px)" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185783/fix-order-640px.webp" media="(max-width: 640px)" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185783/fix-order-1024px.webp" media="(max-width: 1024px)" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185783/fix-order.webp" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185783/fix-order-320px.jpg" media="(max-width: 320px)">
+<source data-lazy="@srcset /assets/images/blog/post-1798185783/fix-order-640px.jpg" media="(max-width: 640px)">
+<source data-lazy="@srcset /assets/images/blog/post-1798185783/fix-order-1024px.jpg" media="(max-width: 1024px)">
+<source data-lazy="@srcset /assets/images/blog/post-1798185783/fix-order.jpg" media="(min-width: 1025px)">
+<img
+src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
+data-lazy="@src /assets/images/blog/post-1798185783/fix-order.jpg"
+alt="Six moves in order, each with a small drawing and the sign that it is done: swap vague words for facts, take out what does no work and drop the stock look, put one real thing on top, break up the equal rows, open a second page, and ask a person, not an AI. Between move 4 and move 5 stands a line that says to count the signs again"
+>
+</picture></p>
+<h3>1. Swap vague words for facts</h3>
+<p>Say what you sell, where, and for how much. This is the flower shop from the first picture, before and after:</p>
+<table>
+<thead>
+<tr>
+<th>Part</th>
+<th>Before</th>
+<th>After</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Headline</td>
+<td>Beautiful blooms for every moment</td>
+<td>Flowers from fourteen farms, all within sixty miles of Philadelphia</td>
+</tr>
+<tr>
+<td>Line under it</td>
+<td>Discover fresh flowers, picked with care.</td>
+<td>From $45 a bunch, every week or every other week.</td>
+</tr>
+<tr>
+<td>Button</td>
+<td>Get started</td>
+<td>Pick your bunch</td>
+</tr>
+</tbody>
+</table>
+<p>The facts on the right are Anther’s, so they’re made up along with the studio. Yours have to be true.</p>
+<p>Hunt for the long dash too, the one as wide as a capital M, and use a comma or a period in its place. A designer told Krebs that a colored left edge gives away AI design almost as reliably as that dash gives away AI text.</p>
+<p><strong>Done when:</strong> a stranger can tell what you sell from the headline alone.</p>
+<h3>2. Take out what does no work, and drop the stock look</h3>
+<p>Fill in the three brackets, then paste this. It works with or without a design file:</p>
+<pre><code class="language-text">Change the home page only.
+Take out the small label above the headline, the glows,
+the blurred panels, the stripes on card edges and the
+color fades.
+Put the page on one plain color: [your page color, white
+if you are not sure]. Give all text a contrast of 4.5 to
+1 or more.
+Use one main color, for buttons and links: [your color].
+Use one font for the headings: [your font].
+Write headings like normal sentences, and the menu in
+plain words with no emoji.
+Keep my words, my links and the order of the page.
+Then list what you changed, and wait for me.
+</code></pre>
+<p>Does your page have a reason to stay dark? Put near-black in the first bracket, and ask for almost white text.</p>
+<p><strong>Done when:</strong> the five extras are gone, the text reaches 4.5 to 1, and you can say where your color and your font came from.</p>
+<h3>3. Put one real thing on top</h3>
+<p>Pick a photo of your work, your price list or the thing you sell. It goes beside the headline, and the headline moves to the left. Strangers in headsets, smiling at a laptop, don’t count. The prompt under move 4 makes both changes.</p>
+<p><strong>Done when:</strong> the real thing shows before you scroll, and the headline has left the middle.</p>
+<h3>4. Break up the equal rows</h3>
+<p>One prompt does moves 3 and 4 together. Attach your photo and fill in the brackets. Delete each line about something your page doesn’t have. Can’t prove any of the big numbers? Write “Take out the big numbers.” in place of that line. Then paste this:</p>
+<pre><code class="language-text">Change the home page only.
+Put the headline on the left, and this photo of [our
+work] beside it.
+Make the card for [our main offer] twice as big, and
+shrink the others to a line of text and a link.
+Take the numbers off steps whose order does not matter.
+Of the big numbers, keep only [the one we can prove].
+Move each answer from the question list to the place
+where that question comes up.
+</code></pre>
+<p><strong>Done when:</strong> a stranger can pick out your main offer from the cards.</p>
+<p><strong>Now count again</strong>, with the table and your sticky note. One sign left, or none? Go on to move 5. More than one? Go back to the move that names it.</p>
+<h3>5. Open a second page</h3>
+<p>Ask for a page you don’t have yet, such as a price list or a page on how you work. Say nothing about how it should look. Then set it beside the home page. This is the real test of your design file.</p>
+<p><strong>Done when:</strong> both pages share fonts, colors and buttons. When they don’t, the file is missing a rule, so add it. Then run moves 1 to 4 on your other pages. In both prompts, change “the home page” to the name of that page.</p>
+<h3>6. Ask a person, not an AI</h3>
+<p>AI judges have a soft spot for full pages. DesignArena, where people vote between websites made with AI, <a href="https://intelligence.ai/blog/how-a-busy-screen-wins-over-ai-judges">had five of them choose</a> between pairs of those websites, from the first screens alone. Where one page showed at least 2.5 times as much text, they picked it 83% of the time. The people who had asked for the website picked it 63% of the time.</p>
+<p>So show your page to somebody who doesn’t know your business. Ask two things: what do we sell, and where are we? With no address, ask who it’s for instead.</p>
+<p><strong>Done when:</strong> they get both right.</p>
+<p><strong>Try this:</strong> do moves 1 and 2 in one sitting, and sleep on the rest. A page you’ve stared at all evening always looks finished.</p>
+<h2 id="plain-black-on-white-beats-stylish-gray-on-black">Plain black on white beats stylish gray on black</h2>
+<p>For the text people read, black on a white page is fine. It has the highest contrast there is, and it trips none of the color signs. The default font is fine there too. We mean the browser’s own, such as Times or Arial, not the Inter that AI likes to hand you. Write the reason in your design file: it’s easy to read.</p>
+<p><strong>Never leave the headline in the default font, though.</strong> Give it one from your own world, and the page starts to look like yours.</p>
+<p>Contrast runs from 1 to 1, where you see nothing, up to 21 to 1, which is black on white. The W3C, the group behind the web’s standards, asks for 4.5 to 1 for normal text. Large text may go down to 3 to 1. That starts at about 24 pixels, or 18.5 in bold.</p>
+<p>Here is one sentence in three pairs of colors. The first, the stylish one, gets 3.9 to 1 and fails for normal text:</p>
+<p><picture>
+<source data-lazy="@srcset /assets/images/blog/post-1798185783/contrast-pair-320px.webp" media="(max-width: 320px)" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185783/contrast-pair-640px.webp" media="(max-width: 640px)" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185783/contrast-pair-1024px.webp" media="(max-width: 1024px)" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185783/contrast-pair.webp" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185783/contrast-pair-320px.jpg" media="(max-width: 320px)">
+<source data-lazy="@srcset /assets/images/blog/post-1798185783/contrast-pair-640px.jpg" media="(max-width: 640px)">
+<source data-lazy="@srcset /assets/images/blog/post-1798185783/contrast-pair-1024px.jpg" media="(max-width: 1024px)">
+<source data-lazy="@srcset /assets/images/blog/post-1798185783/contrast-pair.jpg" media="(min-width: 1025px)">
+<img
+src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
+data-lazy="@src /assets/images/blog/post-1798185783/contrast-pair.jpg"
+alt="The same sentence in three panels: dark gray on near-black at 3.9 to 1 fails, light gray on near-black at 12.77 to 1 passes, and black on white at 21 to 1 passes"
+>
+</picture></p>
+<p>So you can keep your dark page. Make the text lighter, and it passes: <code>#D4D4D8</code> on <code>#111111</code> gets 12.77 to 1.</p>
+<p>Weak contrast alone proves nothing about who made a page, though. In February 2026, <a href="https://webaim.org/projects/million/">WebAIM</a> found text below the mark on 83.9% of the top million home pages. Fix yours so people can read it.</p>
+<p>To test a pair, type its two color codes into <a href="https://webaim.org/resources/contrastchecker/">WebAIM’s free checker</a>. This is the gray from the first panel, with the verdict for normal text under the number:</p>
+<p><picture>
+<source data-lazy="@srcset /assets/images/blog/post-1798185783/contrast-checker-320px.webp" media="(max-width: 320px)" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185783/contrast-checker-640px.webp" media="(max-width: 640px)" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185783/contrast-checker-1024px.webp" media="(max-width: 1024px)" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185783/contrast-checker.webp" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185783/contrast-checker-320px.jpg" media="(max-width: 320px)">
+<source data-lazy="@srcset /assets/images/blog/post-1798185783/contrast-checker-640px.jpg" media="(max-width: 640px)">
+<source data-lazy="@srcset /assets/images/blog/post-1798185783/contrast-checker-1024px.jpg" media="(max-width: 1024px)">
+<source data-lazy="@srcset /assets/images/blog/post-1798185783/contrast-checker.jpg" media="(min-width: 1025px)">
+<img
+src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
+data-lazy="@src /assets/images/blog/post-1798185783/contrast-checker.jpg"
+alt="WebAIM's Contrast Checker with a gray text color and a near-black background color filled in. The contrast ratio under them is 3.9 to 1, and the line for normal text says Fail"
+>
+</picture></p>
+<p><strong>Try this:</strong> test two pairs now, your text on its background and the words on your main button. Don’t know the codes? Ask your AI tool for them. Below 4.5 to 1, change the text until it passes.</p>
+<h2 id="no-eye-for-design-start-from-a-finished-one">No eye for design? Start from a finished one</h2>
+<p>You don’t need design skills here. A Dreamr theme is a finished website with every choice made for one business, and the reasons written down in a design file for your agent. Most of our themes are free, and each comes in 13 formats with a live demo.</p>
+<p>This is part of Anther’s page, with a button for each format and the design file by itself under <strong>Design DNA</strong>:</p>
+<p><picture>
+<source data-lazy="@srcset /assets/images/blog/post-1798185783/theme-page-320px.webp" media="(max-width: 320px)" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185783/theme-page-640px.webp" media="(max-width: 640px)" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185783/theme-page-1024px.webp" media="(max-width: 1024px)" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185783/theme-page.webp" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185783/theme-page-320px.jpg" media="(max-width: 320px)">
+<source data-lazy="@srcset /assets/images/blog/post-1798185783/theme-page-640px.jpg" media="(max-width: 640px)">
+<source data-lazy="@srcset /assets/images/blog/post-1798185783/theme-page-1024px.jpg" media="(max-width: 1024px)">
+<source data-lazy="@srcset /assets/images/blog/post-1798185783/theme-page.jpg" media="(min-width: 1025px)">
+<img
+src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
+data-lazy="@src /assets/images/blog/post-1798185783/theme-page.jpg"
+alt="Part of Anther's page on Dreamr: a button for each site format, a Design DNA button for its design file and an Open demo button, with the demo site below"
+>
+</picture></p>
+<p>In Claude Code, Codex or Cursor, it goes like this:</p>
+<ol>
+<li>Press <strong>Open demo</strong> on a theme’s page. You see the whole site before you change a word.</li>
+<li>Scroll down past the demo to <strong>Formats</strong>, press <strong>Zip</strong> beside the one you use, and sign in. The account is free. <a href="https://dreamrdesign.com/websites/formats/html">Plain HTML</a> is the simplest: it opens in your browser, with nothing to install.</li>
+<li>Unpack the Zip. You get a folder with the pages, DESIGN.md and AGENTS.md in it. If there’s a folder inside the folder, use the inner one. Open it in your AI tool. The line that points at DESIGN.md is already in AGENTS.md. Claude Code reads that file too, as long as there is no CLAUDE.md. If you add one later, <a href="#put-one-line-in-claudemd-or-agentsmd">put the line <code>@AGENTS.md</code> in it</a>.</li>
+<li>Swap in your business: every word, every photo and the main color. <strong>Put your name, your color and your reasons in DESIGN.md too</strong>, or the next page comes back in the old color.</li>
+<li>Ask for the one page you miss. Your agent starts it from rules that were there before your prompt.</li>
+</ol>
+<p>In Lovable, v0 or Bolt, a theme comes in another way. Our pages on <a href="https://dreamrdesign.com/agents/lovable">Lovable</a>, <a href="https://dreamrdesign.com/agents/v0">v0</a> and <a href="https://dreamrdesign.com/agents/bolt">Bolt</a> show the steps. We also wrote down <a href="https://dreamrdesign.com/solutions/website-templates-for-ai-agents">what makes a template easy for an AI agent</a>.</p>
+<p><strong>Try this:</strong> look for your trade among <a href="https://dreamrdesign.com/websites">our themes</a>. Not there? Take the one whose layout suits what you have to show, and swap its words, photos and color.</p>
+<h2 id="nobody-has-proved-it-costs-you-customers-but-looks-count">Nobody has proved it costs you customers, but looks count</h2>
+<p>We found no study that ties the AI look to lost sales. But people do judge a website by its looks. In <a href="https://simson.net/ref/2002/stanfordPTL.pdf">a Stanford study from 2002</a>, people picked the more believable of two websites, and 46.1% of their comments mentioned how a site looked.</p>
+<p>And if nobody can tell? Then the look does you no harm, and your time belongs in what the page says.</p>
+<p><strong>Try this:</strong> ask what your page wants from people. A weekend project can go out as it is. <strong>A page that asks for money or a phone number gets the six moves first.</strong></p>
+<h2 id="questions-and-answers">Questions and answers</h2>
+<h3>Why do AI-generated websites use so much purple?</h3>
+<p>It may come from old sample code, but nobody has proved it. In April 2021, the maker of Tailwind, a styling kit for websites, <a href="https://tailwindcss.com/blog/tailwind-ui-now-with-react-and-vue-support">published an example</a> with an indigo switch in it. That shows what an old default looked like, not that AI learned it there.</p>
+<h3>What is AI slop in web design?</h3>
+<p>It’s a page that works, but that nobody made a decision about. To test yours, point at any color and ask why it’s that one. “It came like that” is the wrong answer.</p>
+<h3>Is there anything wrong with using AI to design your website?</h3>
+<p>No. Even Krebs, who counted all those signs, doesn’t call the look bad, only uninspired. Let AI do the building, and keep the deciding for yourself.</p>
+<h3>Does using component libraries make a site look generated?</h3>
+<p>Only when you leave the parts as they come. A component library is a set of ready-made buttons, cards and menus. Kits such as Bootstrap and Tailwind had made websites look alike before AI did, says <a href="https://arxiv.org/html/2603.13036">a 2026 study</a>. So give each part the colors and fonts from your design file.</p>
+<p>Would you rather start with the choices made? Open a few demos on <a href="https://dreamrdesign.com/websites">Dreamr</a>, where most themes are free. Take the one you’d be proud of, and hand your agent its design file along with your own words.</p>
+ ]]></content:encoded>
+      <dc:creator><![CDATA[ Dreamr ]]></dc:creator>
+      <category><![CDATA[ Web Design ]]></category>
+    </item>
+    <item>
+      <title><![CDATA[ Static Site Generators Compared: One Theme in Nine Tools ]]></title>
+      <link>https://dreamrdesign.com/blog/static-site-generators-compared</link>
+      <guid isPermaLink="true">https://dreamrdesign.com/blog/static-site-generators-compared</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[ We built one website in nine static site generators. The same page loads 3.8 KB of JavaScript or 465 KB. See which tool fits your site, and why. ]]></description>
+      <content:encoded><![CDATA[ <p>For a new small website that you’ll keep adding to, take Astro. Take Eleventy if you want to set the site up once and leave it alone, Hugo if you’ll have thousands of pages, and Jekyll for a hobby site on GitHub’s free hosting. Does the site you have work fine? Then keep it.</p>
+<p>You need a terminal and a little HTML for any of them.</p>
+<p>This static site generator comparison rests on one finished website, built in nine tools. Below, you see how much code each one sends your visitor, which file holds your words, and how to try two of them in one evening.</p>
+<h2>Key takeaways</h2>
+<ul>
+<li><strong>Start new with Astro, or keep what works.</strong> On our page, Jekyll, Hugo and Eleventy were just as light.</li>
+<li><strong>Check what a tool sends your visitors.</strong> The same home page loaded 3.8 KB of JavaScript with Astro, and 465 KB with Next.js.</li>
+<li><strong>Look at the page files before you pick.</strong> Your words stay the same in every tool. The code around them doesn’t.</li>
+<li><strong>Forget build time</strong> until you have about a thousand pages.</li>
+<li><strong>Move the posts first when you change tools.</strong> The templates are the work.</li>
+</ul>
+<h2>Contents</h2>
+<ul>
+<li><a href="#take-astro-unless-one-of-these-rows-is-you">Take Astro, unless one of these rows is you</a></li>
+<li><a href="#the-same-page-loads-38-kb-of-javascript-or-465-kb">The same page loads 3.8 KB of JavaScript, or 465 KB</a></li>
+<li><a href="#the-words-stay-the-same-in-all-nine-the-code-around-them-doesnt">The words stay the same in all nine, the code around them doesn’t</a></li>
+<li><a href="#on-real-sites-the-owner-adds-more-than-the-tool">On real sites, the owner adds more than the tool</a></li>
+<li><a href="#build-time-starts-to-count-at-thousands-of-pages">Build time starts to count at thousands of pages</a></li>
+<li><a href="#hugo-vs-astro-and-jekyll-vs-hugo">Hugo vs Astro, and Jekyll vs Hugo</a></li>
+<li><a href="#check-who-looks-after-it-before-you-settle-in">Check who looks after it before you settle in</a></li>
+<li><a href="#github-builds-jekyll-for-you-the-others-need-one-more-file">GitHub builds Jekyll for you, the others need one more file</a></li>
+<li><a href="#nextjs-nuxt-sveltekit-and-solidstart-need-a-switch">Next.js, Nuxt, SvelteKit and SolidStart need a switch</a></li>
+<li><a href="#changing-tools-move-your-words-not-your-templates">Changing tools? Move your words, not your templates</a></li>
+<li><a href="#questions-and-answers">Questions and answers</a></li>
+<li><a href="#see-your-tool-in-action">See your tool in action</a></li>
+</ul>
+<h2 id="take-astro-unless-one-of-these-rows-is-you">Take Astro, unless one of these rows is you</h2>
+<p>For a new small site, we would take Astro. Its page files read almost like plain HTML. It also <a href="https://docs.astro.build/en/basics/astro-components/">adds no JavaScript</a>, the code a page runs in the browser, unless you ask for it.</p>
+<p>A static site generator is a program on your own computer. It takes your text and your templates, which are pages with gaps where the text goes, and turns them into finished web pages. That step is called the build. Your host, the company that keeps the site online, then only has to hand out files.</p>
+<p>Four more words, and you can read the table:</p>
+<ul>
+<li><strong>Node.js</strong> runs JavaScript on your computer. Seven of the nine tools need it. Hugo and Jekyll don’t.</li>
+<li><strong>npm</strong> comes with Node.js. It fetches a tool and all its parts, which are called packages.</li>
+<li><strong>A server</strong> can make a page at the moment somebody asks for it. Logins and live data, such as today’s stock, need one.</li>
+<li><strong>React, Vue, Svelte and Solid</strong> are four ways to write pages in JavaScript. Next.js, Nuxt, SvelteKit and SolidStart are built on them, in that order. Gatsby uses React, too.</li>
+</ul>
+<p>We make website themes in all nine of these formats, so we gain nothing from the one you pick.</p>
+<table>
+<thead>
+<tr>
+<th>Your site</th>
+<th>Take</th>
+<th>Why</th>
+<th>The catch</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A new site for a small business, a studio or a blog that will grow</td>
+<td><a href="https://dreamrdesign.com/websites/formats/astro">Astro</a></td>
+<td>Easy to read, and single pages can move to a server later</td>
+<td>New versions come often, so plan time for updates</td>
+</tr>
+<tr>
+<td>One you want to set up once and leave alone</td>
+<td><a href="https://dreamrdesign.com/websites/formats/eleventy">Eleventy</a></td>
+<td>Of its 232 releases, <a href="https://www.11ty.dev/docs/performance/">only three</a> made site owners change something because of Eleventy itself, by its makers’ own count</td>
+<td>Its name changes with version 4</td>
+</tr>
+<tr>
+<td>Thousands of pages, or no wish for Node.js</td>
+<td><a href="https://dreamrdesign.com/websites/formats/hugo">Hugo</a></td>
+<td>One program to install, and the fastest builds in the tests we found</td>
+<td>Its template language takes some learning</td>
+</tr>
+<tr>
+<td>A hobby, club or project site on GitHub Pages</td>
+<td><a href="https://dreamrdesign.com/websites/formats/jekyll">Jekyll</a></td>
+<td>GitHub can do the building</td>
+<td>That build runs an older Jekyll, and shops aren’t allowed there</td>
+</tr>
+<tr>
+<td>One where most pages need a login or live data</td>
+<td>Next.js if you know React, Nuxt if you know Vue, SvelteKit if you know neither</td>
+<td>They can make each page on a server, or send it out finished</td>
+<td>All three can send a lot of code, even for a page that needs none</td>
+</tr>
+<tr>
+<td>A Jekyll, Hugo or Eleventy site that works</td>
+<td>Keep it</td>
+<td>In our test, its visitors loaded no more than Astro’s</td>
+<td>You still have to update it</td>
+</tr>
+<tr>
+<td>A Gatsby site that works</td>
+<td>Keep it for now, and start nothing new on it</td>
+<td>It still gets repairs</td>
+<td>It gets little else</td>
+</tr>
+<tr>
+<td>One by a team that already builds with Solid</td>
+<td>SolidStart</td>
+<td>You know the language</td>
+<td>It doesn’t run on the newest Solid</td>
+</tr>
+<tr>
+<td>A few pages that hardly ever change, no blog</td>
+<td><a href="https://dreamrdesign.com/websites/formats/html">Plain HTML</a></td>
+<td>Nothing to install, nothing to update</td>
+<td>A new menu item means editing every page</td>
+</tr>
+</tbody>
+</table>
+<p>The same choice as seven questions. The first is about a site that already works, and you stop at your first yes:</p>
+<p><picture>
+<source data-lazy="@srcset /assets/images/blog/post-1798185839/pick-320px.webp" media="(max-width: 320px)" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185839/pick-640px.webp" media="(max-width: 640px)" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185839/pick-1024px.webp" media="(max-width: 1024px)" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185839/pick.webp" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185839/pick-320px.jpg" media="(max-width: 320px)">
+<source data-lazy="@srcset /assets/images/blog/post-1798185839/pick-640px.jpg" media="(max-width: 640px)">
+<source data-lazy="@srcset /assets/images/blog/post-1798185839/pick-1024px.jpg" media="(max-width: 1024px)">
+<source data-lazy="@srcset /assets/images/blog/post-1798185839/pick.jpg" media="(min-width: 1025px)">
+<img
+src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
+data-lazy="@src /assets/images/blog/post-1798185839/pick.jpg"
+alt="Seven questions from top to bottom, with the answer at the first yes: a site that works fine, keep it; a few pages that hardly ever change, plain HTML; a login or live data on most pages, Next.js, Nuxt or SvelteKit; a hobby site on GitHub Pages, Jekyll; thousands of pages or no Node.js, Hugo; set up once and left alone, Eleventy; none of these, Astro. Below: keep a Gatsby site for now, and take SolidStart if you already use Solid"
+>
+</picture></p>
+<p><strong>Decide:</strong> find your row, then look for that tool in the tables below.</p>
+<h2 id="the-same-page-loads-38-kb-of-javascript-or-465-kb">The same page loads 3.8 KB of JavaScript, or 465 KB</h2>
+<p>Not every static site is a light one, and we put a number on it.</p>
+<p><a href="https://dreamrdesign.com/websites/anther">Anther</a> is one of our own themes, a website for a made-up flower studio. We build it in all nine tools, with the same 13 pages, words, pictures and styles. On December 24, 2026, we opened the home page of each build in Chrome and added up every JavaScript file the page asked for:</p>
+<p><picture>
+<source data-lazy="@srcset /assets/images/blog/post-1798185839/home-js-320px.webp" media="(max-width: 320px)" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185839/home-js-640px.webp" media="(max-width: 640px)" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185839/home-js-1024px.webp" media="(max-width: 1024px)" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185839/home-js.webp" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185839/home-js-320px.jpg" media="(max-width: 320px)">
+<source data-lazy="@srcset /assets/images/blog/post-1798185839/home-js-640px.jpg" media="(max-width: 640px)">
+<source data-lazy="@srcset /assets/images/blog/post-1798185839/home-js-1024px.jpg" media="(max-width: 1024px)">
+<source data-lazy="@srcset /assets/images/blog/post-1798185839/home-js.jpg" media="(min-width: 1025px)">
+<img
+src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
+data-lazy="@src /assets/images/blog/post-1798185839/home-js.jpg"
+alt="The JavaScript one home page loads in nine builds, drawn as squares of 3.8 KB: one square each for Hugo, Jekyll, Eleventy, Astro and SvelteKit, which would load 122 KB with its browser code on, a short row for SolidStart at 30 KB, then whole blocks for Nuxt at 218 KB, or 3.8 KB with its browser code off, Gatsby at 311 KB and Next.js at 465 KB"
+>
+</picture></p>
+<p>One square is Anther’s own script, 3.8 KB. It opens the menu on a phone, among other small things. The other squares came with the tool.</p>
+<p>The table has the same numbers. “Packed” is the size after a host squeezes the files for the trip, as hosts usually do.</p>
+<table>
+<thead>
+<tr>
+<th>Tool</th>
+<th>JavaScript the home page loads</th>
+<th>Packed</th>
+<th>What the tool put on our computer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Hugo</td>
+<td>3.8 KB</td>
+<td>1.4 KB</td>
+<td>One program</td>
+</tr>
+<tr>
+<td>Jekyll</td>
+<td>3.8 KB</td>
+<td>1.4 KB</td>
+<td>Ruby add-ons</td>
+</tr>
+<tr>
+<td>Eleventy</td>
+<td>3.8 KB</td>
+<td>1.4 KB</td>
+<td>127 packages, 18 MB</td>
+</tr>
+<tr>
+<td>Astro</td>
+<td>3.8 KB</td>
+<td>1.4 KB</td>
+<td>195 packages, 167 MB</td>
+</tr>
+<tr>
+<td>SvelteKit, its browser code off</td>
+<td>3.8 KB</td>
+<td>1.4 KB</td>
+<td>46 packages, 43 MB</td>
+</tr>
+<tr>
+<td>SolidStart, its start script left out</td>
+<td>30 KB</td>
+<td>11 KB</td>
+<td>167 packages, 80 MB</td>
+</tr>
+<tr>
+<td>Nuxt, its browser code on</td>
+<td>218 KB</td>
+<td>80 KB</td>
+<td>468 packages, 196 MB</td>
+</tr>
+<tr>
+<td>Gatsby</td>
+<td>311 KB</td>
+<td>98 KB</td>
+<td>1,456 packages, 453 MB</td>
+</tr>
+<tr>
+<td>Next.js</td>
+<td>465 KB</td>
+<td>139 KB</td>
+<td>23 packages, 329 MB</td>
+</tr>
+<tr>
+<td>Plain HTML</td>
+<td>3.8 KB</td>
+<td>1.4 KB</td>
+<td>Nothing</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Hugo, Jekyll, Eleventy and Astro added nothing.</strong> Next.js sent about 124 times as much code for the same flowers.</p>
+<p>In three rows, a setting plays its part. We flipped the first two:</p>
+<ul>
+<li><strong>SvelteKit</strong> has its browser code off in our build, with <code>export const csr = false;</code> in <code>src/routes/+layout.js</code>. With the code on, the page loaded 122 KB.</li>
+<li><strong>Nuxt</strong> has <a href="https://nuxt.com/docs/4.x/guide/going-further/features">a switch like it</a>, and our build leaves the code on. With <code>features: { noScripts: 'production' }</code> in <code>nuxt.config.ts</code>, the page loaded 3.8 KB.</li>
+<li><strong>SolidStart</strong> has the browser fetch 27 KB ahead of time. This page works without it, so our build never starts that code.</li>
+</ul>
+<p>So Nuxt and SvelteKit can be as light as Astro, which starts out that way.</p>
+<p>Is all that code a waste? On Anther it is, since no page needs it. A site with a login, a cart or live prices does get something for it.</p>
+<p>And don’t judge a tool by its package count. Of the seven that use npm, Next.js needs the fewest packages, and they still take 329 MB.</p>
+<p>The versions, if you want to repeat this: Hugo 0.173.0, Jekyll 4.4.1, Eleventy 3.1.8, Astro 7.4.14, Next.js 16.5.3, Nuxt 4.7.1, SvelteKit 3.5.3, SolidStart 2.2.5 and Gatsby 5.16.1. Five of them had a newer version by December 24, the day of our test, as the table further down shows. It’s one theme and one page, so yours will differ.</p>
+<p><strong>Try this</strong> with a site of your own:</p>
+<ol>
+<li>Open it in Chrome and <a href="https://developer.chrome.com/docs/devtools/open?hl=en">press <code>F12</code></a>. On a Mac, press <code>Command</code>, <code>Option</code> and <code>I</code> together.</li>
+<li>In the panel that opens, click <strong>Network</strong> at the top. Then click <strong>JS</strong> in the row of file types under it.</li>
+<li>Tick <strong>Disable cache</strong> in the bar above, so Chrome fetches everything anew. Then reload the page, and look at <a href="https://developer.chrome.com/docs/devtools/network/reference">the bar at the bottom</a>. “Transferred” is the packed size, “resources” the unpacked one. If you see two numbers with a slash between them, the first is the JavaScript.</li>
+</ol>
+<p>Our own rule of thumb: on a page without a login, a cart or live data, more than 40 KB transferred is too much.</p>
+<h2 id="the-words-stay-the-same-in-all-nine-the-code-around-them-doesnt">The words stay the same in all nine, the code around them doesn't</h2>
+<p>Hugo and Astro both keep a page in one file you can open and read. The difference is what stands around your words. In Hugo that’s <a href="https://gohugo.io/templates/introduction/">Go’s template language</a>. In Astro it’s close to plain HTML.</p>
+<p>Anther’s headline is the same line in all nine builds, letter for letter: <code>Flowers that &lt;em&gt;know what week it is.&lt;/em&gt;</code></p>
+<p>So to change your text, you mainly need to know which file to open. These are ours:</p>
+<table>
+<thead>
+<tr>
+<th>Tool</th>
+<th>The home page</th>
+<th>The menu</th>
+<th>A blog post</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Hugo</td>
+<td><code>layouts/index.html</code></td>
+<td><code>layouts/partials/header.html</code></td>
+<td><code>content/blog/dahlia-week.html</code></td>
+</tr>
+<tr>
+<td>Jekyll</td>
+<td><code>index.html</code></td>
+<td><code>_layouts/default.html</code></td>
+<td><code>_posts/2026-09-02-dahlia-week.html</code></td>
+</tr>
+<tr>
+<td>Eleventy</td>
+<td><code>src/index.njk</code></td>
+<td><code>src/_includes/layouts/base.njk</code></td>
+<td><code>src/blog/posts/dahlia-week.html</code></td>
+</tr>
+<tr>
+<td>Astro</td>
+<td><code>src/pages/index.astro</code></td>
+<td><code>src/layouts/Base.astro</code></td>
+<td><code>src/pages/blog/dahlia-week.astro</code></td>
+</tr>
+<tr>
+<td>Next.js</td>
+<td><code>app/page.jsx</code></td>
+<td><code>components/header.jsx</code></td>
+<td><code>posts/2026-09-02-dahlia-week.html</code></td>
+</tr>
+<tr>
+<td>Nuxt</td>
+<td><code>app/pages/index.vue</code></td>
+<td><code>app/layouts/default.vue</code></td>
+<td><code>posts/2026-09-02-dahlia-week.html</code></td>
+</tr>
+<tr>
+<td>SvelteKit</td>
+<td><code>src/routes/+page.svelte</code></td>
+<td><code>src/routes/+layout.svelte</code></td>
+<td><code>src/lib/posts/2026-09-02-dahlia-week.svelte</code></td>
+</tr>
+<tr>
+<td>SolidStart</td>
+<td><code>src/routes/index.jsx</code></td>
+<td><code>src/app.jsx</code></td>
+<td><code>posts/2026-09-02-dahlia-week.html</code></td>
+</tr>
+<tr>
+<td>Gatsby</td>
+<td><code>src/pages/index.js</code></td>
+<td><code>src/components/layout.js</code></td>
+<td><code>content/posts/2026-09-02-dahlia-week.md</code></td>
+</tr>
+</tbody>
+</table>
+<p>In our Hugo build, the <code>content</code> folder sits inside the one called <code>exampleSite</code>.</p>
+<p>The menu column shows what a generator is good for. Say you rename “Journal” to “Blog” in the menu. In plain HTML, that’s 13 files to edit. A generator keeps the menu in one file, or in two for our Hugo and Next.js builds, where the links at the foot of the page have a file of their own:</p>
+<p><picture>
+<source data-lazy="@srcset /assets/images/blog/post-1798185839/menu-files-320px.webp" media="(max-width: 320px)" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185839/menu-files-640px.webp" media="(max-width: 640px)" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185839/menu-files-1024px.webp" media="(max-width: 1024px)" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185839/menu-files.webp" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185839/menu-files-320px.jpg" media="(max-width: 320px)">
+<source data-lazy="@srcset /assets/images/blog/post-1798185839/menu-files-640px.jpg" media="(max-width: 640px)">
+<source data-lazy="@srcset /assets/images/blog/post-1798185839/menu-files-1024px.jpg" media="(max-width: 1024px)">
+<source data-lazy="@srcset /assets/images/blog/post-1798185839/menu-files.jpg" media="(min-width: 1025px)">
+<img
+src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
+data-lazy="@src /assets/images/blog/post-1798185839/menu-files.jpg"
+alt="Renaming one word in the menu: with plain HTML all 13 page files have to be edited, with a generator one file feeds all 13 pages, or two files in Hugo and Next.js"
+>
+</picture></p>
+<h3>Three ways to write one button</h3>
+<p>The code around your words is where the nine part ways. Under Anther’s headline sits a button, “Start a subscription”, which leads to the prices.</p>
+<p><strong>Double braces.</strong> Hugo, Jekyll and Eleventy use HTML with gaps, and fill in whatever stands between the braces. This is Hugo:</p>
+<pre><code class="language-html">&lt;a class="btn" href="&#123;&#123; "pricing/" | relURL }}"&gt;
+  Start a subscription
+&lt;/a&gt;
+</code></pre>
+<p><strong>A page file of its own kind.</strong> Astro, Nuxt and SvelteKit take HTML and add some code at the top. This is Astro, where <code>url</code> is a small helper from our build:</p>
+<pre><code class="language-html">&lt;a class=&quot;btn&quot; href={url('/pricing/')}&gt;
+  Start a subscription
+&lt;/a&gt;
+</code></pre>
+<p><strong>JavaScript that holds the page.</strong> Next.js, SolidStart and Gatsby work this way. It looks like HTML, but it’s code, so one tag you forget to close stops the build. In Next.js and Gatsby, <code>class</code> also turns into <code>className</code>:</p>
+<pre><code class="language-jsx">&lt;a className=&quot;btn&quot; href=&quot;/pricing/&quot;&gt;
+  Start a subscription
+&lt;/a&gt;
+</code></pre>
+<p>All nine, side by side:</p>
+<p><picture>
+<source data-lazy="@srcset /assets/images/blog/post-1798185839/line-in-nine-320px.webp" media="(max-width: 320px)" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185839/line-in-nine-640px.webp" media="(max-width: 640px)" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185839/line-in-nine-1024px.webp" media="(max-width: 1024px)" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185839/line-in-nine.webp" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185839/line-in-nine-320px.jpg" media="(max-width: 320px)">
+<source data-lazy="@srcset /assets/images/blog/post-1798185839/line-in-nine-640px.jpg" media="(max-width: 640px)">
+<source data-lazy="@srcset /assets/images/blog/post-1798185839/line-in-nine-1024px.jpg" media="(max-width: 1024px)">
+<source data-lazy="@srcset /assets/images/blog/post-1798185839/line-in-nine.jpg" media="(min-width: 1025px)">
+<img
+src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
+data-lazy="@src /assets/images/blog/post-1798185839/line-in-nine.jpg"
+alt="The same button in nine tools, in three groups: double braces in Hugo, Jekyll and Eleventy; a page file of its own kind in Astro, SvelteKit and Nuxt; JavaScript that holds the page in Next.js, Gatsby and SolidStart"
+>
+</picture></p>
+<p>Too small on your phone? This is how the other six write the address. Jekyll has <code>{<span>{</span> '/pricing/' | relative_url }}</code>, Eleventy <code>{<span>{</span> '/pricing/' | url }}</code> and SvelteKit <code>{resolve('/pricing/')}</code>. Nuxt, SolidStart and Gatsby have a plain <code>/pricing/</code>.</p>
+<p><strong>If you know HTML and nothing else, stay with the first two ways.</strong> Gatsby asks for one language more, <a href="https://github.com/gatsbyjs/gatsby">GraphQL</a>, which fetches your text for the page.</p>
+<h3>Who makes the list of posts</h3>
+<p>Hugo, Jekyll and Eleventy gather the posts from your folder themselves, and a few lines in a template print the list. In the other six, a piece of code has to gather them first. A theme like ours brings all of that along. If you start from nothing, you write it yourself.</p>
+<p>Astro can read a folder of posts as well, with what it calls <a href="https://docs.astro.build/en/guides/content-collections/">content collections</a>. Our build does it with a few lines of code instead.</p>
+<p><strong>Decide:</strong> read the three blocks once more. Which would you dare to change on your own? Cross off the tools that work the other ways, unless your site needs logins.</p>
+<h2 id="on-real-sites-the-owner-adds-more-than-the-tool">On real sites, the owner adds more than the tool</h2>
+<p>We found no proof that a generator lifts a site in Google. What you can see is speed, and there static sites are a little ahead. Google’s test for it is called Core Web Vitals. It checks how soon the main part of a page shows, how much the page jumps while it loads, and how fast it reacts to a tap. In 2024, <a href="https://almanac.httparchive.org/en/2024/jamstack">41% of the sites with finished pages passed</a>, against 33% of those whose server makes each page.</p>
+<p>HTTP Archive, a project that measures the web, looks at real sites. These are its numbers for phones, from November 2026. “Middle” means that half of the sites send more and half send less:</p>
+<table>
+<thead>
+<tr>
+<th>Tool</th>
+<th>Sites that <a href="https://httparchive.org/reports/techreport/tech?tech=Hugo,Jekyll,Astro,Next.js,Nuxt.js,SvelteKit,Gatsby&amp;geo=ALL&amp;rank=ALL">pass Google’s test</a></th>
+<th><a href="https://httparchive.org/reports/techreport/tech?tech=Hugo,Jekyll,Astro,Next.js,Nuxt.js,SvelteKit,Gatsby&amp;geo=ALL&amp;rank=ALL&amp;median-weight-over-time=js">JavaScript the middle site sends</a>, packed</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Hugo</td>
+<td>79%</td>
+<td>270 KB</td>
+</tr>
+<tr>
+<td>Jekyll</td>
+<td>77%</td>
+<td>147 KB</td>
+</tr>
+<tr>
+<td>Astro</td>
+<td>75%</td>
+<td>353 KB</td>
+</tr>
+<tr>
+<td>SvelteKit</td>
+<td>50%</td>
+<td>428 KB</td>
+</tr>
+<tr>
+<td>Gatsby</td>
+<td>45%</td>
+<td>998 KB</td>
+</tr>
+<tr>
+<td>Next.js</td>
+<td>41%</td>
+<td>713 KB</td>
+</tr>
+<tr>
+<td>Nuxt</td>
+<td>30%</td>
+<td>973 KB</td>
+</tr>
+</tbody>
+</table>
+<p>To compare: <a href="https://httparchive.org/reports/techreport/tech?tech=ALL,WordPress&amp;geo=ALL&amp;rank=ALL">54% of all sites</a> in the report pass. That’s a newer count than the one from 2024 above, so don’t compare the two.</p>
+<p><picture>
+<source data-lazy="@srcset /assets/images/blog/post-1798185839/real-sites-js-320px.webp" media="(max-width: 320px)" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185839/real-sites-js-640px.webp" media="(max-width: 640px)" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185839/real-sites-js-1024px.webp" media="(max-width: 1024px)" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185839/real-sites-js.webp" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185839/real-sites-js-320px.jpg" media="(max-width: 320px)">
+<source data-lazy="@srcset /assets/images/blog/post-1798185839/real-sites-js-640px.jpg" media="(max-width: 640px)">
+<source data-lazy="@srcset /assets/images/blog/post-1798185839/real-sites-js-1024px.jpg" media="(max-width: 1024px)">
+<source data-lazy="@srcset /assets/images/blog/post-1798185839/real-sites-js.jpg" media="(min-width: 1025px)">
+<img
+src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
+data-lazy="@src /assets/images/blog/post-1798185839/real-sites-js.jpg"
+alt="Seven bars for the JavaScript the middle site of each tool sends to a phone: Gatsby 998 KB, Nuxt 973, Next.js 713, SvelteKit 428, Astro 353, Hugo 270 and Jekyll the least with 147"
+>
+</picture></p>
+<p>Astro added nothing to our page, yet the middle Astro site sends 353 KB. Next.js sent 139 KB packed in our test, and the middle Next.js site sends 713 KB. <strong>The tool sets where you start. The rest is what people put on top.</strong> The report doesn’t say what that is. Our guess: chat boxes, trackers and ads.</p>
+<p>Read the table with care. It shows what people build with a tool, not what the tool does to a site, and it mixes shops and apps with simple sites. Eleventy and SolidStart are missing because the report knows <a href="https://httparchive.org/reports/techreport/tech?tech=Eleventy,SolidStart&amp;geo=ALL&amp;rank=ALL">only 179 and 8 of their sites</a>.</p>
+<p><strong>Try this</strong> before you swap your generator: open the Network list for your site again, with <strong>JS</strong> still clicked, and click the head of its <strong>Size</strong> column until the biggest file is on top. Does its name belong to something you no longer use? Take that out first, and measure again.</p>
+<h2 id="build-time-starts-to-count-at-thousands-of-pages">Build time starts to count at thousands of pages</h2>
+<p>For a small site, don’t let build time decide. Only you wait for a build, never your visitors.</p>
+<p>The clearest test we found is from July 2022. It’s by <a href="https://www.zachleat.com/web/build-benchmark/">Zach Leatherman</a>, who makes Eleventy and says so on the page. He had each tool turn plain text files into pages on a MacBook Air, and kept the fastest of three runs. All five tools have had new versions since, so look at the gaps, not at the exact seconds:</p>
+<table>
+<thead>
+<tr>
+<th>Tool, in its version of 2022</th>
+<th>250 files</th>
+<th>4,000 files</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Hugo</td>
+<td>0.071 seconds</td>
+<td>0.684 seconds</td>
+</tr>
+<tr>
+<td>Eleventy</td>
+<td>0.584 seconds</td>
+<td>1.938 seconds</td>
+</tr>
+<tr>
+<td>Astro</td>
+<td>2.270 seconds</td>
+<td>22.907 seconds</td>
+</tr>
+<tr>
+<td>Next.js</td>
+<td>7.958 seconds</td>
+<td>70.653 seconds</td>
+</tr>
+<tr>
+<td>Gatsby</td>
+<td>14.462 seconds</td>
+<td>29.059 seconds</td>
+</tr>
+</tbody>
+</table>
+<p>At 250 files, even the slowest is done before you’ve stretched your legs. At 1,000, the slowest of these five took 17.967 seconds. At 4,000 the gaps grow, but the setup counts as well: with its pages wired up another way, the same Next.js took 13.409 seconds. Jekyll, Nuxt, SvelteKit and SolidStart weren’t in that test.</p>
+<p>In an older test, by <a href="https://css-tricks.com/comparing-static-site-generator-build-times/">Sean C Davis on CSS-Tricks</a> in 2020, Hugo was about 250 times faster than Gatsby with a single file, and about 40 times with 64,000. A real site with pictures can take longer.</p>
+<p><strong>Decide:</strong> under a thousand pages? Cross build time off your list. Far above that? Put Hugo on top of it.</p>
+<h2 id="hugo-vs-astro-and-jekyll-vs-hugo">Hugo vs Astro, and Jekyll vs Hugo</h2>
+<h3>Hugo or Astro?</h3>
+<p>Astro is the better start for most small sites, because it leaves a door open. It makes finished pages by default, and <a href="https://docs.astro.build/en/guides/on-demand-rendering/">you can have single ones made by a server</a> at each visit. So the day you want a members’ page, the rest stays as it is. You do need a host that can run it.</p>
+<p>Hugo is the better pick when you know you won’t need that. It’s <a href="https://gohugo.io/about/features/">one file to install</a> on Linux, macOS or Windows, with no packages to keep up to date.</p>
+<h3>Jekyll or Hugo?</h3>
+<p>For a new site, take Hugo, unless GitHub is going to build it for you. <a href="https://github.com/jekyll/jekyll">Jekyll is written in Ruby</a>, so you set up that language first, and it’s <a href="https://docs.github.com/en/pages/setting-up-a-github-pages-site-with-jekyll/about-github-pages-and-jekyll">not officially supported on Windows</a>.</p>
+<p>Is Hugo faster, too? In the 2020 test it was the fastest of six tools at every size. Jekyll was no slouch and beat Eleventy in every run. We found no newer test that has both.</p>
+<p><strong>Decide:</strong> will a page or two need a login or live data later? Take Astro. Will most of them? Then it’s Next.js, Nuxt or SvelteKit. None? Let the builder settle it: Jekyll when that’s GitHub, Hugo when it’s you.</p>
+<h2 id="check-who-looks-after-it-before-you-settle-in">Check who looks after it before you settle in</h2>
+<p>Gatsby isn’t dead, but don’t expect much more than repairs. That’s how <a href="https://github.com/gatsbyjs/gatsby/discussions/39062">one of its maintainers put it</a> in November 2024: security fixes, some updates of its parts, small fixes. The question came up on Gatsby’s own forum:</p>
+<p><picture>
+<source data-lazy="@srcset /assets/images/blog/post-1798185839/gatsby-thread-320px.webp" media="(max-width: 320px)" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185839/gatsby-thread-640px.webp" media="(max-width: 640px)" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185839/gatsby-thread-1024px.webp" media="(max-width: 1024px)" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185839/gatsby-thread.webp" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185839/gatsby-thread-320px.jpg" media="(max-width: 320px)">
+<source data-lazy="@srcset /assets/images/blog/post-1798185839/gatsby-thread-640px.jpg" media="(max-width: 640px)">
+<source data-lazy="@srcset /assets/images/blog/post-1798185839/gatsby-thread-1024px.jpg" media="(max-width: 1024px)">
+<source data-lazy="@srcset /assets/images/blog/post-1798185839/gatsby-thread.jpg" media="(min-width: 1025px)">
+<img
+src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
+data-lazy="@src /assets/images/blog/post-1798185839/gatsby-thread.jpg"
+alt="The thread “Is GatsbyJS Officially Dead?” on Gatsby’s own forum on GitHub, with the first post of August 12, 2024 and its three questions"
+>
+</picture></p>
+<p>What came since fits that answer. <a href="https://www.gatsbyjs.com/docs/reference/release-notes/v5.16">A release in January 2026</a> learned to work with newer versions of React and Node.js. But <a href="https://www.gatsbyjs.com/docs/reference/release-notes/gatsby-version-support/">version 5 itself</a> is from November 2022.</p>
+<p>This is where all nine stood on December 24, 2026:</p>
+<table>
+<thead>
+<tr>
+<th>Tool</th>
+<th>Newest version</th>
+<th>What to know</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Hugo</td>
+<td><a href="https://github.com/gohugoio/hugo/releases/tag/v0.173.1">0.173.1</a>, December 24, 2026</td>
+<td>Fixes security holes that matter most with a theme from somebody you don’t trust. Update</td>
+</tr>
+<tr>
+<td>Jekyll</td>
+<td><a href="https://jekyllrb.com/docs/history/">4.4.1</a>, January 29, 2025</td>
+<td>Nothing newer in almost two years</td>
+</tr>
+<tr>
+<td>Eleventy</td>
+<td><a href="https://github.com/11ty/buildawesome/releases/tag/v3.2.0">3.2.0</a>, December 23, 2026</td>
+<td>Gets a new name, see below</td>
+</tr>
+<tr>
+<td>Astro</td>
+<td><a href="https://github.com/withastro/astro/releases/tag/astro%407.5.3">7.5.3</a>, December 21, 2026</td>
+<td>Its company <a href="https://astro.build/blog/joining-cloudflare/">joined Cloudflare</a>, a host, in January 2026. Still open source, still for any host</td>
+</tr>
+<tr>
+<td>Next.js</td>
+<td><a href="https://github.com/vercel/next.js/releases/tag/v16.5.3">16.5.3</a>, December 17, 2026</td>
+<td><a href="https://vercel.com/blog/next">Made by Vercel</a>, a host</td>
+</tr>
+<tr>
+<td>Nuxt</td>
+<td><a href="https://github.com/nuxt/nuxt/releases/tag/v4.7.1">4.7.1</a>, November 30, 2026</td>
+<td>Its company <a href="https://vercel.com/blog/nuxtlabs-joins-vercel">joined Vercel</a> too, in July 2025</td>
+</tr>
+<tr>
+<td>SvelteKit</td>
+<td><a href="https://github.com/sveltejs/kit/releases/tag/%40sveltejs%2Fkit%403.7.0">3.7.0</a>, December 22, 2026</td>
+<td>Version 3 <a href="https://svelte.dev/blog/sveltekit-3-is-here">came in October 2026</a>, so older guides may show old settings</td>
+</tr>
+<tr>
+<td>SolidStart</td>
+<td><a href="https://github.com/solidjs/solid-start/releases/tag/%40solidjs%2Fstart%402.2.5">2.2.5</a>, December 8, 2026</td>
+<td>Runs on Solid 1, and <a href="https://docs.solidjs.com/migration/from-solid-start">not on Solid 2</a></td>
+</tr>
+<tr>
+<td>Gatsby</td>
+<td><a href="https://github.com/gatsbyjs/gatsby/releases/tag/gatsby%405.16.2">5.16.2</a>, December 22, 2026</td>
+<td>The stable version before it was <a href="https://github.com/gatsbyjs/gatsby/releases/tag/gatsby%405.16.1">from February</a></td>
+</tr>
+</tbody>
+</table>
+<h3>What is Build Awesome?</h3>
+<p>It’s the new name of Eleventy. <a href="https://www.11ty.dev/blog/build-awesome/">The change was announced in March 2026</a> and comes with version 4. That one is <a href="https://www.11ty.dev/docs/versions/">still a test version</a>, so what you install today is called Eleventy.</p>
+<p><picture>
+<source data-lazy="@srcset /assets/images/blog/post-1798185839/build-awesome-320px.webp" media="(max-width: 320px)" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185839/build-awesome-640px.webp" media="(max-width: 640px)" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185839/build-awesome-1024px.webp" media="(max-width: 1024px)" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185839/build-awesome.webp" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185839/build-awesome-320px.jpg" media="(max-width: 320px)">
+<source data-lazy="@srcset /assets/images/blog/post-1798185839/build-awesome-640px.jpg" media="(max-width: 640px)">
+<source data-lazy="@srcset /assets/images/blog/post-1798185839/build-awesome-1024px.jpg" media="(max-width: 1024px)">
+<source data-lazy="@srcset /assets/images/blog/post-1798185839/build-awesome.jpg" media="(min-width: 1025px)">
+<img
+src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
+data-lazy="@src /assets/images/blog/post-1798185839/build-awesome.jpg"
+alt="Eleventy’s blog post “Eleventy is now Build Awesome” of March 3, 2026, beside a box that lists 3.2.0 as the stable version and an alpha of version 4 as the test version"
+>
+</picture></p>
+<p>The name comes from Font Awesome, the company Eleventy joined in 2024. It says the tool <a href="https://blog.fontawesome.com/pausing-kickstarter/">will always be free and open source</a>. Build Awesome Pro is something else: a website builder on top of the free tool, for which the company <a href="https://www.11ty.dev/blog/build-awesome-pro/">started a Kickstarter</a> in April 2026.</p>
+<p><strong>Decide:</strong> does your tool have to learn new things, or only keep working? For a hobby page, keeping working is plenty. For a new site you live from, we’d leave Jekyll and Gatsby out.</p>
+<h2 id="github-builds-jekyll-for-you-the-others-need-one-more-file">GitHub builds Jekyll for you, the others need one more file</h2>
+<p>Jekyll is the easiest one on GitHub Pages, and <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages">the others work there too</a>. Pages is the free hosting of GitHub, the site where many people keep their projects.</p>
+<p><strong>First, check if you’re allowed.</strong> GitHub <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits">doesn’t let you use Pages</a> as free hosting for an online business, a shop, or any site that’s mainly there to sell. With a free account, your repository, which is GitHub’s word for a project, also has to be public.</p>
+<p><strong>Jekyll and plain HTML take a few clicks.</strong> First <a href="https://docs.github.com/en/migrations/importing-source-code/using-the-command-line-to-import-source-code/adding-locally-hosted-code-to-github">bring your files to GitHub</a>, with your home page, such as <code>index.html</code>, at the top of the repository and not inside a folder. There, open <strong>Settings</strong>, then <strong>Pages</strong>. Under <strong>Source</strong>, <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site">choose <strong>Deploy from a branch</strong></a>, pick your branch, usually <code>main</code>, and click <strong>Save</strong>. Give it <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site">up to ten minutes</a>, then click <strong>Visit site</strong> on the same page. GitHub builds a Jekyll site with <a href="https://pages.github.com/versions.json">version 3.10.0</a>, not today’s 4.4.1, and only with <a href="https://docs.github.com/en/pages/setting-up-a-github-pages-site-with-jekyll/about-github-pages-and-jekyll">the add-ons on GitHub’s list</a>.</p>
+<p><strong>Every other tool needs a workflow, and so does Jekyll 4.</strong> That’s one small file that tells GitHub how to build your site. The file to copy for the npm tools, what Hugo needs instead, and what to set for your address all stand on <a href="https://dreamrdesign.com/solutions/github-pages-themes">our page about GitHub Pages</a>. Our own Jekyll themes run on Jekyll 4 and bring their workflow along, so for one of those, follow the Jekyll steps on that page, not the ones above. For another Jekyll 4 site, choose <strong>GitHub Actions</strong> under <strong>Source</strong>. Then click <strong>Actions</strong>, <a href="https://docs.github.com/en/actions/how-tos/write-workflows/use-workflow-templates">find the workflow</a> called just <strong>Jekyll</strong>, and click <strong>Configure</strong>, then <strong>Commit changes</strong>.</p>
+<p><strong>One trap:</strong> without a domain of your own, your site sits at <code>you.github.io/repository</code>, with your GitHub name first and your repository’s name last. There, a link to a bare <code>/pricing/</code> leads nowhere. A domain of your own ends the problem. So does a repository that is itself called <code>you.github.io</code>, again with your own name in it.</p>
+<p><strong>Decide:</strong> will your site ever sell something? Then pick another host now, such as <a href="https://www.netlify.com/pricing/">Netlify</a>. Its free plan takes a domain of your own, and we found no rule against a business in its terms.</p>
+<h2 id="nextjs-nuxt-sveltekit-and-solidstart-need-a-switch">Next.js, Nuxt, SvelteKit and SolidStart need a switch</h2>
+<p>Next.js can be a static site generator, once you tell it to be one. The same goes for Nuxt, SvelteKit and SolidStart. Each has its own switch, and its own trap:</p>
+<table>
+<thead>
+<tr>
+<th>Tool</th>
+<th>The switch</th>
+<th>The trap</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Next.js</td>
+<td><code>output: 'export'</code> in <code>next.config.mjs</code></td>
+<td><a href="https://nextjs.org/docs/app/guides/static-exports">Whatever needs a server stops working</a>: redirects, cookies, its image tool</td>
+</tr>
+<tr>
+<td>Nuxt</td>
+<td>Build with <code>npx nuxt generate</code></td>
+<td>It follows your links, so <a href="https://nuxt.com/docs/4.x/getting-started/prerendering">a page nobody links to is left out</a>, unless you list it in <code>nuxt.config.ts</code></td>
+</tr>
+<tr>
+<td>SvelteKit</td>
+<td>The add-on <code>adapter-static</code>, set in <code>vite.config.js</code>, plus <code>export const prerender = true;</code> in <code>src/routes/+layout.js</code></td>
+<td>Leave its <code>ssr</code> setting on, or <a href="https://svelte.dev/docs/kit/adapter-static">it saves empty pages</a></td>
+</tr>
+<tr>
+<td>SolidStart</td>
+<td>A list of your pages, or <code>crawlLinks</code></td>
+<td>The setting belongs to <a href="https://v1.solidjs.com/solid-start/v2/building-your-application/route-prerendering">a second tool, Nitro</a>, so look in <code>vite.config.js</code></td>
+</tr>
+</tbody>
+</table>
+<p>Know none of the four, but need what they do? Then we’d learn SvelteKit. In <a href="https://survey.stackoverflow.co/2026/technology/data/da-webframe">Stack Overflow’s 2026 survey</a>, 64.4% of the developers who had used it wanted to go on with it. For Nuxt it was 46.5%, and for Next.js 39.3%. That shows what developers enjoy, not what your site needs.</p>
+<p><strong>Decide:</strong> does any page have to look different for each visitor, or change by the minute? If not, take a row without logins from the first table.</p>
+<h2 id="changing-tools-move-your-words-not-your-templates">Changing tools? Move your words, not your templates</h2>
+<p>Yes, you can move from Jekyll to Hugo, or the other way round, and your posts are the easy part. As you saw with the headline, the text stays as it is. Only the lines on top differ. This is the top of one in Jekyll, saved as <code>_posts/2026-09-02-dahlia-week.html</code>:</p>
+<pre><code class="language-yaml">---
+layout: post
+title: &quot;How to make a dahlia last a week&quot;
+date: 2026-09-02
+cover: &quot;img/blog/dahlia-week.svg&quot;
+---
+</code></pre>
+<p>And this is the same post in Hugo, saved as <code>content/blog/dahlia-week.html</code>:</p>
+<pre><code class="language-yaml">---
+title: &quot;How to make a dahlia last a week&quot;
+date: 2026-09-02
+cover: &quot;img/blog/dahlia-week.svg&quot;
+---
+</code></pre>
+<p>One line went, and the date left the file’s name. (Two more lines, the same in both, are left out here.)</p>
+<p><picture>
+<source data-lazy="@srcset /assets/images/blog/post-1798185839/post-move-320px.webp" media="(max-width: 320px)" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185839/post-move-640px.webp" media="(max-width: 640px)" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185839/post-move-1024px.webp" media="(max-width: 1024px)" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185839/post-move.webp" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185839/post-move-320px.jpg" media="(max-width: 320px)">
+<source data-lazy="@srcset /assets/images/blog/post-1798185839/post-move-640px.jpg" media="(max-width: 640px)">
+<source data-lazy="@srcset /assets/images/blog/post-1798185839/post-move-1024px.jpg" media="(max-width: 1024px)">
+<source data-lazy="@srcset /assets/images/blog/post-1798185839/post-move.jpg" media="(min-width: 1025px)">
+<img
+src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
+data-lazy="@src /assets/images/blog/post-1798185839/post-move.jpg"
+alt="The top of one blog post as a Jekyll file and as a Hugo file: the line layout: post and the date in the file’s name are struck out, and the text of the post stays the same, letter for letter"
+>
+</picture></p>
+<p><strong>Write down the addresses of your old posts before you switch.</strong> <a href="https://jekyllrb.com/docs/permalinks/">Jekyll puts the date into them</a> unless you told it not to, and Hugo doesn’t, so old links would lead nowhere. In Hugo, <a href="https://gohugo.io/content-management/urls/">one more line</a> at the top of the post sends visitors on. We tried it, and it works:</p>
+<pre><code class="language-yaml">aliases: [&quot;/2026/09/02/dahlia-week.html&quot;]
+</code></pre>
+<p>Are your posts in Markdown, in files that end in <code>.md</code>? Hugo, Jekyll and Eleventy read those too. Search them for <code>{<span>%</span></code> and <code>{<span>{</span></code> first. That’s code of your old tool, and it has to go.</p>
+<p>The hard part is the templates: the menu, the foot of the page, the list of posts. Every tool wants them its own way, so somebody has to write them again.</p>
+<p><strong>That’s the work a Dreamr theme takes off your hands.</strong> It’s the same finished website in every one of these formats. So the design is already waiting on the other side, and you only bring your words:</p>
+<p><picture>
+<source data-lazy="@srcset /assets/images/blog/post-1798185839/theme-page-320px.webp" media="(max-width: 320px)" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185839/theme-page-640px.webp" media="(max-width: 640px)" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185839/theme-page-1024px.webp" media="(max-width: 1024px)" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185839/theme-page.webp" type="image/webp">
+<source data-lazy="@srcset /assets/images/blog/post-1798185839/theme-page-320px.jpg" media="(max-width: 320px)">
+<source data-lazy="@srcset /assets/images/blog/post-1798185839/theme-page-640px.jpg" media="(max-width: 640px)">
+<source data-lazy="@srcset /assets/images/blog/post-1798185839/theme-page-1024px.jpg" media="(max-width: 1024px)">
+<source data-lazy="@srcset /assets/images/blog/post-1798185839/theme-page.jpg" media="(min-width: 1025px)">
+<img
+src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
+data-lazy="@src /assets/images/blog/post-1798185839/theme-page.jpg"
+alt="The whole Formats list on Anther's page: Plain HTML, Jekyll, Eleventy, Hugo, Astro, Next.js, Nuxt, SvelteKit, SolidStart, Gatsby, WordPress, Shopify, Ghost and Design DNA, each with a Source and a Zip link"
+>
+</picture></p>
+<ol>
+<li><strong>Pick a theme.</strong> Open <a href="https://dreamrdesign.com/websites">our themes</a> and choose one near your trade. Some are premium, and Anther is a free one to try this with.</li>
+<li><strong>Take it in your new format.</strong> On the theme’s page, scroll down to <strong>Formats</strong> and click <strong>Zip</strong> beside the tool. You’re asked to sign in first. New here? Then sign up, with your email or with Google.</li>
+<li><strong>Start it.</strong> Unpack the zip, open that folder in your terminal, and type the lines from the table below. Then open the address in your browser, and there is the finished site.</li>
+<li><strong>Bring your posts.</strong> Put them in the folder that holds the theme’s own posts. Make the lines on top look like the ones there. Astro wants one step more, below the table.</li>
+<li><strong>Bring the rest.</strong> Type your own words over ours, page by page, and swap the pictures.</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th>Tool</th>
+<th>Install this first</th>
+<th>Type this in the theme’s folder</th>
+<th>Then open</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Astro</td>
+<td><a href="https://nodejs.org/en/download">Node.js</a></td>
+<td><code>npm install</code>, then <code>npm run dev</code></td>
+<td><code>http://localhost:4321</code></td>
+</tr>
+<tr>
+<td>Eleventy</td>
+<td>Node.js</td>
+<td><code>npm install</code>, then <code>npm start</code></td>
+<td><code>http://localhost:8080</code></td>
+</tr>
+<tr>
+<td>Jekyll</td>
+<td><a href="https://jekyllrb.com/docs/installation/">Ruby and Bundler</a></td>
+<td><code>bundle install</code>, then <code>bundle exec jekyll serve</code></td>
+<td><code>http://localhost:4000</code></td>
+</tr>
+<tr>
+<td>Hugo</td>
+<td><a href="https://gohugo.io/installation/">Hugo</a></td>
+<td>Rename the folder to the last part of the theme’s web address, such as <code>anther</code>, then type <code>hugo server -s exampleSite --themesDir ../..</code></td>
+<td><code>http://localhost:1313</code></td>
+</tr>
+</tbody>
+</table>
+<p>If your terminal prints another address, take that one. For the other formats, see the README file in the folder.</p>
+<p><strong>Markdown posts in our Astro version:</strong> put your <code>.md</code> file into a new folder, <code>src/posts/</code>. Copy one of our posts in <code>src/pages/blog/</code>, and change its lines on top. Under its first <code>import</code> line, add <code>import { Content } from '../../posts/my-post.md';</code>. Then write <code>&lt;Content /&gt;</code> in place of our text, between the two <code>Post</code> tags. You do this once for each post. With many posts, set up Astro’s <a href="https://docs.astro.build/en/guides/content-collections/">content collections</a> instead, which read the whole folder. That’s a bigger job: the posts then need a page file that shows them, and our list in <code>src/pages/blog/[...page].astro</code> has to read them from there, too.</p>
+<p>You can hand steps 4 and 5 to an AI agent. Each theme has a file called DESIGN.md that tells it how the site is made. Design DNA, the last entry in the picture above, is that file without the website. Here is <a href="https://dreamrdesign.com/agents/claude-code">how that works with Claude Code</a>.</p>
+<p>Leaving Gatsby? Our pick is Astro. The parts you wrote in React <a href="https://docs.astro.build/en/concepts/why-astro/">can come along</a>. Look at Next.js first only if most of your pages need a server.</p>
+<p><strong>Try this, if you can’t choose between two tools:</strong> take the same theme in both and start them. Change the headline in each and add one post. Keep the one that annoyed you less.</p>
+<h2 id="questions-and-answers">Questions and answers</h2>
+<h3>When should I NOT use a static site generator?</h3>
+<p>When most visitors need a page of their own, as in a members’ area or a booking calendar. Then the pages have to come from a server, which Next.js, Nuxt and SvelteKit can do.</p>
+<p>And when several people without a terminal change the site every day, a system with a login screen, such as WordPress, fits better. For one or two such people, a CMS can be enough, as the next answer shows.</p>
+<h3>Can I use a CMS with a static site generator?</h3>
+<p>Yes. A CMS is a screen where you write without touching a file. <a href="https://pagescms.org/docs/">Pages CMS</a>, for one, says it works with any generator that reads its text from files. It names Hugo, Astro, Next.js, Jekyll and Eleventy. Your project has to be on GitHub, because that’s where each change is saved. We’ve read its guide, not tested it.</p>
+<h2 id="see-your-tool-in-action">See your tool in action</h2>
+<p>Picked your tool? Look at a finished site in it before you write a line of your own. Our <a href="https://dreamrdesign.com/solutions/static-website-templates">website templates for static sites</a> come in all nine formats from this page, each with a live demo to click through.</p>
+ ]]></content:encoded>
+      <dc:creator><![CDATA[ Dreamr ]]></dc:creator>
+      <category><![CDATA[ Web Design ]]></category>
+    </item>
   </channel>
 </rss>

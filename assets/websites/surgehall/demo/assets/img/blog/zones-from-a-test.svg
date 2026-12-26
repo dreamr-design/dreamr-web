@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <rect width="800" height="500" fill="#0e0f11"/>
+  <g opacity="0.22">
+    <rect x="40" y="40" width="720" height="80" fill="#ff3b30"/>
+    <rect x="40" y="120" width="720" height="80" fill="#ff8a1f"/>
+    <rect x="40" y="200" width="720" height="80" fill="#ffc233"/>
+    <rect x="40" y="280" width="720" height="80" fill="#39d6b0"/>
+    <rect x="40" y="360" width="720" height="80" fill="#7cc4ff"/>
+  </g>
+  <path d="M40 165h720" stroke="#a3a9b2" stroke-width="2" stroke-dasharray="10 8"/>
+  <path d="M480 96v-14h150v14" fill="none" stroke="#ff3b30" stroke-width="4" stroke-linejoin="round"/>
+  <polyline points="40,405 90,392 108,330 124,386 166,380 184,322 200,382 240,376 258,316 274,372 300,352 330,180 380,170 430,174 480,166 530,171 580,163 630,158 660,262 700,334 760,372" fill="none" stroke="#f6f5f1" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="630" cy="158" r="11" fill="#ff3b30" stroke="#f6f5f1" stroke-width="4"/>
+  <path d="M748 24h20M758 14v20" stroke="#ff3b30" stroke-width="3"/>
+  <rect x="0" y="488" width="160" height="12" fill="#7cc4ff"/>
+  <rect x="160" y="488" width="160" height="12" fill="#39d6b0"/>
+  <rect x="320" y="488" width="160" height="12" fill="#ffc233"/>
+  <rect x="480" y="488" width="160" height="12" fill="#ff8a1f"/>
+  <rect x="640" y="488" width="160" height="12" fill="#ff3b30"/>
+</svg>

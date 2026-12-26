@@ -1,2 +1,26 @@
 [
+  {
+    "url": "/blog/build-a-website-with-claude-code",
+    "title": "How to Use Claude Code to Build a Website in Six Prompts",
+    "desc": "One real run from a flower theme to a garden studio: what you need, two files to copy, all six prompts in full, and how to put your site online.",
+    "date": "2026-12-24",
+    "categories": ["Web Design"],
+    "tags": ["claude code","ai website design","claude.md"]
+  },
+  {
+    "url": "/blog/make-an-ai-website-not-look-ai",
+    "title": "How to Make an AI Website Not Look Like AI",
+    "desc": "Fifteen signs of an AI-made website, how common each one is, how to fix it, and a design file to fill in, so your AI tool knows your choices.",
+    "date": "2026-12-24",
+    "categories": ["Web Design"],
+    "tags": ["ai website design","design.md","claude code"]
+  },
+  {
+    "url": "/blog/static-site-generators-compared",
+    "title": "Static Site Generators Compared: One Theme in Nine Tools",
+    "desc": "We built one website in nine static site generators. The same page loads 3.8 KB of JavaScript or 465 KB. See which tool fits your site, and why.",
+    "date": "2026-12-24",
+    "categories": ["Web Design"],
+    "tags": ["static site generators","astro","hugo"]
+  }
 ]

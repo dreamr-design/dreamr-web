@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <!-- The pale band stays right of the moon's lower tip, at 0.82 of the gradient -->
+  <defs>
+    <linearGradient id="dreamr-satin" gradientUnits="userSpaceOnUse" x1="80" y1="48" x2="452.7" y2="309">
+      <stop offset="0" stop-color="#4a1f9a"/>
+      <stop offset="0.3" stop-color="#6b2fd0"/>
+      <stop offset="0.7" stop-color="#8959d9"/>
+      <stop offset="0.85" stop-color="#8959d9"/>
+      <stop offset="0.895" stop-color="#cbaefa"/>
+      <stop offset="0.94" stop-color="#8250d8"/>
+      <stop offset="1" stop-color="#6b2fd0"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#dreamr-satin)" fill-rule="evenodd" d="M104 48H236A208 208 0 0 1 236 464H104A24 24 0 0 1 80 440V72A24 24 0 0 1 104 48ZM225.5 134.9A122 122 0 1 0 354.6 297.9A104 104 0 0 1 225.5 134.9Z"/>
+</svg>

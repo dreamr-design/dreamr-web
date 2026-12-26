@@ -3,9 +3,9 @@
   <ShortName>Dreamr</ShortName>
   <Description>Search Dreamr</Description>
   <InputEncoding>UTF-8</InputEncoding>
-  <Image width="16" height="16" type="image/x-icon">https://dreamrdesign.com/assets/images/favicon/favicon.ico?cb=1798184866041</Image>
-  <Image width="32" height="32" type="image/png">https://dreamrdesign.com/assets/images/favicon/favicon-32x32.png?cb=1798184866041</Image>
-  <Image width="64" height="64" type="image/png">https://dreamrdesign.com/assets/images/favicon/favicon-32x32.png?cb=1798184866041</Image>
+  <Image width="16" height="16" type="image/x-icon">https://dreamrdesign.com/assets/images/favicon/favicon.ico?cb=1798312489351</Image>
+  <Image width="32" height="32" type="image/png">https://dreamrdesign.com/assets/images/favicon/favicon-32x32.png?cb=1798312489351</Image>
+  <Image width="64" height="64" type="image/png">https://dreamrdesign.com/assets/images/favicon/favicon-32x32.png?cb=1798312489351</Image>
   <Url type="text/html" template="https://dreamrdesign.com/blog?q={searchTerms}"/>
   <Url type="application/opensearchdescription+xml" rel="self" template="https://dreamrdesign.com/opensearch.xml"/>
 </OpenSearchDescription>
