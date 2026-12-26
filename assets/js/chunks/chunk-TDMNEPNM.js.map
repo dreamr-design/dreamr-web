@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../../../../../../node_modules/@omega.js/web/core/js/libs/initialize-tooltips.js"],
+  "sourcesContent": ["/**\n * Initialize Bootstrap Tooltips\n * Finds all elements with data-bs-toggle=\"tooltip\" and initializes them\n *\n * The ONE home: a theme imports it off the core layer, never a copy of its own.\n * `window.bootstrap` is already global when a theme's DOM-ready handler calls it.\n *\n * @param {ParentNode} [$root] - the subtree to scan; markup injected AFTER the\n *   page-load pass (the change-plan modal's feature bullets) passes its own\n *   container so only the new triggers are wired.\n */\nexport default function initializeTooltips($root = document) {\n  const $tooltipTriggers = $root.querySelectorAll('[data-bs-toggle=\"tooltip\"]');\n\n  // If no tooltips found, exit early\n  if ($tooltipTriggers.length === 0) {\n    return;\n  }\n\n  // Log the number of tooltips being initialized\n  console.log(`Initializing ${$tooltipTriggers.length} tooltips`);\n\n  // Initialize each tooltip\n  $tooltipTriggers.forEach(($el) => {\n    new bootstrap.Tooltip($el);\n  });\n}\n"],
+  "mappings": "AAWe,SAARA,EAAoCC,EAAQ,SAAU,CAC3D,IAAMC,EAAmBD,EAAM,iBAAiB,4BAA4B,EAGxEC,EAAiB,SAAW,IAKhC,QAAQ,IAAI,gBAAgBA,EAAiB,MAAM,WAAW,EAG9DA,EAAiB,QAASC,GAAQ,CAChC,IAAI,UAAU,QAAQA,CAAG,CAC3B,CAAC,EACH",
+  "names": ["initializeTooltips", "$root", "$tooltipTriggers", "$el"]
+}

@@ -1,0 +1,554 @@
+[
+  {
+    "url": "https://dreamrdesign.com/",
+    "title": "Dreamr: free and premium website themes in 13 formats",
+    "desc": "Free and premium website themes in 13 formats, each with a working contact form and chat already wired in.",
+    "breadcrumb": "",
+    "category": "",
+    "type": ""
+  },
+  {
+    "url": "https://dreamrdesign.com/about",
+    "title": "About - Dreamr",
+    "desc": "Dreamr is a shelf of website themes, free and premium, made by OddMono.",
+    "breadcrumb": "",
+    "category": "",
+    "type": ""
+  },
+  {
+    "url": "https://dreamrdesign.com/agents",
+    "title": "AI agents - Dreamr",
+    "desc": "How to build a website with your AI agent and a Dreamr theme: the steps, the first message to paste, and where each agent reads its rules.",
+    "breadcrumb": "AI agents",
+    "category": "",
+    "type": ""
+  },
+  {
+    "url": "https://dreamrdesign.com/agents/antigravity",
+    "title": "Antigravity as a website builder: start from a theme - Dreamr",
+    "desc": "Google Antigravity builds websites from a folder on your computer. Give it a finished theme, one line that loads the design, and a browser task.",
+    "breadcrumb": "",
+    "category": "",
+    "type": ""
+  },
+  {
+    "url": "https://dreamrdesign.com/agents/bolt",
+    "title": "Bolt.new website templates that stay in your repo - Dreamr",
+    "desc": "Bolt.new opens a website template from GitHub if the repo is yours. Copy a theme, import it, set up agents.md, and work on a branch from day one.",
+    "breadcrumb": "",
+    "category": "",
+    "type": ""
+  },
+  {
+    "url": "https://dreamrdesign.com/agents/claude-code",
+    "title": "Claude Code website templates, ready to edit - Dreamr",
+    "desc": "Clone a finished website, let Claude Code read its design rules from CLAUDE.md, and paste one message that swaps in your own business.",
+    "breadcrumb": "",
+    "category": "",
+    "type": ""
+  },
+  {
+    "url": "https://dreamrdesign.com/agents/claude-design",
+    "title": "Claude Design website templates that keep their look - Dreamr",
+    "desc": "Claude Design draws on a canvas and does not run a website repo. Here is how to give it the look of a theme, and how to leave with a real site.",
+    "breadcrumb": "",
+    "category": "",
+    "type": ""
+  },
+  {
+    "url": "https://dreamrdesign.com/agents/codex",
+    "title": "Codex website templates: from a theme to a live site - Dreamr",
+    "desc": "Which Codex you need on which ChatGPT plan, the AGENTS.md that makes it follow a theme's design, and why the terminal version needs your eyes.",
+    "breadcrumb": "",
+    "category": "",
+    "type": ""
+  },
+  {
+    "url": "https://dreamrdesign.com/agents/cursor",
+    "title": "Cursor website templates, now for Grok Build - Dreamr",
+    "desc": "Cursor is now called Grok Build, and its rules folder kept the old name. Open a theme, add two rules to it, and mark your changes on the page.",
+    "breadcrumb": "",
+    "category": "",
+    "type": ""
+  },
+  {
+    "url": "https://dreamrdesign.com/agents/github-copilot",
+    "title": "GitHub Copilot: build a website from a theme - Dreamr",
+    "desc": "Use Copilot in VS Code to turn a finished theme into your own website: how to clone it, where its rules go, and which free host to avoid.",
+    "breadcrumb": "",
+    "category": "",
+    "type": ""
+  },
+  {
+    "url": "https://dreamrdesign.com/agents/lovable",
+    "title": "Lovable templates: bring a real design with you - Dreamr",
+    "desc": "Lovable rebuilds every template in its own code, so the files do not travel. The design does. Paste it in the right box and new pages match.",
+    "breadcrumb": "",
+    "category": "",
+    "type": ""
+  },
+  {
+    "url": "https://dreamrdesign.com/agents/replit",
+    "title": "Replit website templates: from GitHub to live - Dreamr",
+    "desc": "Import a website theme into Replit by changing one address, set the rules in replit.md, and pick Static before you publish for the first time.",
+    "breadcrumb": "",
+    "category": "",
+    "type": ""
+  },
+  {
+    "url": "https://dreamrdesign.com/agents/v0",
+    "title": "v0 website templates from your own Next.js repo - Dreamr",
+    "desc": "Put a Next.js theme in your own GitHub account, import it into v0, and publish by pull request. Plus the rule on who may use Vercel for free.",
+    "breadcrumb": "",
+    "category": "",
+    "type": ""
+  },
+  {
+    "url": "https://dreamrdesign.com/agents/windsurf",
+    "title": "Windsurf website builder guide, now Devin Desktop - Dreamr",
+    "desc": "Windsurf is called Devin Desktop today and Cascade has retired. What the old guides get wrong, and how to build a site from a theme in it now.",
+    "breadcrumb": "",
+    "category": "",
+    "type": ""
+  },
+  {
+    "url": "https://dreamrdesign.com/alternatives",
+    "title": "Alternatives - Dreamr",
+    "desc": "Compare Dreamr to popular alternatives. See why thousands of users choose Dreamr over the competition.",
+    "breadcrumb": "Alternatives",
+    "category": "",
+    "type": ""
+  },
+  {
+    "url": "https://dreamrdesign.com/app",
+    "title": "App Launcher - Dreamr",
+    "desc": "Dreamr app launcher",
+    "breadcrumb": "Launcher",
+    "category": "",
+    "type": ""
+  },
+  {
+    "url": "https://dreamrdesign.com/blog",
+    "title": "Blog - Dreamr",
+    "desc": "Stay up to date with the latest Dreamr news and best practices.",
+    "breadcrumb": "Blog",
+    "category": "",
+    "type": ""
+  },
+  {
+    "url": "https://dreamrdesign.com/categories",
+    "title": "Website templates by category - Dreamr",
+    "desc": "Website templates sorted by the work you do. Find your kind of business and start from a theme that knows the job, with a live demo of each one.",
+    "breadcrumb": "",
+    "category": "",
+    "type": ""
+  },
+  {
+    "url": "https://dreamrdesign.com/categories/agency",
+    "title": "Agency website templates with live demos - Dreamr",
+    "desc": "Agency website templates that put your services, your prices and your best work where a new client looks first. Real pages, ready for your words.",
+    "breadcrumb": "",
+    "category": "",
+    "type": ""
+  },
+  {
+    "url": "https://dreamrdesign.com/categories/business",
+    "title": "Free business website templates with live demos - Dreamr",
+    "desc": "Business website templates for firms, shops and trades: what you do, what it costs, who to ask for, and a short form to start the conversation.",
+    "breadcrumb": "",
+    "category": "",
+    "type": ""
+  },
+  {
+    "url": "https://dreamrdesign.com/categories/ecommerce",
+    "title": "Free ecommerce website templates with live demos - Dreamr",
+    "desc": "Ecommerce website templates for small shops with a point of view. Tell people why it is worth buying, and take the Shopify release to sell it.",
+    "breadcrumb": "",
+    "category": "",
+    "type": ""
+  },
+  {
+    "url": "https://dreamrdesign.com/categories/food-drink",
+    "title": "Free food website templates with live demos - Dreamr",
+    "desc": "Restaurant and food website templates that put what you serve, your hours and your address first. For kitchens, bakeries, bars, farms and roasters.",
+    "breadcrumb": "",
+    "category": "",
+    "type": ""
+  },
+  {
+    "url": "https://dreamrdesign.com/categories/health",
+    "title": "Free health website templates with live demos - Dreamr",
+    "desc": "Health and wellness website templates for clinics, studios and gyms. Clear prices, kind words, and the first visit explained before it happens.",
+    "breadcrumb": "",
+    "category": "",
+    "type": ""
+  },
+  {
+    "url": "https://dreamrdesign.com/contact",
+    "title": "Contact - Dreamr",
+    "desc": "Say hello to Dreamr, a shelf of website themes, free and premium.",
+    "breadcrumb": "Contact",
+    "category": "",
+    "type": ""
+  },
+  {
+    "url": "https://dreamrdesign.com/cookies",
+    "title": "Cookie Policy - Dreamr",
+    "desc": "This cookie policy has been compiled to better serve those who are concerned with how their personal information is being used online.",
+    "breadcrumb": "Cookie Policy",
+    "category": "",
+    "type": ""
+  },
+  {
+    "url": "https://dreamrdesign.com/download",
+    "title": "Download - Dreamr",
+    "desc": "Dreamr is free to use on Windows, Mac & Linux. Get started for free today!",
+    "breadcrumb": "Download",
+    "category": "",
+    "type": ""
+  },
+  {
+    "url": "https://dreamrdesign.com/extension",
+    "title": "Dreamr browser extension",
+    "desc": "The Dreamr browser extension is free to use on Chrome, Firefox, Edge & Opera. Get started for free today!",
+    "breadcrumb": "Extension",
+    "category": "",
+    "type": ""
+  },
+  {
+    "url": "https://dreamrdesign.com/feedback",
+    "title": "Feedback - Dreamr",
+    "desc": "Share your feedback and help us improve Dreamr.",
+    "breadcrumb": "Feedback",
+    "category": "",
+    "type": ""
+  },
+  {
+    "url": "https://dreamrdesign.com/formats",
+    "title": "Website themes in 13 formats - Dreamr",
+    "desc": "Website themes for the tool you already build with. Each format has its own page: the live demos, what the release holds, and how to run it.",
+    "breadcrumb": "",
+    "category": "",
+    "type": ""
+  },
+  {
+    "url": "https://dreamrdesign.com/formats/astro",
+    "title": "Free Astro themes with live demos - Dreamr",
+    "desc": "Astro themes made of .astro files and one stylesheet. No React, no Tailwind, no integrations: install, run, and read any page in full.",
+    "breadcrumb": "",
+    "category": "",
+    "type": ""
+  },
+  {
+    "url": "https://dreamrdesign.com/formats/eleventy",
+    "title": "Free Eleventy themes with live demos - Dreamr",
+    "desc": "Eleventy themes in plain Nunjucks, with one dependency and a config file you can read in a minute. Start one with npm and ship static HTML.",
+    "breadcrumb": "",
+    "category": "",
+    "type": ""
+  },
+  {
+    "url": "https://dreamrdesign.com/formats/gatsby",
+    "title": "Free Gatsby themes with live demos - Dreamr",
+    "desc": "Gatsby themes with Markdown posts, two blog templates and only the plugins the blog needs. Install, develop, build, and upload one folder.",
+    "breadcrumb": "",
+    "category": "",
+    "type": ""
+  },
+  {
+    "url": "https://dreamrdesign.com/formats/ghost",
+    "title": "Free Ghost themes with live demos - Dreamr",
+    "desc": "Ghost themes with a designed home page in front and the blog behind it at /blog/. Upload the zip, add your pages, and write in Ghost's editor.",
+    "breadcrumb": "",
+    "category": "",
+    "type": ""
+  },
+  {
+    "url": "https://dreamrdesign.com/formats/html",
+    "title": "Free HTML website templates with live demos - Dreamr",
+    "desc": "HTML website templates you open in a browser and edit in any text editor. Real pages, one stylesheet, and nothing to install or build.",
+    "breadcrumb": "",
+    "category": "",
+    "type": ""
+  },
+  {
+    "url": "https://dreamrdesign.com/formats/hugo",
+    "title": "Free Hugo themes with live demos - Dreamr",
+    "desc": "Hugo themes with an example site that runs on the first command. Readable layouts, plain CSS, and no need for the extended build.",
+    "breadcrumb": "",
+    "category": "",
+    "type": ""
+  },
+  {
+    "url": "https://dreamrdesign.com/formats/jekyll",
+    "title": "Free Jekyll themes with live demos - Dreamr",
+    "desc": "Jekyll themes with every layout in the open: posts in _posts, settings in _config.yml, and a workflow that puts the site on GitHub Pages.",
+    "breadcrumb": "",
+    "category": "",
+    "type": ""
+  },
+  {
+    "url": "https://dreamrdesign.com/formats/nextjs",
+    "title": "Free Next.js website templates with live demos - Dreamr",
+    "desc": "Next.js website templates on the App Router, exported as static files. React pages you can read, no Tailwind, and one folder to upload.",
+    "breadcrumb": "",
+    "category": "",
+    "type": ""
+  },
+  {
+    "url": "https://dreamrdesign.com/formats/nuxt",
+    "title": "Free Nuxt website templates with live demos - Dreamr",
+    "desc": "Nuxt website templates in plain Vue: pages in app/pages, file based routes and one settings file, all generated as static HTML for any host.",
+    "breadcrumb": "",
+    "category": "",
+    "type": ""
+  },
+  {
+    "url": "https://dreamrdesign.com/formats/shopify",
+    "title": "Free Shopify themes with live demos - Dreamr",
+    "desc": "Shopify themes for Online Store 2.0, with sections you edit in the theme editor. Upload the zip, try the demo products, then add your own.",
+    "breadcrumb": "",
+    "category": "",
+    "type": ""
+  },
+  {
+    "url": "https://dreamrdesign.com/formats/solidstart",
+    "title": "Free SolidStart website templates with live demos - Dreamr",
+    "desc": "SolidStart website templates with finished pages, file routes and real class attributes. Vite builds them into static HTML for any host.",
+    "breadcrumb": "",
+    "category": "",
+    "type": ""
+  },
+  {
+    "url": "https://dreamrdesign.com/formats/sveltekit",
+    "title": "Free SvelteKit website templates with live demos - Dreamr",
+    "desc": "SvelteKit website templates, prerendered to plain HTML. Routes that read like pages, one stylesheet, and no framework code in the browser.",
+    "breadcrumb": "",
+    "category": "",
+    "type": ""
+  },
+  {
+    "url": "https://dreamrdesign.com/formats/wordpress",
+    "title": "Free WordPress themes with live demos - Dreamr",
+    "desc": "WordPress block themes with no page builder and no required plugins. Import the sample pages, move sections in the Site Editor, and publish.",
+    "breadcrumb": "",
+    "category": "",
+    "type": ""
+  },
+  {
+    "url": "https://dreamrdesign.com/license",
+    "title": "License - Dreamr",
+    "desc": "The licenses Dreamr themes ship under: free, credit removal and premium.",
+    "breadcrumb": "",
+    "category": "",
+    "type": ""
+  },
+  {
+    "url": "https://dreamrdesign.com/payment/confirmation",
+    "title": "Confirmation - Dreamr",
+    "desc": "Your order has been confirmed on Dreamr.",
+    "breadcrumb": "Confirmation",
+    "category": "",
+    "type": ""
+  },
+  {
+    "url": "https://dreamrdesign.com/pricing",
+    "title": "Premium - Dreamr",
+    "desc": "Dreamr Premium is on its way: the premium website themes, and an MCP server that brings every theme into your AI agent.",
+    "breadcrumb": "",
+    "category": "",
+    "type": ""
+  },
+  {
+    "url": "https://dreamrdesign.com/privacy",
+    "title": "Privacy Policy - Dreamr",
+    "desc": "This privacy policy has been compiled to better serve those who are concerned with how their personal information is being used online.",
+    "breadcrumb": "Privacy Policy",
+    "category": "",
+    "type": ""
+  },
+  {
+    "url": "https://dreamrdesign.com/solutions",
+    "title": "Solutions - Dreamr",
+    "desc": "One page per job: which website templates fit it, how to get one running today, and what to check before your site goes live.",
+    "breadcrumb": "Solutions",
+    "category": "",
+    "type": ""
+  },
+  {
+    "url": "https://dreamrdesign.com/solutions/design-mcp-server",
+    "title": "Design MCP server: what it does, and when to skip it - Dreamr",
+    "desc": "What a design MCP server hands your AI agent, what Figma, shadcn, Webflow and 21st.dev each offer, and when one file in the folder is enough.",
+    "breadcrumb": "",
+    "category": "",
+    "type": ""
+  },
+  {
+    "url": "https://dreamrdesign.com/solutions/design-md-templates",
+    "title": "DESIGN.md templates: a blank one and a real one - Dreamr",
+    "desc": "Copy a blank DESIGN.md, see part of a real one, and learn the line that gets Claude Code, Codex and other AI agents to read it before they build.",
+    "breadcrumb": "",
+    "category": "",
+    "type": ""
+  },
+  {
+    "url": "https://dreamrdesign.com/solutions/github-pages-themes",
+    "title": "GitHub Pages themes: which run with no build step - Dreamr",
+    "desc": "Which website themes GitHub Pages serves as they are, which need a build in Actions, the exact settings to click, and who may not use Pages at all.",
+    "breadcrumb": "",
+    "category": "",
+    "type": ""
+  },
+  {
+    "url": "https://dreamrdesign.com/solutions/github-website-templates",
+    "title": "GitHub website templates: make one your own - Dreamr",
+    "desc": "How to turn a GitHub website template into a site in your own account, fork or fresh copy, and six things to check in any repo before you use it.",
+    "breadcrumb": "",
+    "category": "",
+    "type": ""
+  },
+  {
+    "url": "https://dreamrdesign.com/solutions/netlify-templates",
+    "title": "Netlify templates: from a theme to a live site - Dreamr",
+    "desc": "Get a website theme live on Netlify by drag and drop or from Git, with the build settings filled in, a working form and a free plan that lasts.",
+    "breadcrumb": "",
+    "category": "",
+    "type": ""
+  },
+  {
+    "url": "https://dreamrdesign.com/solutions/small-business-website-templates",
+    "title": "Small business website templates you can run yourself - Dreamr",
+    "desc": "What to put on each page of a small business website, how people nearby find it on Google, what it costs to run, and which template to start from.",
+    "breadcrumb": "",
+    "category": "",
+    "type": ""
+  },
+  {
+    "url": "https://dreamrdesign.com/solutions/static-website-templates",
+    "title": "Static website templates and what they cannot do - Dreamr",
+    "desc": "What a static website is, the jobs it needs help with, how a contact form still reaches your inbox, which format to take and where to host it.",
+    "breadcrumb": "",
+    "category": "",
+    "type": ""
+  },
+  {
+    "url": "https://dreamrdesign.com/solutions/vibe-coding-website-templates",
+    "title": "Vibe coding website templates, from pick to live - Dreamr",
+    "desc": "Put a website online with an AI agent and no code: pick a template, ask in small steps, check it on your phone, and know what never to hand over.",
+    "breadcrumb": "",
+    "category": "",
+    "type": ""
+  },
+  {
+    "url": "https://dreamrdesign.com/solutions/website-templates-for-ai-agents",
+    "title": "Website templates for AI agents to build on - Dreamr",
+    "desc": "Why an AI agent does better work from a finished theme than from an empty folder, what makes a template easy for it, and how to start with yours.",
+    "breadcrumb": "",
+    "category": "",
+    "type": ""
+  },
+  {
+    "url": "https://dreamrdesign.com/status",
+    "title": "System Status - Dreamr",
+    "desc": "Check the current status and uptime of Dreamr services. View real-time system health and incident reports.",
+    "breadcrumb": "Status",
+    "category": "",
+    "type": ""
+  },
+  {
+    "url": "https://dreamrdesign.com/team",
+    "title": "Team - Dreamr",
+    "desc": "Meet the team behind Dreamr.",
+    "breadcrumb": "Team",
+    "category": "",
+    "type": ""
+  },
+  {
+    "url": "https://dreamrdesign.com/terms",
+    "title": "Terms Of Service - Dreamr",
+    "desc": "The terms for using Dreamr. Website themes may not be copied from this site: get each one from its own page.",
+    "breadcrumb": "Terms of Service",
+    "category": "",
+    "type": ""
+  },
+  {
+    "url": "https://dreamrdesign.com/updates",
+    "title": "Updates - Dreamr",
+    "desc": "View release notes and version history for Dreamr. Stay up to date with the latest features and improvements.",
+    "breadcrumb": "Updates",
+    "category": "",
+    "type": ""
+  },
+  {
+    "url": "https://dreamrdesign.com/websites",
+    "title": "Browse free and premium website themes - Dreamr",
+    "desc": "Browse every theme by category, color or name. Each one comes in 13 formats, with forms and chat already wired in.",
+    "breadcrumb": "",
+    "category": "",
+    "type": ""
+  },
+  {
+    "url": "https://dreamrdesign.com/websites/anther",
+    "title": "Anther: florist website theme - Dreamr",
+    "desc": "Anther Flower Studio, a fictional five-person editorial flower studio in a former print works in Kensington, Philadelphia. It sells weekly and fortnight...",
+    "breadcrumb": "",
+    "category": "",
+    "type": ""
+  },
+  {
+    "url": "https://dreamrdesign.com/websites/bramblecut",
+    "title": "Bramblecut: organic farm website theme - Dreamr",
+    "desc": "Bramblecut Farm, a fictional five-person certified organic vegetable farm on 22 acres of Driftless hillside near Viroqua, Wisconsin. It sells a twenty-w...",
+    "breadcrumb": "",
+    "category": "",
+    "type": ""
+  },
+  {
+    "url": "https://dreamrdesign.com/websites/brasswick",
+    "title": "Brasswick: coffee roaster website theme - Dreamr",
+    "desc": "Brasswick Roasting Co., a fictional eleven-person specialty coffee roaster in an old brass foundry on the Tacoma tideflats. Its shop sells four coffees ...",
+    "breadcrumb": "",
+    "category": "",
+    "type": ""
+  },
+  {
+    "url": "https://dreamrdesign.com/websites/loudspoke",
+    "title": "Loudspoke: social media agency website theme - Dreamr",
+    "desc": "Loudspoke, a fictional 38-person social-first ad agency with studios in Los Angeles and Manchester, running organic social, PR, influencer campaigns, an...",
+    "breadcrumb": "",
+    "category": "",
+    "type": ""
+  },
+  {
+    "url": "https://dreamrdesign.com/websites/merrow",
+    "title": "Merrow: real estate website theme - Dreamr",
+    "desc": "Merrow & Lisle Private Real Estate, a fictional six-principal brokerage on the Connecticut Gold Coast (Greenwich, Darien, Westport) since 1998, selling ...",
+    "breadcrumb": "",
+    "category": "",
+    "type": ""
+  },
+  {
+    "url": "https://dreamrdesign.com/websites/oddmass",
+    "title": "OddMass: creative agency website theme - Dreamr",
+    "desc": "OddMass, a fictional founder-led creative agency fifteen years in, selling software, branding, marketing and creative through four service pages with th...",
+    "breadcrumb": "",
+    "category": "",
+    "type": ""
+  },
+  {
+    "url": "https://dreamrdesign.com/websites/otterlight",
+    "title": "Otterlight: dental clinic website theme - Dreamr",
+    "desc": "Otterlight Dental Studio, a fictional eleven-person dental studio on Alder Street in Burlington, Vermont, selling calm general, restorative and kids' ca...",
+    "breadcrumb": "",
+    "category": "",
+    "type": ""
+  },
+  {
+    "url": "https://dreamrdesign.com/websites/sublevel",
+    "title": "Sublevel: music producer website theme - Dreamr",
+    "desc": "Sublevel Audio, a fictional label and collective of 26 club producers and DJs (Rotterdam and Montréal, since a 2016 basement Thursday night), selling ro...",
+    "breadcrumb": "",
+    "category": "",
+    "type": ""
+  }
+]

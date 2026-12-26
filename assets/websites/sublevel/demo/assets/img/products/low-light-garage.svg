@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="1200" height="1200">
+  <defs>
+    <clipPath id="sleeve"><rect width="400" height="400" rx="14"/></clipPath>
+    <radialGradient id="glow" gradientUnits="userSpaceOnUse" cx="200" cy="184" r="110"><stop offset=".3" stop-color="#ff5a3c" stop-opacity=".45"/><stop offset="1" stop-color="#ff5a3c" stop-opacity="0"/></radialGradient>
+    <radialGradient id="fade" gradientUnits="userSpaceOnUse" cx="200" cy="184" r="294"><stop offset=".3" stop-color="#0d0c10" stop-opacity="0"/><stop offset=".72" stop-color="#0d0c10"/></radialGradient>
+  </defs>
+  <rect width="400" height="400" fill="#08080a"/>
+  <g fill="none" stroke="#34343c"><circle cx="236" cy="200" r="142" fill="#16161a" stroke-width="2"/><circle cx="236" cy="200" r="134"/><circle cx="236" cy="200" r="126"/><circle cx="236" cy="200" r="118"/><circle cx="236" cy="200" r="110"/><circle cx="236" cy="200" r="102"/><circle cx="236" cy="200" r="94"/></g>
+  <svg x="20" y="48" width="304" height="304" viewBox="0 0 400 400">
+    <g clip-path="url(#sleeve)">
+      <rect width="400" height="400" fill="#0d0c10"/>
+      <circle cx="200" cy="184" r="110" fill="url(#glow)"/>
+      <g fill="none" stroke="#ff5a3c" stroke-opacity=".8" stroke-width="1.5"><circle cx="200" cy="184" r="46"/><circle cx="200" cy="184" r="60"/><circle cx="200" cy="184" r="74"/><circle cx="200" cy="184" r="88"/><circle cx="200" cy="184" r="102"/><circle cx="200" cy="184" r="116"/><circle cx="200" cy="184" r="130"/><circle cx="200" cy="184" r="144"/><circle cx="200" cy="184" r="158"/><circle cx="200" cy="184" r="172"/><circle cx="200" cy="184" r="186"/><circle cx="200" cy="184" r="200"/></g>
+      <rect width="400" height="400" fill="url(#fade)"/>
+      <circle cx="200" cy="184" r="32" fill="#ff5a3c"/>
+      <path transform="translate(26 28) scale(1.7)" d="M8 2.6C6.8.2 1.4.2 1.4 3.7c0 3.500 7 2.800 7 6.500 0 3.800-6.400 3.800-7.600.8M14.500.5v13h7M28 7.500h6M43.500.5c-3 0-3.500 3.500-3.500 6.500s.5 6.500 3.500 6.500S47 10 47 7s-.5-6.500-3.500-6.500zM58.500 13.500V.5l-6 9H61M71.500 13.500V.5l-6 9H74" fill="none" stroke="#e8e2d6" stroke-width="1.4"/>
+    </g>
+    <rect x=".75" y=".75" width="398.500" height="398.500" rx="14" fill="none" stroke="#34343c" stroke-width="1.500"/>
+  </svg>
+</svg>

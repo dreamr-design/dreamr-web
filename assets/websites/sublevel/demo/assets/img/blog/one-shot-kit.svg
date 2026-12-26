@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+<defs>
+<linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0.1" stop-color="#0d0c10"/><stop offset="0.55" stop-color="#0d0c10" stop-opacity="0"/></linearGradient>
+<radialGradient id="glow" gradientUnits="userSpaceOnUse" cx="400" cy="600" r="303"><stop offset="0" stop-color="#ff5a3c" stop-opacity="0.55"/><stop offset="1" stop-color="#ff5a3c" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="800" height="600" fill="#0d0c10"/>
+<g fill="none" stroke="#9d92ff" stroke-width="1.5">
+<circle cx="400" cy="600" r="16"/><circle cx="400" cy="600" r="32"/><circle cx="400" cy="600" r="48"/><circle cx="400" cy="600" r="64"/><circle cx="400" cy="600" r="80"/>
+<circle cx="400" cy="600" r="96"/><circle cx="400" cy="600" r="112"/><circle cx="400" cy="600" r="128"/><circle cx="400" cy="600" r="144"/><circle cx="400" cy="600" r="160"/>
+<circle cx="400" cy="600" r="176"/><circle cx="400" cy="600" r="192"/><circle cx="400" cy="600" r="208"/><circle cx="400" cy="600" r="224"/><circle cx="400" cy="600" r="240"/>
+<circle cx="400" cy="600" r="256"/><circle cx="400" cy="600" r="272"/><circle cx="400" cy="600" r="288"/><circle cx="400" cy="600" r="304"/><circle cx="400" cy="600" r="320"/>
+<circle cx="400" cy="600" r="336"/><circle cx="400" cy="600" r="352"/><circle cx="400" cy="600" r="368"/><circle cx="400" cy="600" r="384"/><circle cx="400" cy="600" r="400"/>
+<circle cx="400" cy="600" r="416"/><circle cx="400" cy="600" r="432"/><circle cx="400" cy="600" r="448"/><circle cx="400" cy="600" r="464"/><circle cx="400" cy="600" r="480"/>
+<circle cx="400" cy="600" r="496"/><circle cx="400" cy="600" r="512"/><circle cx="400" cy="600" r="528"/><circle cx="400" cy="600" r="544"/><circle cx="400" cy="600" r="560"/>
+<circle cx="400" cy="600" r="576"/><circle cx="400" cy="600" r="592"/><circle cx="400" cy="600" r="608"/><circle cx="400" cy="600" r="624"/><circle cx="400" cy="600" r="640"/>
+<circle cx="400" cy="600" r="656"/><circle cx="400" cy="600" r="672"/><circle cx="400" cy="600" r="688"/><circle cx="400" cy="600" r="704"/><circle cx="400" cy="600" r="720"/>
+</g>
+<rect width="800" height="600" fill="url(#fade)"/>
+<rect width="800" height="600" fill="url(#glow)"/>
+<g fill="#ff5a3c">
+<circle cx="256" cy="456" r="7"/><circle cx="612" cy="262" r="5"/><circle cx="392" cy="392" r="4"/>
+</g>
+<g fill="#e8e2d6">
+<circle cx="560" cy="388" r="4"/><circle cx="318" cy="300" r="3.5"/><circle cx="168" cy="402" r="3"/><circle cx="470" cy="214" r="3"/>
+</g>
+</svg>

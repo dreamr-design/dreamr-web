@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 330" fill="none" stroke="#dceb5a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M110 150 C 112 200, 96 250, 104 328"/>
+<path d="M106 232 C 80 214, 52 220, 34 244 C 60 256, 88 252, 106 232 Z"/><path d="M106 232 C 84 236, 60 240, 34 244"/>
+<path d="M103 278 C 130 256, 162 258, 184 276 C 160 292, 128 294, 103 278 Z"/><path d="M103 278 C 130 276, 156 276, 184 276"/>
+<path d="M112 196 C 126 186, 138 170, 140 150"/><circle cx="140" cy="146" r="6"/>
+<g transform="translate(110 92)">
+<ellipse cx="0" cy="-50" rx="12" ry="34" transform="rotate(0)"/>
+<ellipse cx="0" cy="-50" rx="12" ry="34" transform="rotate(22)"/>
+<ellipse cx="0" cy="-50" rx="12" ry="34" transform="rotate(45)"/>
+<ellipse cx="0" cy="-50" rx="12" ry="34" transform="rotate(67)"/>
+<ellipse cx="0" cy="-50" rx="12" ry="34" transform="rotate(90)"/>
+<ellipse cx="0" cy="-50" rx="12" ry="34" transform="rotate(112)"/>
+<ellipse cx="0" cy="-50" rx="12" ry="34" transform="rotate(135)"/>
+<ellipse cx="0" cy="-50" rx="12" ry="34" transform="rotate(157)"/>
+<ellipse cx="0" cy="-50" rx="12" ry="34" transform="rotate(180)"/>
+<ellipse cx="0" cy="-50" rx="12" ry="34" transform="rotate(202)"/>
+<ellipse cx="0" cy="-50" rx="12" ry="34" transform="rotate(225)"/>
+<ellipse cx="0" cy="-50" rx="12" ry="34" transform="rotate(247)"/>
+<ellipse cx="0" cy="-50" rx="12" ry="34" transform="rotate(270)"/>
+<ellipse cx="0" cy="-50" rx="12" ry="34" transform="rotate(292)"/>
+<ellipse cx="0" cy="-50" rx="12" ry="34" transform="rotate(315)"/>
+<ellipse cx="0" cy="-50" rx="12" ry="34" transform="rotate(337)"/>
+<ellipse cx="0" cy="-28" rx="8" ry="20" transform="rotate(15)"/>
+<ellipse cx="0" cy="-28" rx="8" ry="20" transform="rotate(45)"/>
+<ellipse cx="0" cy="-28" rx="8" ry="20" transform="rotate(75)"/>
+<ellipse cx="0" cy="-28" rx="8" ry="20" transform="rotate(105)"/>
+<ellipse cx="0" cy="-28" rx="8" ry="20" transform="rotate(135)"/>
+<ellipse cx="0" cy="-28" rx="8" ry="20" transform="rotate(165)"/>
+<ellipse cx="0" cy="-28" rx="8" ry="20" transform="rotate(195)"/>
+<ellipse cx="0" cy="-28" rx="8" ry="20" transform="rotate(225)"/>
+<ellipse cx="0" cy="-28" rx="8" ry="20" transform="rotate(255)"/>
+<ellipse cx="0" cy="-28" rx="8" ry="20" transform="rotate(285)"/>
+<ellipse cx="0" cy="-28" rx="8" ry="20" transform="rotate(315)"/>
+<ellipse cx="0" cy="-28" rx="8" ry="20" transform="rotate(345)"/>
+<circle r="11"/><circle r="4"/></g></svg>

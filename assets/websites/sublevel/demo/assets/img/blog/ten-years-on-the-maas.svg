@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+<defs>
+<pattern id="bars" width="19" height="600" patternUnits="userSpaceOnUse"><rect width="3" height="600" fill="#e8e2d6" fill-opacity="0.9"/><rect x="11" width="1" height="600" fill="#e8e2d6" fill-opacity="0.35"/></pattern>
+<linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0.18" stop-color="#111013"/><stop offset="0.45" stop-color="#111013" stop-opacity="0"/><stop offset="0.7" stop-color="#111013" stop-opacity="0"/><stop offset="0.88" stop-color="#111013"/></linearGradient>
+<radialGradient id="haze" gradientUnits="userSpaceOnUse" cx="400" cy="354" r="420"><stop offset="0" stop-color="#ff5a3c" stop-opacity="0.22"/><stop offset="1" stop-color="#ff5a3c" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="800" height="600" fill="#111013"/>
+<rect width="800" height="600" fill="url(#bars)"/>
+<rect width="800" height="600" fill="url(#fade)"/>
+<rect width="800" height="600" fill="url(#haze)"/>
+<rect y="348" width="800" height="12" fill="#ff5a3c"/>
+</svg>

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#3a2431" stroke-width="1"/>
+    </pattern>
+    <g id="gable" stroke-linejoin="miter">
+      <path d="M-40 0V-60H40V0M-48-60L0-110L48-60Z"/>
+      <path d="M-24-12V-36H-6V-12M8-24H28V-44H8Z" fill="none" stroke-width="1.2"/>
+    </g>
+    <g id="hip" stroke-linejoin="miter">
+      <path d="M-46 0V-56H46V0M-54-56L-30-90H30L54-56Z"/>
+      <path d="M-14 0V-30H14V0M-36-20H-22V-40H-36ZM22-20H36V-40H22Z" fill="none" stroke-width="1.2"/>
+    </g>
+    <g id="flat" stroke-linejoin="miter">
+      <path d="M-44 0V-50H44V0M-20-50V-86H50V-50"/>
+      <path d="M-34-10H20V-40H-34ZM-7-10V-40M-10-60H40V-76H-10Z" fill="none" stroke-width="1.2"/>
+    </g>
+    <g id="saltbox" stroke-linejoin="miter">
+      <path d="M-26-88V-114H-14V-96" stroke-width="2"/>
+      <path d="M-42 0V-58L-10-102L42-30V0Z"/>
+      <path d="M-50-58L-10-108L50-24" fill="none"/>
+      <path d="M-30-14H-12V-38H-30ZM4 0V-30H22V0" fill="none" stroke-width="1.2"/>
+    </g>
+  </defs>
+  <rect width="1200" height="800" fill="#2a1822"/>
+  <rect width="1200" height="800" fill="url(#grid)"/>
+  <rect x="40" y="40" width="1120" height="720" fill="none" stroke="#d9c196" stroke-width="1.5" opacity="0.35"/>
+
+  <g fill="#3a2431" stroke="#d9c196" stroke-width="3">
+    <use href="#gable" x="160" y="330"/>
+    <use href="#hip" x="280" y="330"/>
+    <use href="#saltbox" x="400" y="330"/>
+    <use href="#flat" x="520" y="330"/>
+    <use href="#gable" x="640" y="330"/>
+    <use href="#hip" x="760" y="330"/>
+    <use href="#gable" x="880" y="330"/>
+    <use href="#flat" x="160" y="590"/>
+    <use href="#saltbox" x="280" y="590"/>
+    <use href="#gable" x="400" y="590"/>
+    <use href="#hip" x="520" y="590"/>
+    <use href="#saltbox" x="640" y="590"/>
+    <use href="#flat" x="760" y="590"/>
+    <use href="#hip" x="880" y="590"/>
+  </g>
+  <g fill="none" stroke="#d9c196" stroke-width="2.5" stroke-dasharray="7 7" opacity="0.55">
+    <use href="#gable" x="1060" y="590"/>
+  </g>
+
+  <g fill="none" stroke="#d9c196">
+    <path d="M90 330H950M90 590H950M1000 590H1120" stroke-width="2.5"/>
+    <path d="M90 352H950M90 612H950M1000 612H1120" stroke-width="1" opacity="0.6"/>
+    <path d="M100 342h8M220 342h8M340 342h8M460 342h8M580 342h8M700 342h8M820 342h8M940 342h8M100 602h8M220 602h8M340 602h8M460 602h8M580 602h8M700 602h8M820 602h8M940 602h8" stroke-width="2"/>
+    <path d="M975 150V680" stroke-width="1.5"/>
+    <path d="M90 120H950M90 680H950" stroke-width="1" opacity="0.5"/>
+  </g>
+</svg>

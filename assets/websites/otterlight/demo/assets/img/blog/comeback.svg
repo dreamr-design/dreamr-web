@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750">
+  <rect width="1200" height="750" fill="#e4efec"/>
+  <path d="M330 150c150-70 360-40 450 90s60 320-90 390-380 40-460-90-50-320 100-390z" fill="#f4ae88"/>
+  <path d="M760 90c110-30 230 20 260 120s-40 200-150 220-210-40-230-140 10-170 120-200z" fill="#cde2dd"/>
+  <g transform="translate(250 420)">
+    <rect x="0" y="0" width="420" height="140" rx="40" fill="#f4e19b"/>
+    <rect x="0" y="40" width="420" height="22" fill="#dcd6f3"/>
+    <rect x="0" y="84" width="420" height="22" fill="#dcd6f3"/>
+    <rect x="30" y="-40" width="360" height="60" rx="30" fill="#fbe4d5"/>
+  </g>
+  <g fill="none" stroke="#0e4f4b" stroke-width="22" stroke-linecap="round">
+    <path d="M430 330c0-110 70-180 170-180s170 70 170 180"/>
+  </g>
+  <rect x="390" y="300" width="80" height="130" rx="36" fill="#0e4f4b"/>
+  <rect x="730" y="300" width="80" height="130" rx="36" fill="#0e4f4b"/>
+  <rect x="404" y="320" width="22" height="90" rx="11" fill="#f4ae88"/>
+  <rect x="774" y="320" width="22" height="90" rx="11" fill="#f4ae88"/>
+  <g transform="translate(800 400)">
+    <path d="M0 40h180l-18 160c-2 18-16 30-34 30H52c-18 0-32-12-34-30z" fill="#ffffff"/>
+    <path d="M180 80c40 0 60 20 60 46s-24 46-62 46" fill="none" stroke="#ffffff" stroke-width="20"/>
+    <rect x="0" y="34" width="180" height="20" rx="10" fill="#0a3936"/>
+    <path d="M60 10c-14-20 14-30 0-60M110 10c-14-20 14-30 0-60" fill="none" stroke="#0e4f4b" stroke-width="10" stroke-linecap="round" opacity="0.5"/>
+  </g>
+</svg>

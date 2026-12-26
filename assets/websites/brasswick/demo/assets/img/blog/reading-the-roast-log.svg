@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720">
+  <rect width="1200" height="720" fill="#22170f"/>
+  <g stroke="#4a372a" stroke-width="2"><path d="M100 160h1000M100 290h1000M100 420h1000M100 550h1000"/><path d="M100 120v480" /></g>
+  <rect x="860" y="110" width="200" height="480" fill="#eaa94d" opacity="0.12"/>
+  <text x="872" y="145" fill="#eaa94d" font-family="monospace" font-size="20" letter-spacing="2">DEVELOPMENT</text>
+  <path d="M100 160C150 420 190 520 240 530S420 400 560 330 820 210 1060 150" fill="none" stroke="#eaa94d" stroke-width="9" stroke-linecap="round"/>
+  <path d="M250 260C420 360 700 470 1060 545" fill="none" stroke="#ff9bb0" stroke-width="6" stroke-dasharray="16 12" stroke-linecap="round"/>
+  <g fill="#f6efe4" stroke="#22170f" stroke-width="4" font-family="sans-serif" font-weight="800" font-size="26" text-anchor="middle">
+    <circle cx="240" cy="530" r="24"/><circle cx="470" cy="378" r="24"/><circle cx="860" cy="212" r="24"/><circle cx="1060" cy="150" r="24"/>
+  </g>
+  <g fill="#22170f" font-family="sans-serif" font-weight="800" font-size="26" text-anchor="middle">
+    <text x="240" y="539">1</text><text x="470" y="387">2</text><text x="860" y="221">3</text><text x="1060" y="159">4</text>
+  </g>
+  <text x="100" y="80" fill="#b8a898" font-family="monospace" font-size="22" letter-spacing="3">BATCH 0412 / KIAMBU AA / 10:24</text>
+  <text x="100" y="650" fill="#b8a898" font-family="monospace" font-size="20" letter-spacing="2">0:00</text>
+  <text x="1060" y="650" fill="#b8a898" font-family="monospace" font-size="20" letter-spacing="2" text-anchor="end">10:24</text>
+</svg>

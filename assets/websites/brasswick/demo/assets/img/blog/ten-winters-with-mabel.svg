@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720">
+  <rect width="1200" height="720" fill="#dcc59e"/>
+  <g stroke="#22170f" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M120 650h960"/>
+    <rect x="560" y="40" width="70" height="200" rx="6" fill="#fffcf6"/>
+    <path d="M430 110h300l-70 120H500z" fill="#eaa94d"/>
+    <rect x="300" y="430" width="400" height="210" rx="12" fill="#33241a"/>
+    <rect x="400" y="558" width="200" height="56" rx="6" fill="#eaa94d"/>
+    <circle cx="500" cy="340" r="190" fill="#b0233f"/>
+    <circle cx="500" cy="340" r="150" fill="none" stroke="#f6efe4" stroke-width="4" stroke-dasharray="10 16"/>
+    <circle cx="500" cy="340" r="86" fill="#fffcf6"/>
+    <circle cx="500" cy="340" r="42" fill="#33241a"/>
+    <rect x="130" y="300" width="140" height="230" rx="10" fill="#fffcf6"/>
+    <circle cx="200" cy="370" r="28" fill="#eaa94d"/><circle cx="200" cy="460" r="28" fill="#eaa94d"/>
+    <path d="M270 410h40"/>
+    <path d="M660 450l40-20 180 130-50 30z" fill="#eaa94d"/>
+    <path d="M800 560v40c0 26 90 46 180 46s180-20 180-46v-40" fill="#fffcf6"/>
+    <ellipse cx="980" cy="560" rx="180" ry="44" fill="#33241a"/>
+  </g>
+  <text x="500" y="596" fill="#22170f" font-family="monospace" font-size="28" text-anchor="middle" letter-spacing="6">MABEL</text>
+  <g fill="#a86a38"><ellipse cx="920" cy="556" rx="12" ry="7"/><ellipse cx="960" cy="566" rx="12" ry="7"/><ellipse cx="1010" cy="552" rx="12" ry="7"/><ellipse cx="1050" cy="566" rx="12" ry="7"/><ellipse cx="880" cy="568" rx="12" ry="7"/></g>
+  <text x="1080" y="120" fill="#22170f" font-family="sans-serif" font-weight="800" font-size="64" text-anchor="end">1962</text>
+</svg>

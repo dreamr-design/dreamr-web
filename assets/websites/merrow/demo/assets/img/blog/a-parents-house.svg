@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#3a2431" stroke-width="1"/>
+    </pattern>
+    <pattern id="clapboard" width="20" height="14" patternUnits="userSpaceOnUse">
+      <path d="M0 13.5H20" fill="none" stroke="#d9c196" stroke-width="1" opacity="0.3"/>
+    </pattern>
+    <g id="sash" fill="none" stroke="#d9c196">
+      <rect x="-40" y="0" width="22" height="90" fill="#3a2431" stroke-width="1.2"/>
+      <rect x="18" y="0" width="22" height="90" fill="#3a2431" stroke-width="1.2"/>
+      <rect x="-18" y="0" width="36" height="90" fill="#2a1822" stroke-width="2.5"/>
+      <path d="M-18 45h36M0 0v90M-18 22h36M-18 68h36" stroke-width="1"/>
+    </g>
+  </defs>
+  <rect width="1200" height="800" fill="#2a1822"/>
+  <rect width="1200" height="800" fill="url(#grid)"/>
+  <rect x="40" y="40" width="1120" height="720" fill="none" stroke="#d9c196" stroke-width="1.5" opacity="0.35"/>
+
+  <g fill="none" stroke="#d9c196" stroke-linejoin="miter">
+    <rect x="400" y="168" width="40" height="70" fill="#3a2431" stroke-width="3"/>
+    <rect x="760" y="168" width="40" height="70" fill="#3a2431" stroke-width="3"/>
+    <path d="M394 168h52M754 168h52" stroke-width="4"/>
+    <path d="M310 320L380 220H820L890 320Z" fill="#3a2431" stroke-width="5"/>
+    <path d="M345 270h510" stroke-width="1" opacity="0.5"/>
+    <rect x="330" y="320" width="540" height="300" fill="url(#clapboard)" stroke-width="5"/>
+    <path d="M322 320h556" stroke-width="7"/>
+    <path d="M330 320v300M870 320v300" stroke-width="9" opacity="0.35"/>
+
+    <use href="#sash" x="390" y="350"/>
+    <use href="#sash" x="495" y="350"/>
+    <use href="#sash" x="600" y="350"/>
+    <use href="#sash" x="705" y="350"/>
+    <use href="#sash" x="810" y="350"/>
+    <use href="#sash" x="390" y="488"/>
+    <use href="#sash" x="495" y="488"/>
+    <use href="#sash" x="705" y="488"/>
+    <use href="#sash" x="810" y="488"/>
+
+    <path d="M555 478a45 45 0 0 1 90 0" fill="#d9c196" fill-opacity="0.22" stroke-width="2.5"/>
+    <path d="M600 433v45M568 446l32 32M632 446l-32 32" stroke-width="1" opacity="0.8"/>
+    <path d="M540 478h120" stroke-width="3"/>
+    <rect x="565" y="478" width="70" height="142" fill="#3a2431" stroke-width="3"/>
+    <path d="M600 478v142M573 492h20v50h-20zM607 492h20v50h-20zM573 556h20v50h-20zM607 556h20v50h-20z" stroke-width="1"/>
+    <path d="M548 478v142M652 478v142" stroke-width="2.5"/>
+    <rect x="330" y="620" width="540" height="28" fill="#3a2431" stroke-width="3"/>
+    <path d="M330 634h540" stroke-width="1" opacity="0.4"/>
+    <rect x="540" y="620" width="120" height="9" fill="#2a1822" stroke-width="2"/>
+    <rect x="530" y="629" width="140" height="9" fill="#2a1822" stroke-width="2"/>
+    <rect x="520" y="638" width="160" height="10" fill="#2a1822" stroke-width="2"/>
+  </g>
+
+  <g fill="#3a2431" stroke="#d9c196" stroke-width="2">
+    <path d="M350 648a34 34 0 0 1 64-10a30 30 0 0 1 56 10z"/>
+    <path d="M730 648a30 30 0 0 1 56-10a34 34 0 0 1 64 10z"/>
+  </g>
+
+  <g fill="#3a2431" stroke="#d9c196" stroke-linejoin="miter">
+    <rect x="130" y="560" width="96" height="88" stroke-width="2.5"/>
+    <rect x="216" y="590" width="74" height="58" stroke-width="2.5"/>
+    <rect x="150" y="500" width="70" height="60" stroke-width="2.5"/>
+    <path d="M178 560v88M253 590v58M185 500v60M130 590h96" fill="none" stroke-width="1" opacity="0.7"/>
+  </g>
+
+  <g fill="none" stroke="#d9c196">
+    <path d="M1000 648c2-70-4-120-12-170M1030 648c-2-60 6-110 18-160" stroke-width="2.5"/>
+    <path d="M940 420a60 60 0 0 1 40-90a70 70 0 0 1 100 0a60 60 0 0 1 30 100a55 55 0 0 1-80 40a60 60 0 0 1-90-50z" fill="#3a2431" stroke-width="2.5"/>
+    <path d="M70 648h1060" stroke-width="3"/>
+    <path d="M90 670h1020" stroke-width="1" stroke-dasharray="10 12" opacity="0.6"/>
+  </g>
+</svg>

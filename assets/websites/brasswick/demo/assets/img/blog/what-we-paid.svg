@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720">
+  <rect width="1200" height="720" fill="#dcc59e"/>
+  <g fill="none" stroke="#b8986a" stroke-width="2" stroke-dasharray="6 10"><path d="M0 120h1200M0 600h1200"/></g>
+  <path d="M250 180c-30 40-40 380 0 430h330c40-50 30-390 0-430c-60 22-270 22-330 0z" fill="#a86a38" stroke="#22170f" stroke-width="5" stroke-linejoin="round"/>
+  <g stroke="#22170f" stroke-width="3" opacity="0.35"><path d="M262 260h306M256 340h318M254 420h322M256 500h318"/></g>
+  <path d="M250 180c60 22 270 22 330 0" fill="none" stroke="#22170f" stroke-width="5"/>
+  <path d="M300 172c20-40 210-40 230 0" fill="none" stroke="#22170f" stroke-width="5" stroke-dasharray="14 10"/>
+  <rect x="300" y="300" width="230" height="150" rx="6" fill="#f7f2e8" stroke="#22170f" stroke-width="4"/>
+  <text x="415" y="350" fill="#22170f" font-family="monospace" font-size="22" text-anchor="middle" letter-spacing="3">KIAMBU AA</text>
+  <text x="415" y="385" fill="#5a4636" font-family="monospace" font-size="18" text-anchor="middle" letter-spacing="2">LOT 22 / 60 KG</text>
+  <text x="415" y="425" fill="#b0233f" font-family="sans-serif" font-weight="800" font-size="30" text-anchor="middle">KENYA</text>
+  <g transform="rotate(-8 860 330)">
+    <path d="M700 230h300l50 100-50 100H700z" fill="#fffcf6" stroke="#22170f" stroke-width="5" stroke-linejoin="round"/>
+    <circle cx="1000" cy="330" r="14" fill="#dcc59e" stroke="#22170f" stroke-width="4"/>
+    <text x="730" y="290" fill="#5a4636" font-family="monospace" font-size="20" letter-spacing="3">AVERAGE PAID</text>
+    <text x="728" y="372" fill="#b0233f" font-family="sans-serif" font-weight="800" font-size="76">$5.10</text>
+    <text x="730" y="410" fill="#22170f" font-family="monospace" font-size="20" letter-spacing="3">PER POUND, GREEN</text>
+  </g>
+  <path d="M1014 314c50-40 90-60 140-150" fill="none" stroke="#22170f" stroke-width="3"/>
+  <g stroke="#22170f" stroke-width="4">
+    <path d="M760 560c80-30 180-40 300-20" fill="none" stroke-linecap="round"/>
+    <ellipse cx="820" cy="500" rx="36" ry="18" fill="#2f6b3c" transform="rotate(-30 820 500)"/>
+    <ellipse cx="980" cy="500" rx="40" ry="18" fill="#2f6b3c" transform="rotate(20 980 500)"/>
+    <circle cx="870" cy="575" r="24" fill="#b0233f"/><circle cx="910" cy="590" r="24" fill="#8c1a31"/><circle cx="950" cy="570" r="24" fill="#b0233f"/><circle cx="1010" cy="582" r="22" fill="#eaa94d"/>
+  </g>
+</svg>

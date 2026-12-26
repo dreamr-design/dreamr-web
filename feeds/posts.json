@@ -1,0 +1,12 @@
+{
+  "version": "https://jsonfeed.org/version/1",
+  "title": "Dreamr Blog",
+  "home_page_url": "https://dreamrdesign.com/blog",
+  "feed_url": "https://dreamrdesign.com/feeds/posts.json",
+  "description": "Dreamlike website themes, free and premium, released for many frameworks and CMSs, with forms and chat already wired in.",
+  "generator": "OMEGA (@omega.js/web)",
+  "language": "en",
+  "favicon": "https://dreamrdesign.com/assets/images/favicon/favicon-32x32.png",
+  "items": [
+  ]
+}

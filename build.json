@@ -1,0 +1,34 @@
+{
+  "brand": "dreamr",
+  "name": "Dreamr",
+  "environment": "production",
+  "version": "0.2.2",
+  "timestamp": "2026-12-25T07:47:49.279Z",
+  "buildTime": "2026-12-25T07:47:49.279Z",
+  "cacheBreaker": 1798184869279,
+  "theme": "classy",
+  "packages": {
+    "@omega.js/web": "0.57.0",
+    "@omega.js/client": "0.57.0",
+    "firebase": "12.14.0",
+    "node": "24.24.0"
+  },
+  "repo": {
+    "user": "dreamr-design",
+    "name": "dreamr-omega"
+  },
+  "commit": "38b5302",
+  "assets": {
+    "js": "/assets/js/main-SOE4K2SV.js",
+    "css": "/assets/css/main-8d48a700.css"
+  },
+  "firebase": {
+    "projectId": "dreamr-design",
+    "apiKey": "AIzaSyDBGDTBWXGB1jb4hodHY-O0Ej8bzXXtqZ4",
+    "authDomain": "dreamrdesign.com",
+    "databaseURL": "https://dreamr-design-default-rtdb.firebaseio.com",
+    "storageBucket": "dreamr-design.firebasestorage.app",
+    "messagingSenderId": "455007399998",
+    "appId": "1:455007399998:web:62c6b371a6f7c1411c216f"
+  }
+}

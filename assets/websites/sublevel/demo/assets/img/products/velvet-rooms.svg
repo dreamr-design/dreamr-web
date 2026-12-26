@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="1200" height="1200">
+  <defs>
+    <clipPath id="sleeve"><rect width="400" height="400" rx="14"/></clipPath>
+    <radialGradient id="haze" gradientUnits="userSpaceOnUse" cx="144" cy="136" r="215"><stop offset="0" stop-color="#4636e0" stop-opacity=".95"/><stop offset=".5" stop-color="#4636e0" stop-opacity=".3"/><stop offset="1" stop-color="#4636e0" stop-opacity="0"/></radialGradient>
+    <radialGradient id="ember" gradientUnits="userSpaceOnUse" cx="248" cy="240" r="172"><stop offset=".2" stop-color="#ff5a3c"/><stop offset=".44" stop-color="#ff5a3c" stop-opacity=".55"/><stop offset="1" stop-color="#ff5a3c" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="400" height="400" fill="#08080a"/>
+  <g fill="none" stroke="#34343c"><circle cx="236" cy="200" r="142" fill="#16161a" stroke-width="2"/><circle cx="236" cy="200" r="134"/><circle cx="236" cy="200" r="126"/><circle cx="236" cy="200" r="118"/><circle cx="236" cy="200" r="110"/><circle cx="236" cy="200" r="102"/><circle cx="236" cy="200" r="94"/></g>
+  <svg x="20" y="48" width="304" height="304" viewBox="0 0 400 400">
+    <g clip-path="url(#sleeve)">
+      <rect width="400" height="400" fill="#0d0c10"/>
+      <rect width="400" height="400" fill="url(#haze)"/>
+      <rect width="400" height="400" fill="url(#ember)"/>
+      <path transform="translate(26 28) scale(1.7)" d="M8 2.6C6.8.2 1.4.2 1.4 3.7c0 3.500 7 2.800 7 6.500 0 3.800-6.400 3.800-7.600.8M14.500.5v13h7M28 7.500h6M43.500.5c-3 0-3.500 3.500-3.500 6.500s.5 6.500 3.500 6.500S47 10 47 7s-.5-6.500-3.500-6.500zM58.500 13.500V.5l-6 9H61M66 3.700c.2-4.200 7-4.200 7 .2 0 3.100-6.500 6-7 9.600h7.500" fill="none" stroke="#e8e2d6" stroke-width="1.4"/>
+    </g>
+    <rect x=".75" y=".75" width="398.500" height="398.500" rx="14" fill="none" stroke="#34343c" stroke-width="1.500"/>
+  </svg>
+</svg>

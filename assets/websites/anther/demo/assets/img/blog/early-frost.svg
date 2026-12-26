@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="400" height="500">
+<defs>
+<g id="arm"><path d="M0 0 L0 -14 M-4 -11 L0 -7 L4 -11"/></g>
+<g id="x" fill="none" stroke="#dadcf6" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><use href="#arm"/><use href="#arm" transform="rotate(60)"/><use href="#arm" transform="rotate(120)"/><use href="#arm" transform="rotate(180)"/><use href="#arm" transform="rotate(240)"/><use href="#arm" transform="rotate(300)"/></g>
+</defs>
+<rect width="400" height="500" fill="#121212"/>
+<rect x="16" y="16" width="368" height="468" fill="none" stroke="#34332f"/>
+<circle cx="318" cy="80" r="22" fill="#dceb5a"/>
+<circle cx="328" cy="73" r="19" fill="#121212"/>
+<g fill="none" stroke="#dceb5a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M200 276 C 196 330 206 400 200 452"/>
+<path d="M199 336 C 166 306 122 310 98 340 C 128 356 170 354 199 336 Z"/><path d="M199 336 C 166 338 128 340 98 340"/>
+<path d="M201 382 C 234 352 278 356 302 386 C 272 402 230 400 201 382 Z"/><path d="M201 382 C 234 384 272 386 302 386"/>
+</g>
+<g fill="#2433c9" stroke="#dceb5a" stroke-width="2.4">
+<circle cx="200" cy="174" r="48"/><circle cx="244" cy="206" r="48"/><circle cx="227" cy="257" r="48"/><circle cx="173" cy="257" r="48"/><circle cx="156" cy="206" r="48"/>
+<circle cx="200" cy="220" r="58"/>
+</g>
+<path d="M200 220 A6 6 0 0 1 212 220 A12 12 0 0 1 188 220 A18 18 0 0 1 224 220 A24 24 0 0 1 176 220 A30 30 0 0 1 236 220 A36 36 0 0 1 164 220" fill="none" stroke="#dceb5a" stroke-width="2.4" stroke-linecap="round"/>
+<circle cx="200" cy="220" r="66" fill="none" stroke="#f2f1ed" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="0.1 9"/>
+<use href="#x" transform="translate(84 92) scale(1.5)"/>
+<use href="#x" transform="translate(136 56)"/>
+<use href="#x" transform="translate(262 112) scale(0.8)"/>
+<use href="#x" transform="translate(330 168) scale(1.2)"/>
+<use href="#x" transform="translate(66 220) scale(0.9)"/>
+<use href="#x" transform="translate(344 262) scale(1.6)"/>
+<use href="#x" transform="translate(70 400) scale(1.2)"/>
+<use href="#x" transform="translate(316 436) scale(0.9)"/>
+<use href="#x" transform="translate(128 128) scale(0.7)"/>
+<g stroke="#dadcf6" stroke-width="2" stroke-linecap="round">
+<path d="M40 468 L46 446"/><path d="M56 468 L54 440"/><path d="M72 468 L80 448"/><path d="M104 468 L98 444"/><path d="M128 468 L134 450"/><path d="M262 468 L258 448"/><path d="M286 468 L292 442"/><path d="M308 468 L304 452"/><path d="M336 468 L344 446"/><path d="M356 468 L352 444"/>
+</g>
+</svg>

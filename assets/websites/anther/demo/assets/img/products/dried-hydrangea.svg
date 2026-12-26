@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="500" height="500">
+<defs>
+<g id="petals" stroke="#121212" stroke-width="1.2"><ellipse cy="-8" rx="7" ry="9"/><ellipse cy="-8" rx="7" ry="9" transform="rotate(90)"/><ellipse cy="-8" rx="7" ry="9" transform="rotate(180)"/><ellipse cy="-8" rx="7" ry="9" transform="rotate(270)"/><circle r="2.4" fill="#121212" stroke="none"/></g>
+<g id="head">
+<use href="#petals" x="-56" y="-10" transform="rotate(8)"/><use href="#petals" x="-40" y="-38"/><use href="#petals" x="-14" y="-54" transform="rotate(6)"/><use href="#petals" x="16" y="-54"/><use href="#petals" x="42" y="-36" transform="rotate(-6)"/><use href="#petals" x="56" y="-8"/><use href="#petals" x="50" y="20" transform="rotate(7)"/><use href="#petals" x="26" y="38"/><use href="#petals" x="-2" y="44" transform="rotate(-8)"/><use href="#petals" x="-30" y="38"/><use href="#petals" x="-52" y="18"/>
+</g>
+<g id="core">
+<use href="#petals" x="-28" y="-14" transform="rotate(30)"/><use href="#petals" x="-4" y="-30"/><use href="#petals" x="24" y="-18" transform="rotate(12)"/><use href="#petals" x="30" y="8"/><use href="#petals" x="8" y="20" transform="rotate(24)"/><use href="#petals" x="-22" y="14"/><use href="#petals" x="2" y="-6" transform="rotate(40)"/>
+</g>
+</defs>
+<rect width="500" height="500" fill="#121212"/>
+<rect x="18" y="18" width="464" height="464" fill="none" stroke="#34332f"/>
+<g fill="none" stroke="#dceb5a" stroke-width="3" stroke-linecap="round"><path d="M130 180C160 250 216 320 250 372M250 130V372M370 180C340 250 284 320 250 372"/></g>
+<g fill="none" stroke="#dceb5a" stroke-width="2.4" stroke-linejoin="round"><path d="M182 268C150 250 114 258 96 282C124 298 160 294 182 268ZM182 268C152 270 124 276 96 282M318 268C350 250 386 258 404 282C376 298 340 294 318 268ZM318 268C348 270 376 276 404 282"/></g>
+<g transform="translate(132 168)"><circle r="54" fill="#34332f"/><g fill="#a9a7a0"><use href="#head"/></g><g fill="#dadcf6"><use href="#core"/></g></g>
+<g transform="translate(368 168)"><circle r="54" fill="#34332f"/><g fill="#c3d43a"><use href="#head"/></g><g fill="#a9a7a0"><use href="#core"/></g></g>
+<g transform="translate(250 126) scale(1.16)"><circle r="54" fill="#18228f"/><g fill="#2433c9"><use href="#head"/></g><g fill="#dadcf6"><use href="#core"/></g></g>
+<path d="M142 290L250 340L358 290L290 460H210Z" fill="#e6e4dd"/>
+<path d="M142 290L250 340L222 460H210Z" fill="#cfccc4"/>
+<path d="M142 290L250 340L358 290L290 460H210ZM250 340L222 460" fill="none" stroke="#121212" stroke-width="2.4" stroke-linejoin="round"/>
+<path d="M195 406C220 416 280 416 305 406L300 422C280 430 220 430 200 422Z" fill="#2433c9"/>
+<path d="M252 416C270 396 296 396 292 410C288 422 266 420 252 416C234 396 208 396 212 410C216 422 238 420 252 416L238 446M252 416L268 446" fill="none" stroke="#2433c9" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

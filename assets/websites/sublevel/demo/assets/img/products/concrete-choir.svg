@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="1200" height="1200">
+  <defs>
+    <clipPath id="sleeve"><rect width="400" height="400" rx="14"/></clipPath>
+    <pattern id="bars" width="20" height="400" patternUnits="userSpaceOnUse"><path d="M0 0h4v400H0z" fill="#e8e2d6" fill-opacity=".9"/><path d="M12 0h1.500v400H12z" fill="#e8e2d6" fill-opacity=".4"/></pattern>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset=".18" stop-color="#111013"/><stop offset=".45" stop-color="#111013" stop-opacity="0"/><stop offset=".7" stop-color="#111013" stop-opacity="0"/><stop offset=".88" stop-color="#111013"/></linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="#08080a"/>
+  <g fill="none" stroke="#34343c"><circle cx="236" cy="200" r="142" fill="#16161a" stroke-width="2"/><circle cx="236" cy="200" r="134"/><circle cx="236" cy="200" r="126"/><circle cx="236" cy="200" r="118"/><circle cx="236" cy="200" r="110"/><circle cx="236" cy="200" r="102"/><circle cx="236" cy="200" r="94"/></g>
+  <svg x="20" y="48" width="304" height="304" viewBox="0 0 400 400">
+    <g clip-path="url(#sleeve)">
+      <rect width="400" height="400" fill="#111013"/>
+      <rect width="400" height="400" fill="url(#bars)"/>
+      <rect width="400" height="400" fill="url(#fade)"/>
+      <path d="M0 232h400v9H0z" fill="#ff5a3c"/>
+      <path transform="translate(26 28) scale(1.7)" d="M8 2.6C6.8.2 1.4.2 1.4 3.7c0 3.500 7 2.800 7 6.500 0 3.800-6.400 3.800-7.600.8M14.500.5v13h7M28 7.500h6M43.500.5c-3 0-3.500 3.500-3.500 6.500s.5 6.500 3.500 6.500S47 10 47 7s-.5-6.500-3.500-6.500zM58.500 13.500V.5l-6 9H61M66.500 3L70 .5v13M66.500 13.500h7" fill="none" stroke="#e8e2d6" stroke-width="1.4"/>
+    </g>
+    <rect x=".75" y=".75" width="398.500" height="398.500" rx="14" fill="none" stroke="#34343c" stroke-width="1.500"/>
+  </svg>
+</svg>

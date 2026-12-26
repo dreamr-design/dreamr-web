@@ -1,0 +1,6 @@
+Contact: mailto:support@dreamrdesign.com
+Contact: https://dreamrdesign.com/contact
+Preferred-Languages: en
+Canonical: https://dreamrdesign.com/.well-known/security.txt
+Policy: https://dreamrdesign.com/privacy
+Expires: 2027-12-31T23:59:59.000Z

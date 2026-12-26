@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-0.4 14.7 100.7 87.2" role="img" aria-labelledby="om-title">
+  <title id="om-title">OddMass</title>
+  <defs>
+    <linearGradient id="om-stone" gradientUnits="userSpaceOnUse" x1="10" y1="6" x2="86" y2="98"><stop offset="0" stop-color="#efece4"/><stop offset=".5" stop-color="#cfccc4"/><stop offset="1" stop-color="#8f8d98"/></linearGradient>
+    <linearGradient id="om-rb" gradientUnits="userSpaceOnUse" x1="50" y1="6" x2="50" y2="94"><stop offset="0" stop-color="#d9c3ff"/><stop offset="0.3" stop-color="#b7d4ff"/><stop offset="0.55" stop-color="#b4f0e4"/><stop offset="0.8" stop-color="#fff0c2"/><stop offset="1" stop-color="#ffc8c6"/></linearGradient>
+    <radialGradient id="om-sh" gradientUnits="userSpaceOnUse" cx="38" cy="32" r="68"><stop offset="0" stop-color="#07070a" stop-opacity="0"/><stop offset="0.55" stop-color="#07070a" stop-opacity="0"/><stop offset="1" stop-color="#07070a" stop-opacity="0.4"/></radialGradient>
+    <filter id="om-grain" filterUnits="userSpaceOnUse" x="-1" y="14" width="102" height="88"><feTurbulence type="fractalNoise" baseFrequency="2.1" numOctaves="2" seed="7"/><feColorMatrix values="0 0 0 0 .03  0 0 0 0 .03  0 0 0 0 .05  -2.6 0 0 0 1.42"/><feComposite in2="SourceGraphic" operator="in"/><feComposite in2="SourceGraphic" operator="over"/></filter>
+    <mask id="om-gap" maskUnits="userSpaceOnUse" x="-1" y="14" width="102" height="88"><rect x="-1" y="14" width="102" height="88" fill="#fff"/><path transform="matrix(0.74 0 0 0.74 13 23.852)" d="M50 8C58.6 7.6 69.8 10.2 76.6 15.2C83.5 20.2 88.2 29.7 91 38C93.8 46.3 96 56.9 93.5 64.8C91 72.8 83.1 81.1 75.9 85.8C68.6 90.4 58.7 92.6 50 92.7C41.3 92.8 30.5 91.2 23.6 86.5C16.7 81.7 11.4 72.3 8.6 64.2C5.8 56 4.1 45.1 6.9 37.3C9.7 29.6 18 22.5 25.2 17.6C32.4 12.7 41.4 8.4 50 8Z" stroke="#000" stroke-width="16.22" stroke-linejoin="round"/></mask>
+    <path id="om-o" fill-rule="evenodd" d="M50 8C58.6 7.6 69.8 10.2 76.6 15.2C83.5 20.2 88.2 29.7 91 38C93.8 46.3 96 56.9 93.5 64.8C91 72.8 83.1 81.1 75.9 85.8C68.6 90.4 58.7 92.6 50 92.7C41.3 92.8 30.5 91.2 23.6 86.5C16.7 81.7 11.4 72.3 8.6 64.2C5.8 56 4.1 45.1 6.9 37.3C9.7 29.6 18 22.5 25.2 17.6C32.4 12.7 41.4 8.4 50 8ZM34.7 22.3C37.9 20.7 43.5 20.9 47.2 22.9C50.9 25 54.9 30.3 56.9 34.8C58.8 39.3 59.8 45.5 58.9 49.8C58 54 54.9 58.8 51.6 60.3C48.3 61.7 42.7 60.7 38.9 58.5C35.1 56.4 30.7 51.6 28.8 47.3C26.9 43 26.6 36.7 27.6 32.5C28.5 28.3 31.4 23.9 34.7 22.3Z"/>
+  </defs>
+  <g filter="url(#om-grain)">
+    <path fill="url(#om-stone)" mask="url(#om-gap)" d="M5 93C1.4 85.2 3 67.6 3 55C3 42.4 3.2 37 5 30C6.8 23 7.8 22.2 12 20C16.2 17.8 20.8 17.8 26 19C31.2 20.2 33.2 22.6 38 26C42.8 29.4 45.2 36.2 50 36C54.8 35.8 57 28.6 62 25C67 21.4 69.6 18.8 75 18C80.4 17.2 84.8 18.2 89 21C93.2 23.8 94.4 24.6 96 32C97.6 39.4 97.2 45.8 97 58C96.8 70.2 98.6 85.8 95 93C91.4 100.2 82.4 100.6 79 94C75.6 87.4 83.8 64.2 78 60C72.2 55.8 61.2 73 50 73C38.8 73 27.8 55.8 22 60C16.2 64.2 24.4 87.4 21 94C17.6 100.6 8.6 100.8 5 93Z"/>
+    <g transform="matrix(0.74 0 0 0.74 13 23.852)"><use href="#om-o" fill="url(#om-rb)"/><use href="#om-o" fill="url(#om-sh)"/></g>
+  </g>
+</svg>

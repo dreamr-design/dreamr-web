@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../../../../../../node_modules/@omega.js/client/dist/modules/attribution.js"],
+  "sourcesContent": ["/**\n * The campaign URL parameters, for a browser surface: @omega.js/analytics's one\n * utm list, click-id list and GA4 campaign mapping, carried to the bundle through\n * this package's build (a page reaches @omega.js/analytics only through here).\n */\nexport { UTM_KEYS, CLICK_ID_KEYS, campaignParams } from '../vendor/analytics/attribution.js';\n"],
+  "mappings": "gFAKA,IAAAA,EAAwD",
+  "names": ["import_attribution"]
+}

@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../../../../../node_modules/@omega.js/web/core/js/first-paint.js"],
+  "sourcesContent": ["/**\n * First-paint script: the one seam that runs BEFORE the main bundle, a deferred\n * module of its own loaded from core/head.html.\n *\n * It starts the motion engine when the DOM is ready. Behind the main bundle,\n * every `[data-omega-reveal]` would stay invisible for the whole download: a\n * blank hero on a cold cache.\n *\n * KEEP THIS SMALL, and never import `@omega.js/client` itself here: it would drag\n * the whole runtime in and rebuild that problem. The motion subpath is\n * standalone by design.\n */\nimport { createMotion } from '@omega.js/client/modules/motion.js';\n\nconst motion = createMotion();\n\n// start() owns its own timing: it scans immediately when the DOM is parsed\n// (which, for a deferred module, is now) and defers to DOMContentLoaded if the\n// document is somehow still loading. It is idempotent, and a MutationObserver\n// picks up anything rendered later.\nmotion.start();\n\n// Handed to the web runtime, which adopts it as `omega.motion` for\n// programmatic access (omega.motion.scan(el)). One engine per page: the\n// runtime adopts this instance rather than starting a second.\nwindow.__omegaMotion = motion;\n"],
+  "mappings": "qHAcA,IAAMA,EAASC,EAAa,EAM5BD,EAAO,MAAM,EAKb,OAAO,cAAgBA",
+  "names": ["motion", "createMotion"]
+}

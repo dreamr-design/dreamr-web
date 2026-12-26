@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../../../../../../node_modules/@omega.js/web/core/js/libs/logger.js"],
+  "sourcesContent": ["/**\n * The web runtime's log tag, `[@omega.js/web:<module>]`: web's binding of the\n * one runtime logger factory (docs/shared/logging.md).\n *\n * Web's OWN file on purpose: @omega.js/client's `createLogger` stamps the\n * client's package segment. The factory comes through the client because core js\n * ships as source, and a published install has no @omega.js/config.\n */\nimport { runtimeLogger } from '@omega.js/client/modules/logger.js';\n\nexport const createLogger = runtimeLogger('@omega.js/web');\n\nexport default createLogger;\n"],
+  "mappings": "wCAUO,IAAMA,KAAe,iBAAc,eAAe",
+  "names": ["createLogger"]
+}

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="500" height="500">
+<defs>
+<g id="cosmos"><g fill="#f2f1ed"><ellipse cy="-19" rx="13" ry="19"/><ellipse cy="-19" rx="13" ry="19" transform="rotate(60)"/><ellipse cy="-19" rx="13" ry="19" transform="rotate(120)"/><ellipse cy="-19" rx="13" ry="19" transform="rotate(180)"/><ellipse cy="-19" rx="13" ry="19" transform="rotate(240)"/><ellipse cy="-19" rx="13" ry="19" transform="rotate(300)"/></g><circle r="12" fill="#121212"/><circle r="15" fill="none" stroke="#121212" stroke-width="2" stroke-dasharray="2 3"/></g>
+<g id="rose"><circle r="36" fill="#2433c9" stroke="#dceb5a" stroke-width="2.4"/><path d="M-23 4C-22 -20 12 -27 22 -6C28 12 6 25 -8 17C-20 9 -12 -10 3 -10C14 -9 14 6 3 7C-3 7 -5 1 0 -1" fill="none" stroke="#dceb5a" stroke-width="2.2" stroke-linecap="round"/></g>
+<path id="tulip" d="M-26 -34C-30 4 -20 28 0 30C20 28 30 4 26 -34C16 -20 8 -18 0 -38C-8 -18 -16 -20 -26 -34Z" fill="#dadcf6" stroke="#dceb5a" stroke-width="2.4" stroke-linejoin="round"/>
+</defs>
+<rect width="500" height="500" fill="#121212"/>
+<rect x="18" y="18" width="464" height="464" fill="none" stroke="#34332f"/>
+<g fill="none" stroke="#dceb5a" stroke-width="3" stroke-linecap="round">
+<path d="M98 196C160 240 222 296 250 326C282 362 316 404 340 452"/>
+<path d="M152 112C186 200 226 284 250 326C270 362 288 410 296 458"/>
+<path d="M250 92C246 180 250 270 250 326C250 372 252 420 248 462"/>
+<path d="M348 112C314 200 274 284 250 326C230 362 212 410 204 458"/>
+<path d="M402 196C340 240 278 296 250 326C218 362 184 404 160 452"/>
+<path d="M200 180C216 230 238 290 250 326M300 180C284 230 262 290 250 326"/>
+<path d="M122 262C112 240 92 234 72 240C82 262 102 270 122 262ZM122 262C106 252 90 246 72 240M378 262C388 240 408 234 428 240C418 262 398 270 378 262ZM378 262C394 252 410 246 428 240" stroke-width="2.4"/>
+<path d="M122 262C160 280 220 310 250 326M378 262C340 280 280 310 250 326" stroke-width="2.4"/>
+</g>
+<use href="#cosmos" x="98" y="190"/><use href="#cosmos" x="402" y="190"/>
+<use href="#tulip" x="250" y="80"/>
+<use href="#rose" x="152" y="110"/><use href="#rose" x="348" y="110"/>
+<use href="#rose" x="250" y="196"/>
+<use href="#cosmos" x="196" y="164"/><use href="#cosmos" x="304" y="164"/>
+<path d="M226 316C240 324 262 324 274 316L276 340C262 348 238 348 224 340Z" fill="#f2f1ed" stroke="#121212" stroke-width="2"/>
+<path d="M225 324C240 332 262 332 275 324M224 332C240 340 262 340 276 332" fill="none" stroke="#121212" stroke-width="2"/>
+<path d="M274 330C300 318 318 330 312 344C304 356 286 344 274 332C292 348 306 366 326 372M274 332C284 350 286 370 300 388" fill="none" stroke="#f2f1ed" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

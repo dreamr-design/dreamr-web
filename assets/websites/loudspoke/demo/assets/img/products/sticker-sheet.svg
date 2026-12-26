@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="1000" height="1000">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3a22d6"/><stop offset=".7" stop-color="#8b3fd0"/><stop offset="1" stop-color="#ffb38a"/></linearGradient>
+  </defs>
+  <rect width="500" height="500" fill="url(#bg)"/>
+  <g transform="rotate(-5 250 250)">
+    <rect x="84" y="46" width="352" height="420" rx="24" fill="#0e0a1f" fill-opacity=".35"/>
+    <path d="M98 34h304a24 24 0 0 1 24 24v318l-70 70H98a24 24 0 0 1-24-24V58a24 24 0 0 1 24-24z" fill="#221a42"/>
+    <path d="M426 376h-46a24 24 0 0 0-24 24v46z" fill="#ada5cf"/>
+    <g stroke="#f4f1ff" stroke-width="12" stroke-linejoin="round">
+      <path transform="translate(98 52) scale(2.200)" d="M32 4C16.500 4 4 14.700 4 28c0 7.400 3.900 14 10 18.400V60l12.300-8.400c1.900.3 3.800.4 5.700.4 15.500 0 28-10.700 28-24S47.500 4 32 4z" fill="#c6ff3d" stroke-width="5.500"/>
+      <path d="M326 174c-62-40-50-92-20-92 11 0 18 8 20 17 2-9 9-17 20-17 30 0 42 52-20 92z" fill="#ff4d94"/>
+      <path d="M152 216q8 52 60 60-52 8-60 60-8-52-60-60 52-8 60-60z" fill="#ffb38a"/>
+      <rect x="236" y="222" width="158" height="62" rx="31" fill="#7aa2ff"/>
+      <circle cx="292" cy="358" r="42" fill="#c6ff3d"/>
+      <rect x="104" y="366" width="118" height="46" rx="23" fill="#ff4d94"/>
+    </g>
+    <g transform="translate(98 52) scale(2.200)"><rect x="17" y="22" width="6" height="12" rx="3" fill="#0e0a1f"/><rect x="29" y="15" width="6" height="26" rx="3" fill="#ff4d94"/><rect x="41" y="19" width="6" height="18" rx="3" fill="#0e0a1f"/></g>
+    <g fill="#0e0a1f"><circle cx="284" cy="253" r="9"/><circle cx="315" cy="253" r="9"/><circle cx="346" cy="253" r="9"/></g>
+    <path d="M292 380v-42M274 354l18-18 18 18" fill="none" stroke="#0e0a1f" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="130" cy="389" r="8" fill="#f4f1ff"/><path d="M150 389h46" stroke="#f4f1ff" stroke-width="9" stroke-linecap="round"/>
+  </g>
+</svg>

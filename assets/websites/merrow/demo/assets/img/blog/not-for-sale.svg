@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#3a2431" stroke-width="1"/>
+    </pattern>
+    <g id="tree" fill="#3a2431" stroke="#d9c196" stroke-width="1.5">
+      <circle r="26"/>
+      <circle r="3" fill="#d9c196" stroke="none"/>
+    </g>
+    <g id="sapling" fill="#3a2431" stroke="#d9c196" stroke-width="1.5">
+      <circle r="16"/>
+      <circle r="2.5" fill="#d9c196" stroke="none"/>
+    </g>
+  </defs>
+  <rect width="1200" height="800" fill="#2a1822"/>
+  <rect width="1200" height="800" fill="url(#grid)"/>
+  <rect x="40" y="40" width="1120" height="720" fill="none" stroke="#d9c196" stroke-width="1.5" opacity="0.35"/>
+
+  <g fill="none" stroke="#d9c196" stroke-linecap="round">
+    <path d="M40 560C340 500 640 660 1160 520" stroke-width="3"/>
+    <path d="M40 610C340 550 640 710 1160 570" stroke-width="3"/>
+    <path d="M40 535C340 475 640 635 1160 495M40 635C340 575 640 735 1160 595" stroke-width="2.5" stroke-dasharray="1 10" opacity="0.8"/>
+    <path d="M380 548L340 80M820 576L880 80M380 620L400 760M820 650L800 760" stroke-width="1.5" stroke-dasharray="14 8 3 8" opacity="0.6"/>
+
+    <path d="M200 530C210 470 220 420 230 370" stroke-width="2"/>
+    <path d="M560 576C560 520 590 480 600 430" stroke-width="2"/>
+    <path d="M980 548C990 480 1010 420 1000 360" stroke-width="2"/>
+  </g>
+
+  <g fill="#3a2431" stroke="#d9c196" stroke-linejoin="miter">
+    <g transform="rotate(-6 230 300)">
+      <rect x="150" y="260" width="170" height="100" stroke-width="5"/>
+      <rect x="150" y="260" width="60" height="100" fill="none" stroke-width="1.5"/>
+      <path d="M210 310h110" fill="none" stroke-width="1"/>
+    </g>
+    <g transform="rotate(-10 980 300)">
+      <rect x="900" y="250" width="170" height="100" stroke-width="5"/>
+      <path d="M985 250v100" fill="none" stroke-width="1"/>
+    </g>
+    <g transform="rotate(4 600 360)">
+      <rect x="500" y="300" width="200" height="120" fill="#d9c196" fill-opacity="0.22" stroke-width="5"/>
+      <rect x="640" y="250" width="60" height="50" fill="#d9c196" fill-opacity="0.22" stroke-width="4"/>
+      <path d="M500 360h200M600 300v120" fill="none" stroke-width="1"/>
+      <rect x="520" y="440" width="120" height="40" fill="none" stroke-width="1.5" stroke-dasharray="6 5"/>
+    </g>
+  </g>
+  <circle cx="600" cy="350" r="190" fill="none" stroke="#d9c196" stroke-width="2" stroke-dasharray="4 10" stroke-linecap="round"/>
+
+  <use href="#tree" x="110" y="180"/>
+  <use href="#tree" x="380" y="200"/>
+  <use href="#tree" x="420" y="440"/>
+  <use href="#tree" x="790" y="170"/>
+  <use href="#tree" x="770" y="430"/>
+  <use href="#tree" x="1100" y="420"/>
+  <use href="#tree" x="240" y="690"/>
+  <use href="#tree" x="620" y="720"/>
+  <use href="#tree" x="960" y="690"/>
+  <use href="#sapling" x="460" y="140"/>
+  <use href="#sapling" x="700" y="120"/>
+  <use href="#sapling" x="100" y="440"/>
+  <use href="#sapling" x="1110" y="160"/>
+  <use href="#sapling" x="510" y="700"/>
+  <use href="#sapling" x="860" y="720"/>
+
+  <path d="M1080 92l16 44-16-10-16 10z" fill="none" stroke="#d9c196" stroke-width="1.5"/>
+</svg>

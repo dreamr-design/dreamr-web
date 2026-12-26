@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss
+  version="2.0"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns:atom="http://www.w3.org/2005/Atom"
+  >
+  <channel>
+    <atom:link
+      href="https://dreamrdesign.com/feeds/posts.xml"
+      rel="self"
+      type="application/rss+xml"
+    />
+    <title><![CDATA[ Dreamr Blog ]]></title>
+    <description><![CDATA[ Dreamlike website themes, free and premium, released for many frameworks and CMSs, with forms and chat already wired in. ]]></description>
+    <link>https://dreamrdesign.com/blog</link>
+    <generator>OMEGA (@omega.js/web)</generator>
+    <lastBuildDate>Fri, 25 Dec 2026 07:47:50 GMT</lastBuildDate>
+    <language><![CDATA[ en ]]></language>
+  </channel>
+</rss>

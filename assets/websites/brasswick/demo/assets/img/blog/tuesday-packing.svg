@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720">
+  <rect width="1200" height="720" fill="#a6dbb5"/>
+  <g stroke="#22170f" stroke-width="5" stroke-linejoin="round">
+    <rect x="160" y="420" width="300" height="200" fill="#c9ad80"/>
+    <rect x="470" y="420" width="300" height="200" fill="#dcc59e"/>
+    <rect x="780" y="420" width="260" height="200" fill="#c9ad80"/>
+    <rect x="300" y="220" width="300" height="200" fill="#dcc59e"/>
+    <rect x="610" y="220" width="280" height="200" fill="#c9ad80"/>
+    <rect x="450" y="60" width="260" height="160" fill="#dcc59e"/>
+    <path d="M380 422h34v196h-34zM690 422h34v196h-34zM978 422h34v196h-34zM520 222h34v196h-34zM816 222h34v196h-34zM648 62h34v156h-34z" fill="#b0233f" stroke="none"/>
+    <g fill="#fffcf6"><rect x="186" y="466" width="168" height="92" rx="4"/><rect x="496" y="466" width="168" height="92" rx="4"/><rect x="800" y="466" width="160" height="92" rx="4"/><rect x="326" y="266" width="168" height="92" rx="4"/><rect x="634" y="266" width="160" height="92" rx="4"/><rect x="472" y="92" width="154" height="84" rx="4"/></g>
+    <path d="M204 620h800v26H204z" fill="#a86a38"/>
+    <path d="M230 646h60v30h-60zM574 646h60v30h-60zM918 646h60v30h-60z" fill="#6b3f22"/>
+  </g>
+  <g fill="#22170f" font-family="monospace" font-size="22" letter-spacing="1"><text x="202" y="502">SPOKANE</text><text x="512" y="502">BROOKLYN</text><text x="816" y="502">OLYMPIA</text><text x="342" y="302">AUSTIN</text><text x="650" y="302">DULUTH</text><text x="488" y="128">TACOMA</text></g>
+  <path d="M202 524h96M202 540h64M512 524h110M512 540h72M816 524h90M816 540h60M342 324h110M342 340h70M650 324h86M650 340h50M488 148h90" stroke="#22170f" stroke-width="5"/>
+  <g transform="rotate(-14 1010 200)">
+    <circle cx="1010" cy="200" r="100" fill="none" stroke="#b0233f" stroke-width="8"/>
+    <circle cx="1010" cy="200" r="80" fill="none" stroke="#b0233f" stroke-width="3"/>
+    <text x="1010" y="218" fill="#b0233f" font-family="sans-serif" font-weight="800" font-size="52" text-anchor="middle">TUE</text>
+  </g>
+</svg>

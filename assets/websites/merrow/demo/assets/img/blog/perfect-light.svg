@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#3a2431" stroke-width="1"/>
+    </pattern>
+    <pattern id="boards" width="60" height="20" patternUnits="userSpaceOnUse">
+      <path d="M0 19.5H60" fill="none" stroke="#d9c196" stroke-width="1" opacity="0.25"/>
+    </pattern>
+    <clipPath id="pool">
+      <path d="M330 580L900 580L1030 700L500 700Z"/>
+    </clipPath>
+  </defs>
+  <rect width="1200" height="800" fill="#2a1822"/>
+  <rect width="1200" height="800" fill="url(#grid)"/>
+
+  <g fill="none" stroke="#d9c196" stroke-linejoin="miter">
+    <path d="M300 580L120 720H1080L900 580Z" fill="url(#boards)" stroke-width="2"/>
+    <path d="M40 40L300 140M1160 40L900 140M40 760L300 580M1160 760L900 580" stroke-width="2" opacity="0.7"/>
+
+    <rect x="300" y="140" width="600" height="440" fill="#3a2431" stroke-width="2"/>
+    <circle cx="392" cy="441" r="52" fill="#d9c196" fill-opacity="0.35" stroke-width="2"/>
+    <path d="M318 560Q560 120 880 250" stroke-width="1.5" stroke-dasharray="6 10" opacity="0.8"/>
+    <circle cx="524" cy="299" r="6" fill="#d9c196"/>
+    <circle cx="636" cy="237" r="6" fill="#d9c196"/>
+    <circle cx="755" cy="221" r="6" fill="#d9c196"/>
+
+    <path d="M330 580L900 580L1030 700L500 700Z" fill="#d9c196" fill-opacity="0.16" stroke="none"/>
+    <path d="M400 580L580 700M500 580L680 700M600 580L780 700M700 580L880 700M800 580L980 700M300 620H1000M300 662H1040" clip-path="url(#pool)" stroke="#2a1822" stroke-width="7" opacity="0.7"/>
+
+    <rect x="300" y="140" width="600" height="440" stroke="#2a1822" stroke-width="16"/>
+    <rect x="300" y="140" width="600" height="440" stroke-width="2"/>
+    <path d="M400 140v440M500 140v440M600 140v440M700 140v440M800 140v440M300 250h600M300 360h600M300 470h600" stroke="#2a1822" stroke-width="8"/>
+    <path d="M400 140v440M500 140v440M600 140v440M700 140v440M800 140v440M300 250h600M300 360h600M300 470h600" stroke-width="1.2"/>
+  </g>
+
+  <g fill="#3a2431" stroke="#d9c196" stroke-linejoin="miter">
+    <path d="M1010 480L960 700M1010 480L1068 700M1010 480L1014 700" fill="none" stroke-width="2.5"/>
+    <rect x="980" y="440" width="70" height="42" stroke-width="2.5"/>
+    <rect x="950" y="448" width="30" height="26" stroke-width="2.5"/>
+    <rect x="1000" y="428" width="24" height="12" stroke-width="2"/>
+    <circle cx="1015" cy="461" r="9" fill="none" stroke-width="1.2"/>
+  </g>
+</svg>

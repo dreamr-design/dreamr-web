@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-6 -24 416 416" width="400" height="400">
+  <ellipse cx="200" cy="378" rx="156" ry="11" fill="#22170f" opacity="0.18"/>
+  <g stroke="#22170f" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M324 66C282 40 262 30 238 30C216 30 206 42 206 62" fill="none" stroke-width="19"/>
+    <path d="M324 66C282 40 262 30 238 30C216 30 206 42 206 62" fill="none" stroke="#b0233f" stroke-width="9"/>
+    <path d="M326 14C322 -14 384 -22 388 4" fill="none" stroke-width="9"/>
+    <path d="M314 32L390 20C398 50 402 84 402 116L328 124C320 94 316 64 314 32Z" fill="#b0233f"/>
+    <path d="M374 24L390 20C398 50 402 84 402 116L382 118C384 84 380 52 374 24Z" fill="#8c1a31" stroke="none"/>
+    <path d="M314 32L390 20C398 50 402 84 402 116L328 124C320 94 316 64 314 32Z" fill="none"/>
+    <path d="M308 18L390 4L393 20L311 34Z" fill="#33241a"/>
+    <path d="M206 74V132" fill="none" stroke="#22170f" stroke-width="11"/>
+    <path d="M206 74V132" fill="none" stroke="#a8d3ea" stroke-width="5"/>
+    <path d="M110 102L124 88L142 100L160 86L180 98L200 86L222 98L242 86L260 100L278 88L290 102L222 198H178Z" fill="#fffcf6"/>
+    <path d="M124 130H276L222 206H178Z" fill="#6b3f22"/>
+    <path d="M124 130C150 120 180 138 206 130S254 122 276 130L268 142C240 136 220 148 200 142S150 138 132 142Z" fill="#c58f54" stroke-width="3"/>
+    <path d="M104 120H296L228 212H172Z" fill="none"/>
+    <path d="M296 132C326 126 330 166 272 162" fill="none" stroke-width="7"/>
+    <path d="M140 210H260V226H140Z" fill="#eaa94d"/>
+    <path d="M160 226H240L246 250C276 264 292 290 288 344H112C108 290 124 264 154 250Z" fill="#fffcf6"/>
+    <path d="M113 306H287C289 318 289 332 288 344H112C111 332 111 318 113 306Z" fill="#6b3f22"/>
+    <path d="M200 228V300" fill="none" stroke-width="4" stroke-dasharray="2 12"/>
+    <path d="M76 344H324V372H76Z" fill="#33241a"/>
+  </g>
+  <path d="M232 352H300V364H232Z" fill="#a6dbb5"/>
+  <path d="M132 290q4-18 18-26M160 162l14 24M240 162l-14 24M200 158v28" fill="none" stroke="#b8986a" stroke-width="4" stroke-linecap="round"/>
+</svg>
